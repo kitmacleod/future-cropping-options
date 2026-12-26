@@ -1,0 +1,13 @@
+site,dryness_now_mm,dryness_next10_low,dryness_next10_high,dryness_2046_low,dryness_2046_high,Maincrop potatoes now mm,Maincrop potatoes 2046 low mm,Maincrop potatoes 2046 high mm,Field vegetables now mm,Field vegetables 2046 low mm,Field vegetables 2046 high mm,Sugar beet now mm,Sugar beet 2046 low mm,Sugar beet 2046 high mm,Early potatoes now mm,Early potatoes 2046 low mm,Early potatoes 2046 high mm,beyond_published_table_now,beyond_published_table_2046_high
+Kent,299,307,353,323,373,255,255,255,185,185,185,175,175,175,65,65,65,True,True
+Norfolk,291,294,338,300,364,255,255,255,185,185,185,175,175,175,65,65,65,True,True
+Cambridgeshire,342,333,394,345,425,255,255,255,185,185,185,175,175,175,65,65,65,True,True
+Herefordshire,249,241,318,255,357,255,255,255,185,185,185,175,175,175,65,65,65,True,True
+Devon,213,208,282,228,324,255,255,255,185,185,185,175,175,175,65,65,65,True,True
+Vale of Glamorgan,149,130,193,143,211,200,200,255,145,145,185,130,130,175,50,50,65,False,True
+Pembrokeshire,121,103,160,113,167,185,185,220,130,130,155,115,115,145,50,50,55,False,False
+Cheshire,225,213,266,230,317,255,255,255,185,185,185,175,175,175,65,65,65,True,True
+Vale of York,235,219,287,243,325,255,255,255,185,185,185,175,175,175,65,65,65,True,True
+Ayrshire,102,84,122,91,142,185,165,200,130,115,145,115,100,130,50,45,50,False,False
+East Lothian,173,164,205,169,231,220,220,255,155,155,185,145,145,175,55,55,65,False,True
+Aberdeenshire,113,107,142,112,156,185,185,220,130,130,155,115,115,145,50,50,55,False,False

@@ -1,0 +1,29 @@
+project:
+  type: website
+  output-dir: _site
+  render: ["*.qmd", "!one-page.qmd"]
+website:
+  title: "Future cropping options"
+  search: false
+  announcement:
+    icon: exclamation-triangle
+    dismissable: false
+    type: warning
+    position: below-navbar
+    content: "**DRAFT.** Early work in progress. Not advice, and not yet checked by specialists."
+  navbar:
+    left:
+      - {href: index.qmd, text: Overview}
+      - {href: results.qmd, text: What we found}
+      - {href: water.qmd, text: Water}
+      - {href: farming-press.qmd, text: Farming press}
+      - {href: methodology.qmd, text: Methodology}
+      - {href: limitations.qmd, text: Limitations and risks}
+  page-footer:
+    left: "DRAFT, December 2026. Weather data: HadUK-Grid (Met Office) and CHESS-SCAPE (UK Centre for Ecology & Hydrology), Open Government Licence."
+format:
+  html:
+    theme: [cosmo, style.scss]
+    toc: true
+    toc-title: On this page
+    lang: en-GB

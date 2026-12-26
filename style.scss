@@ -1,0 +1,13 @@
+/*-- scss:defaults --*/
+$primary: #2f5d3a;
+$link-color: #1f5f8b;
+/*-- scss:rules --*/
+table { font-size: .9rem; display: block; overflow-x: auto; }
+td, th { vertical-align: top; }
+.r-suits, .r-possible, .r-unsuitable, .r-close { display: inline-block; padding: 1px 7px; border-radius: 3px; color: #1b1b1b; }
+.r-suits { background: #cfe5cf; }
+.r-possible { background: #f6e3b0; }
+.r-unsuitable { background: #f0cdc6; }
+.r-close { background: #e4e4e4; }
+.draft-banner { background: #fff3cd; border: 2px solid #b8860b; color: #1b1b1b; padding: 10px 14px; margin: 0 0 1.2rem; }
+.draft-banner p:last-child { margin-bottom: 0; }
