@@ -49,10 +49,10 @@ def test_a_square_with_no_data_is_refused(tmp_path, one_location, missing):
 def test_units_are_converted():
     kelvin = pd.DataFrame({"Kent": [273.15, 293.15]})
     assert download._convert(kelvin, "tasmax").Kent.tolist() == pytest.approx([0, 20])
-    # 1 mm a day, in kg/m² a second, for January and April.
+    # 1 mm a day, in kg/m² a second, for February and July.
     rain = pd.DataFrame({"Kent": [1 / 86_400, 1 / 86_400]})
-    converted = download._convert(rain, "pr", month=pd.Series([1, 4]))
-    assert converted.Kent.tolist() == pytest.approx([31, 30])
+    converted = download._convert(rain, "pr", month=pd.Series([2, 7]))
+    assert converted.Kent.tolist() == pytest.approx([28.25, 31])
 
 
 def test_projected_months_get_the_right_dates(monkeypatch):
@@ -151,3 +151,19 @@ def test_a_login_page_is_not_mistaken_for_weather(tmp_path, monkeypatch):
     monkeypatch.setattr(download.urllib.request, "urlopen", sent_to_login)
     with pytest.raises(RuntimeError, match="CEDA_TOKEN"):
         download._download("https://example.org/map.nc", tmp_path / "map.nc")
+
+
+@pytest.mark.parametrize(("token", "header"), [("abc", "Bearer abc"), (None, None)])
+def test_the_ceda_token_is_sent_only_if_there_is_one(tmp_path, monkeypatch, token, header):
+    sent = []
+
+    def record_header(request, timeout):
+        sent.append(request.get_header("Authorization"))
+        return PretendResponse(request.full_url)
+
+    monkeypatch.setattr(download.urllib.request, "urlopen", record_header)
+    monkeypatch.delenv("CEDA_TOKEN", raising=False)
+    if token:
+        monkeypatch.setenv("CEDA_TOKEN", token)
+    download._download("https://example.org/map.nc", tmp_path / "map.nc")
+    assert sent == [header]
