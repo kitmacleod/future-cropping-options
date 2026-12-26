@@ -27,10 +27,15 @@ website:
       - {href: methodology.qmd, text: Methodology}
       - {href: limitations.qmd, text: Limitations and risks}
   page-footer:
-    left: "DRAFT, December 2026. Weather data: HadUK-Grid (Met Office) and CHESS-SCAPE (UK Centre for Ecology & Hydrology), Open Government Licence."
+    left: "DRAFT, December 2026"
+    right: "Visits are counted with [GoatCounter](https://www.goatcounter.com), without cookies"
 format:
   html:
-    theme: [cosmo, style.scss]
+    theme:
+      light: [cosmo, light.scss, style.scss]
+      dark: [darkly, dark.scss, style.scss]
+    respect-user-color-scheme: true
+    include-after-body: goatcounter.html
     toc: true
     toc-title: On this page
     lang: en-GB

@@ -134,7 +134,7 @@
     "href": "methodology.html#code-and-data",
     "title": "Methodology",
     "section": "Code and data",
-    "text": "Code and data\nThe code and the full table of ratings are kept with these pages, in the code and data folders. The weather data is free to download under the Open Government Licence.",
+    "text": "Code and data\nThe code and the full table of ratings are kept with these pages, in the code and data folders. Weather data: HadUK-Grid (Met Office) and CHESS-SCAPE (UK Centre for Ecology & Hydrology), both free to download under the Open Government Licence.",
     "crumbs": [
       "Methodology"
     ]

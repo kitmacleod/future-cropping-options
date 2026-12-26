@@ -53,4 +53,4 @@ The crop's need, in mm, comes from the same guidelines. *Rain* is April to Septe
 
 ## Code and data
 
-The code and the full table of ratings are kept with these pages, in the `code` and `data` folders. The weather data is free to download under the Open Government Licence.
+The code and the full table of ratings are kept with these pages, in the `code` and `data` folders. Weather data: HadUK-Grid (Met Office) and CHESS-SCAPE (UK Centre for Ecology & Hydrology), both free to download under the Open Government Licence.
