@@ -4,3 +4,11 @@ one-page_files/
 
 /.quarto/
 **/*.quarto_ipynb
+
+.cache/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/

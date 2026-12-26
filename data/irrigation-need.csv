@@ -1,0 +1,13 @@
+location,dryness_now_mm,dryness_next10_low_mm,dryness_next10_high_mm,dryness_2046_low_mm,dryness_2046_high_mm,beyond_published_table_now,beyond_published_table_2046_low,beyond_published_table_2046_high,maincrop_potatoes_now_mm,maincrop_potatoes_2046_low_mm,maincrop_potatoes_2046_high_mm,field_vegetables_now_mm,field_vegetables_2046_low_mm,field_vegetables_2046_high_mm,sugar_beet_now_mm,sugar_beet_2046_low_mm,sugar_beet_2046_high_mm,early_potatoes_now_mm,early_potatoes_2046_low_mm,early_potatoes_2046_high_mm
+Kent,299,307,353,323,373,True,True,True,255,255,255,185,185,185,175,175,175,65,65,65
+Norfolk,291,294,338,300,364,True,True,True,255,255,255,185,185,185,175,175,175,65,65,65
+Cambridgeshire,342,333,394,345,425,True,True,True,255,255,255,185,185,185,175,175,175,65,65,65
+Herefordshire,249,241,318,255,357,True,True,True,255,255,255,185,185,185,175,175,175,65,65,65
+Devon,213,208,282,228,324,True,True,True,255,255,255,185,185,185,175,175,175,65,65,65
+Vale of Glamorgan,149,130,193,143,211,False,False,True,200,200,255,145,145,185,130,130,175,50,50,65
+Pembrokeshire,121,103,160,113,167,False,False,False,185,185,220,130,130,155,115,115,145,50,50,55
+Cheshire,225,213,266,230,317,True,True,True,255,255,255,185,185,185,175,175,175,65,65,65
+Vale of York,235,219,287,243,325,True,True,True,255,255,255,185,185,185,175,175,175,65,65,65
+Ayrshire,102,84,122,91,142,False,False,False,185,165,200,130,115,145,115,100,130,50,45,50
+East Lothian,173,164,205,169,231,False,False,True,220,220,255,155,155,185,145,145,175,55,55,65
+Aberdeenshire,113,107,142,112,156,False,False,False,185,185,220,130,130,155,115,115,145,50,50,55

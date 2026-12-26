@@ -24,4 +24,4 @@ Later decades are too uncertain, and most cropping plans do not look that far ah
 
 ## Everything is open
 
-The methodology lists every rule, where it came from and how good the evidence is. The code is kept with these pages. If a rule looks wrong for your land, that is the most useful thing you can tell us.
+The [methodology](https://kitmacleod.github.io/future-cropping-options/methodology.html) sets out every step, with worked examples, and lists every rule, where it came from and how good the evidence is. The code and data are on [GitHub](https://github.com/kitmacleod/future-cropping-options). If a rule looks wrong for your land, that is the most useful thing you can tell us.

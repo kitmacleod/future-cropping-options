@@ -9,3 +9,9 @@ td, th { vertical-align: top; }
 .r-close { background: #e4e4e4; }
 .draft-banner { background: #fff3cd; border: 2px solid #b8860b; color: #1b1b1b; padding: 10px 14px; margin: 0 0 1.2rem; }
 .draft-banner p:last-child { margin-bottom: 0; }
+
+/* On phones, let the widest tables scroll sideways instead of squashing the words. */
+@media (max-width: 700px) {
+  .wide-table { overflow-x: auto; }
+  .wide-table table { display: table; min-width: 680px; }
+}

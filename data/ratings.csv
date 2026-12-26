@@ -1,0 +1,1633 @@
+location,period,emissions,run,crop,soil,rating
+Kent,now,recorded,recorded,Winter wheat,Clay loam,Suits
+Kent,now,recorded,recorded,Winter wheat,Loamy sand,Possible
+Kent,now,recorded,recorded,Potatoes,Clay loam,Suits
+Kent,now,recorded,recorded,Potatoes,Loamy sand,Possible
+Kent,now,recorded,recorded,Forage maize,any,Suits
+Kent,now,recorded,recorded,Soya,any,Possible
+Kent,now,recorded,recorded,Sunflower,any,Suits
+Kent,now,recorded,recorded,Wine grapes,any,Possible
+Kent,next 10 years,low,01,Winter wheat,Clay loam,Suits
+Kent,next 10 years,low,01,Winter wheat,Loamy sand,Unsuitable
+Kent,next 10 years,low,01,Potatoes,Clay loam,Possible
+Kent,next 10 years,low,01,Potatoes,Loamy sand,Possible
+Kent,next 10 years,low,01,Forage maize,any,Suits
+Kent,next 10 years,low,01,Soya,any,Suits
+Kent,next 10 years,low,01,Sunflower,any,Suits
+Kent,next 10 years,low,01,Wine grapes,any,Suits
+Kent,next 10 years,low,04,Winter wheat,Clay loam,Suits
+Kent,next 10 years,low,04,Winter wheat,Loamy sand,Possible
+Kent,next 10 years,low,04,Potatoes,Clay loam,Possible
+Kent,next 10 years,low,04,Potatoes,Loamy sand,Possible
+Kent,next 10 years,low,04,Forage maize,any,Suits
+Kent,next 10 years,low,04,Soya,any,Possible
+Kent,next 10 years,low,04,Sunflower,any,Suits
+Kent,next 10 years,low,04,Wine grapes,any,Suits
+Kent,next 10 years,low,06,Winter wheat,Clay loam,Suits
+Kent,next 10 years,low,06,Winter wheat,Loamy sand,Unsuitable
+Kent,next 10 years,low,06,Potatoes,Clay loam,Possible
+Kent,next 10 years,low,06,Potatoes,Loamy sand,Possible
+Kent,next 10 years,low,06,Forage maize,any,Suits
+Kent,next 10 years,low,06,Soya,any,Suits
+Kent,next 10 years,low,06,Sunflower,any,Suits
+Kent,next 10 years,low,06,Wine grapes,any,Suits
+Kent,next 10 years,low,15,Winter wheat,Clay loam,Suits
+Kent,next 10 years,low,15,Winter wheat,Loamy sand,Possible
+Kent,next 10 years,low,15,Potatoes,Clay loam,Possible
+Kent,next 10 years,low,15,Potatoes,Loamy sand,Possible
+Kent,next 10 years,low,15,Forage maize,any,Suits
+Kent,next 10 years,low,15,Soya,any,Possible
+Kent,next 10 years,low,15,Sunflower,any,Suits
+Kent,next 10 years,low,15,Wine grapes,any,Possible
+Kent,next 10 years,high,01,Winter wheat,Clay loam,Suits
+Kent,next 10 years,high,01,Winter wheat,Loamy sand,Unsuitable
+Kent,next 10 years,high,01,Potatoes,Clay loam,Possible
+Kent,next 10 years,high,01,Potatoes,Loamy sand,Possible
+Kent,next 10 years,high,01,Forage maize,any,Suits
+Kent,next 10 years,high,01,Soya,any,Suits
+Kent,next 10 years,high,01,Sunflower,any,Suits
+Kent,next 10 years,high,01,Wine grapes,any,Suits
+Kent,next 10 years,high,04,Winter wheat,Clay loam,Suits
+Kent,next 10 years,high,04,Winter wheat,Loamy sand,Unsuitable
+Kent,next 10 years,high,04,Potatoes,Clay loam,Possible
+Kent,next 10 years,high,04,Potatoes,Loamy sand,Possible
+Kent,next 10 years,high,04,Forage maize,any,Suits
+Kent,next 10 years,high,04,Soya,any,Suits
+Kent,next 10 years,high,04,Sunflower,any,Suits
+Kent,next 10 years,high,04,Wine grapes,any,Suits
+Kent,next 10 years,high,06,Winter wheat,Clay loam,Suits
+Kent,next 10 years,high,06,Winter wheat,Loamy sand,Unsuitable
+Kent,next 10 years,high,06,Potatoes,Clay loam,Possible
+Kent,next 10 years,high,06,Potatoes,Loamy sand,Possible
+Kent,next 10 years,high,06,Forage maize,any,Suits
+Kent,next 10 years,high,06,Soya,any,Suits
+Kent,next 10 years,high,06,Sunflower,any,Suits
+Kent,next 10 years,high,06,Wine grapes,any,Suits
+Kent,next 10 years,high,15,Winter wheat,Clay loam,Suits
+Kent,next 10 years,high,15,Winter wheat,Loamy sand,Unsuitable
+Kent,next 10 years,high,15,Potatoes,Clay loam,Possible
+Kent,next 10 years,high,15,Potatoes,Loamy sand,Possible
+Kent,next 10 years,high,15,Forage maize,any,Suits
+Kent,next 10 years,high,15,Soya,any,Suits
+Kent,next 10 years,high,15,Sunflower,any,Suits
+Kent,next 10 years,high,15,Wine grapes,any,Suits
+Kent,around 2046,low,01,Winter wheat,Clay loam,Suits
+Kent,around 2046,low,01,Winter wheat,Loamy sand,Unsuitable
+Kent,around 2046,low,01,Potatoes,Clay loam,Possible
+Kent,around 2046,low,01,Potatoes,Loamy sand,Possible
+Kent,around 2046,low,01,Forage maize,any,Suits
+Kent,around 2046,low,01,Soya,any,Suits
+Kent,around 2046,low,01,Sunflower,any,Suits
+Kent,around 2046,low,01,Wine grapes,any,Suits
+Kent,around 2046,low,04,Winter wheat,Clay loam,Suits
+Kent,around 2046,low,04,Winter wheat,Loamy sand,Unsuitable
+Kent,around 2046,low,04,Potatoes,Clay loam,Possible
+Kent,around 2046,low,04,Potatoes,Loamy sand,Possible
+Kent,around 2046,low,04,Forage maize,any,Suits
+Kent,around 2046,low,04,Soya,any,Suits
+Kent,around 2046,low,04,Sunflower,any,Suits
+Kent,around 2046,low,04,Wine grapes,any,Suits
+Kent,around 2046,low,06,Winter wheat,Clay loam,Suits
+Kent,around 2046,low,06,Winter wheat,Loamy sand,Unsuitable
+Kent,around 2046,low,06,Potatoes,Clay loam,Possible
+Kent,around 2046,low,06,Potatoes,Loamy sand,Possible
+Kent,around 2046,low,06,Forage maize,any,Suits
+Kent,around 2046,low,06,Soya,any,Suits
+Kent,around 2046,low,06,Sunflower,any,Suits
+Kent,around 2046,low,06,Wine grapes,any,Suits
+Kent,around 2046,low,15,Winter wheat,Clay loam,Suits
+Kent,around 2046,low,15,Winter wheat,Loamy sand,Unsuitable
+Kent,around 2046,low,15,Potatoes,Clay loam,Possible
+Kent,around 2046,low,15,Potatoes,Loamy sand,Possible
+Kent,around 2046,low,15,Forage maize,any,Suits
+Kent,around 2046,low,15,Soya,any,Possible
+Kent,around 2046,low,15,Sunflower,any,Suits
+Kent,around 2046,low,15,Wine grapes,any,Suits
+Kent,around 2046,high,01,Winter wheat,Clay loam,Possible
+Kent,around 2046,high,01,Winter wheat,Loamy sand,Unsuitable
+Kent,around 2046,high,01,Potatoes,Clay loam,Possible
+Kent,around 2046,high,01,Potatoes,Loamy sand,Possible
+Kent,around 2046,high,01,Forage maize,any,Suits
+Kent,around 2046,high,01,Soya,any,Suits
+Kent,around 2046,high,01,Sunflower,any,Suits
+Kent,around 2046,high,01,Wine grapes,any,Suits
+Kent,around 2046,high,04,Winter wheat,Clay loam,Suits
+Kent,around 2046,high,04,Winter wheat,Loamy sand,Unsuitable
+Kent,around 2046,high,04,Potatoes,Clay loam,Possible
+Kent,around 2046,high,04,Potatoes,Loamy sand,Possible
+Kent,around 2046,high,04,Forage maize,any,Suits
+Kent,around 2046,high,04,Soya,any,Suits
+Kent,around 2046,high,04,Sunflower,any,Suits
+Kent,around 2046,high,04,Wine grapes,any,Suits
+Kent,around 2046,high,06,Winter wheat,Clay loam,Suits
+Kent,around 2046,high,06,Winter wheat,Loamy sand,Unsuitable
+Kent,around 2046,high,06,Potatoes,Clay loam,Possible
+Kent,around 2046,high,06,Potatoes,Loamy sand,Possible
+Kent,around 2046,high,06,Forage maize,any,Suits
+Kent,around 2046,high,06,Soya,any,Suits
+Kent,around 2046,high,06,Sunflower,any,Suits
+Kent,around 2046,high,06,Wine grapes,any,Suits
+Kent,around 2046,high,15,Winter wheat,Clay loam,Suits
+Kent,around 2046,high,15,Winter wheat,Loamy sand,Unsuitable
+Kent,around 2046,high,15,Potatoes,Clay loam,Possible
+Kent,around 2046,high,15,Potatoes,Loamy sand,Possible
+Kent,around 2046,high,15,Forage maize,any,Suits
+Kent,around 2046,high,15,Soya,any,Suits
+Kent,around 2046,high,15,Sunflower,any,Suits
+Kent,around 2046,high,15,Wine grapes,any,Suits
+Norfolk,now,recorded,recorded,Winter wheat,Clay loam,Suits
+Norfolk,now,recorded,recorded,Winter wheat,Loamy sand,Possible
+Norfolk,now,recorded,recorded,Potatoes,Clay loam,Suits
+Norfolk,now,recorded,recorded,Potatoes,Loamy sand,Possible
+Norfolk,now,recorded,recorded,Forage maize,any,Suits
+Norfolk,now,recorded,recorded,Soya,any,Possible
+Norfolk,now,recorded,recorded,Sunflower,any,Suits
+Norfolk,now,recorded,recorded,Wine grapes,any,Possible
+Norfolk,next 10 years,low,01,Winter wheat,Clay loam,Suits
+Norfolk,next 10 years,low,01,Winter wheat,Loamy sand,Possible
+Norfolk,next 10 years,low,01,Potatoes,Clay loam,Suits
+Norfolk,next 10 years,low,01,Potatoes,Loamy sand,Possible
+Norfolk,next 10 years,low,01,Forage maize,any,Suits
+Norfolk,next 10 years,low,01,Soya,any,Suits
+Norfolk,next 10 years,low,01,Sunflower,any,Suits
+Norfolk,next 10 years,low,01,Wine grapes,any,Suits
+Norfolk,next 10 years,low,04,Winter wheat,Clay loam,Suits
+Norfolk,next 10 years,low,04,Winter wheat,Loamy sand,Possible
+Norfolk,next 10 years,low,04,Potatoes,Clay loam,Suits
+Norfolk,next 10 years,low,04,Potatoes,Loamy sand,Possible
+Norfolk,next 10 years,low,04,Forage maize,any,Suits
+Norfolk,next 10 years,low,04,Soya,any,Possible
+Norfolk,next 10 years,low,04,Sunflower,any,Suits
+Norfolk,next 10 years,low,04,Wine grapes,any,Possible
+Norfolk,next 10 years,low,06,Winter wheat,Clay loam,Suits
+Norfolk,next 10 years,low,06,Winter wheat,Loamy sand,Possible
+Norfolk,next 10 years,low,06,Potatoes,Clay loam,Suits
+Norfolk,next 10 years,low,06,Potatoes,Loamy sand,Possible
+Norfolk,next 10 years,low,06,Forage maize,any,Suits
+Norfolk,next 10 years,low,06,Soya,any,Possible
+Norfolk,next 10 years,low,06,Sunflower,any,Suits
+Norfolk,next 10 years,low,06,Wine grapes,any,Possible
+Norfolk,next 10 years,low,15,Winter wheat,Clay loam,Suits
+Norfolk,next 10 years,low,15,Winter wheat,Loamy sand,Possible
+Norfolk,next 10 years,low,15,Potatoes,Clay loam,Suits
+Norfolk,next 10 years,low,15,Potatoes,Loamy sand,Possible
+Norfolk,next 10 years,low,15,Forage maize,any,Suits
+Norfolk,next 10 years,low,15,Soya,any,Possible
+Norfolk,next 10 years,low,15,Sunflower,any,Suits
+Norfolk,next 10 years,low,15,Wine grapes,any,Possible
+Norfolk,next 10 years,high,01,Winter wheat,Clay loam,Suits
+Norfolk,next 10 years,high,01,Winter wheat,Loamy sand,Unsuitable
+Norfolk,next 10 years,high,01,Potatoes,Clay loam,Possible
+Norfolk,next 10 years,high,01,Potatoes,Loamy sand,Possible
+Norfolk,next 10 years,high,01,Forage maize,any,Suits
+Norfolk,next 10 years,high,01,Soya,any,Suits
+Norfolk,next 10 years,high,01,Sunflower,any,Suits
+Norfolk,next 10 years,high,01,Wine grapes,any,Suits
+Norfolk,next 10 years,high,04,Winter wheat,Clay loam,Suits
+Norfolk,next 10 years,high,04,Winter wheat,Loamy sand,Possible
+Norfolk,next 10 years,high,04,Potatoes,Clay loam,Suits
+Norfolk,next 10 years,high,04,Potatoes,Loamy sand,Possible
+Norfolk,next 10 years,high,04,Forage maize,any,Suits
+Norfolk,next 10 years,high,04,Soya,any,Suits
+Norfolk,next 10 years,high,04,Sunflower,any,Suits
+Norfolk,next 10 years,high,04,Wine grapes,any,Suits
+Norfolk,next 10 years,high,06,Winter wheat,Clay loam,Suits
+Norfolk,next 10 years,high,06,Winter wheat,Loamy sand,Possible
+Norfolk,next 10 years,high,06,Potatoes,Clay loam,Possible
+Norfolk,next 10 years,high,06,Potatoes,Loamy sand,Possible
+Norfolk,next 10 years,high,06,Forage maize,any,Suits
+Norfolk,next 10 years,high,06,Soya,any,Suits
+Norfolk,next 10 years,high,06,Sunflower,any,Suits
+Norfolk,next 10 years,high,06,Wine grapes,any,Suits
+Norfolk,next 10 years,high,15,Winter wheat,Clay loam,Suits
+Norfolk,next 10 years,high,15,Winter wheat,Loamy sand,Possible
+Norfolk,next 10 years,high,15,Potatoes,Clay loam,Suits
+Norfolk,next 10 years,high,15,Potatoes,Loamy sand,Possible
+Norfolk,next 10 years,high,15,Forage maize,any,Suits
+Norfolk,next 10 years,high,15,Soya,any,Possible
+Norfolk,next 10 years,high,15,Sunflower,any,Suits
+Norfolk,next 10 years,high,15,Wine grapes,any,Possible
+Norfolk,around 2046,low,01,Winter wheat,Clay loam,Suits
+Norfolk,around 2046,low,01,Winter wheat,Loamy sand,Possible
+Norfolk,around 2046,low,01,Potatoes,Clay loam,Suits
+Norfolk,around 2046,low,01,Potatoes,Loamy sand,Possible
+Norfolk,around 2046,low,01,Forage maize,any,Suits
+Norfolk,around 2046,low,01,Soya,any,Suits
+Norfolk,around 2046,low,01,Sunflower,any,Suits
+Norfolk,around 2046,low,01,Wine grapes,any,Suits
+Norfolk,around 2046,low,04,Winter wheat,Clay loam,Suits
+Norfolk,around 2046,low,04,Winter wheat,Loamy sand,Possible
+Norfolk,around 2046,low,04,Potatoes,Clay loam,Suits
+Norfolk,around 2046,low,04,Potatoes,Loamy sand,Possible
+Norfolk,around 2046,low,04,Forage maize,any,Suits
+Norfolk,around 2046,low,04,Soya,any,Possible
+Norfolk,around 2046,low,04,Sunflower,any,Suits
+Norfolk,around 2046,low,04,Wine grapes,any,Suits
+Norfolk,around 2046,low,06,Winter wheat,Clay loam,Suits
+Norfolk,around 2046,low,06,Winter wheat,Loamy sand,Possible
+Norfolk,around 2046,low,06,Potatoes,Clay loam,Possible
+Norfolk,around 2046,low,06,Potatoes,Loamy sand,Possible
+Norfolk,around 2046,low,06,Forage maize,any,Suits
+Norfolk,around 2046,low,06,Soya,any,Suits
+Norfolk,around 2046,low,06,Sunflower,any,Suits
+Norfolk,around 2046,low,06,Wine grapes,any,Suits
+Norfolk,around 2046,low,15,Winter wheat,Clay loam,Suits
+Norfolk,around 2046,low,15,Winter wheat,Loamy sand,Possible
+Norfolk,around 2046,low,15,Potatoes,Clay loam,Suits
+Norfolk,around 2046,low,15,Potatoes,Loamy sand,Possible
+Norfolk,around 2046,low,15,Forage maize,any,Suits
+Norfolk,around 2046,low,15,Soya,any,Possible
+Norfolk,around 2046,low,15,Sunflower,any,Suits
+Norfolk,around 2046,low,15,Wine grapes,any,Possible
+Norfolk,around 2046,high,01,Winter wheat,Clay loam,Suits
+Norfolk,around 2046,high,01,Winter wheat,Loamy sand,Unsuitable
+Norfolk,around 2046,high,01,Potatoes,Clay loam,Possible
+Norfolk,around 2046,high,01,Potatoes,Loamy sand,Possible
+Norfolk,around 2046,high,01,Forage maize,any,Suits
+Norfolk,around 2046,high,01,Soya,any,Suits
+Norfolk,around 2046,high,01,Sunflower,any,Suits
+Norfolk,around 2046,high,01,Wine grapes,any,Suits
+Norfolk,around 2046,high,04,Winter wheat,Clay loam,Suits
+Norfolk,around 2046,high,04,Winter wheat,Loamy sand,Unsuitable
+Norfolk,around 2046,high,04,Potatoes,Clay loam,Possible
+Norfolk,around 2046,high,04,Potatoes,Loamy sand,Possible
+Norfolk,around 2046,high,04,Forage maize,any,Suits
+Norfolk,around 2046,high,04,Soya,any,Suits
+Norfolk,around 2046,high,04,Sunflower,any,Suits
+Norfolk,around 2046,high,04,Wine grapes,any,Suits
+Norfolk,around 2046,high,06,Winter wheat,Clay loam,Suits
+Norfolk,around 2046,high,06,Winter wheat,Loamy sand,Unsuitable
+Norfolk,around 2046,high,06,Potatoes,Clay loam,Possible
+Norfolk,around 2046,high,06,Potatoes,Loamy sand,Possible
+Norfolk,around 2046,high,06,Forage maize,any,Suits
+Norfolk,around 2046,high,06,Soya,any,Suits
+Norfolk,around 2046,high,06,Sunflower,any,Suits
+Norfolk,around 2046,high,06,Wine grapes,any,Suits
+Norfolk,around 2046,high,15,Winter wheat,Clay loam,Suits
+Norfolk,around 2046,high,15,Winter wheat,Loamy sand,Unsuitable
+Norfolk,around 2046,high,15,Potatoes,Clay loam,Possible
+Norfolk,around 2046,high,15,Potatoes,Loamy sand,Possible
+Norfolk,around 2046,high,15,Forage maize,any,Suits
+Norfolk,around 2046,high,15,Soya,any,Suits
+Norfolk,around 2046,high,15,Sunflower,any,Suits
+Norfolk,around 2046,high,15,Wine grapes,any,Suits
+Cambridgeshire,now,recorded,recorded,Winter wheat,Clay loam,Suits
+Cambridgeshire,now,recorded,recorded,Winter wheat,Loamy sand,Unsuitable
+Cambridgeshire,now,recorded,recorded,Potatoes,Clay loam,Possible
+Cambridgeshire,now,recorded,recorded,Potatoes,Loamy sand,Possible
+Cambridgeshire,now,recorded,recorded,Forage maize,any,Suits
+Cambridgeshire,now,recorded,recorded,Soya,any,Possible
+Cambridgeshire,now,recorded,recorded,Sunflower,any,Suits
+Cambridgeshire,now,recorded,recorded,Wine grapes,any,Possible
+Cambridgeshire,next 10 years,low,01,Winter wheat,Clay loam,Suits
+Cambridgeshire,next 10 years,low,01,Winter wheat,Loamy sand,Unsuitable
+Cambridgeshire,next 10 years,low,01,Potatoes,Clay loam,Possible
+Cambridgeshire,next 10 years,low,01,Potatoes,Loamy sand,Possible
+Cambridgeshire,next 10 years,low,01,Forage maize,any,Suits
+Cambridgeshire,next 10 years,low,01,Soya,any,Suits
+Cambridgeshire,next 10 years,low,01,Sunflower,any,Suits
+Cambridgeshire,next 10 years,low,01,Wine grapes,any,Suits
+Cambridgeshire,next 10 years,low,04,Winter wheat,Clay loam,Suits
+Cambridgeshire,next 10 years,low,04,Winter wheat,Loamy sand,Unsuitable
+Cambridgeshire,next 10 years,low,04,Potatoes,Clay loam,Possible
+Cambridgeshire,next 10 years,low,04,Potatoes,Loamy sand,Possible
+Cambridgeshire,next 10 years,low,04,Forage maize,any,Suits
+Cambridgeshire,next 10 years,low,04,Soya,any,Suits
+Cambridgeshire,next 10 years,low,04,Sunflower,any,Suits
+Cambridgeshire,next 10 years,low,04,Wine grapes,any,Suits
+Cambridgeshire,next 10 years,low,06,Winter wheat,Clay loam,Suits
+Cambridgeshire,next 10 years,low,06,Winter wheat,Loamy sand,Unsuitable
+Cambridgeshire,next 10 years,low,06,Potatoes,Clay loam,Possible
+Cambridgeshire,next 10 years,low,06,Potatoes,Loamy sand,Possible
+Cambridgeshire,next 10 years,low,06,Forage maize,any,Suits
+Cambridgeshire,next 10 years,low,06,Soya,any,Suits
+Cambridgeshire,next 10 years,low,06,Sunflower,any,Suits
+Cambridgeshire,next 10 years,low,06,Wine grapes,any,Suits
+Cambridgeshire,next 10 years,low,15,Winter wheat,Clay loam,Suits
+Cambridgeshire,next 10 years,low,15,Winter wheat,Loamy sand,Possible
+Cambridgeshire,next 10 years,low,15,Potatoes,Clay loam,Possible
+Cambridgeshire,next 10 years,low,15,Potatoes,Loamy sand,Possible
+Cambridgeshire,next 10 years,low,15,Forage maize,any,Suits
+Cambridgeshire,next 10 years,low,15,Soya,any,Possible
+Cambridgeshire,next 10 years,low,15,Sunflower,any,Suits
+Cambridgeshire,next 10 years,low,15,Wine grapes,any,Possible
+Cambridgeshire,next 10 years,high,01,Winter wheat,Clay loam,Suits
+Cambridgeshire,next 10 years,high,01,Winter wheat,Loamy sand,Unsuitable
+Cambridgeshire,next 10 years,high,01,Potatoes,Clay loam,Possible
+Cambridgeshire,next 10 years,high,01,Potatoes,Loamy sand,Possible
+Cambridgeshire,next 10 years,high,01,Forage maize,any,Suits
+Cambridgeshire,next 10 years,high,01,Soya,any,Suits
+Cambridgeshire,next 10 years,high,01,Sunflower,any,Suits
+Cambridgeshire,next 10 years,high,01,Wine grapes,any,Suits
+Cambridgeshire,next 10 years,high,04,Winter wheat,Clay loam,Suits
+Cambridgeshire,next 10 years,high,04,Winter wheat,Loamy sand,Unsuitable
+Cambridgeshire,next 10 years,high,04,Potatoes,Clay loam,Possible
+Cambridgeshire,next 10 years,high,04,Potatoes,Loamy sand,Possible
+Cambridgeshire,next 10 years,high,04,Forage maize,any,Suits
+Cambridgeshire,next 10 years,high,04,Soya,any,Suits
+Cambridgeshire,next 10 years,high,04,Sunflower,any,Suits
+Cambridgeshire,next 10 years,high,04,Wine grapes,any,Suits
+Cambridgeshire,next 10 years,high,06,Winter wheat,Clay loam,Suits
+Cambridgeshire,next 10 years,high,06,Winter wheat,Loamy sand,Unsuitable
+Cambridgeshire,next 10 years,high,06,Potatoes,Clay loam,Possible
+Cambridgeshire,next 10 years,high,06,Potatoes,Loamy sand,Possible
+Cambridgeshire,next 10 years,high,06,Forage maize,any,Suits
+Cambridgeshire,next 10 years,high,06,Soya,any,Suits
+Cambridgeshire,next 10 years,high,06,Sunflower,any,Suits
+Cambridgeshire,next 10 years,high,06,Wine grapes,any,Suits
+Cambridgeshire,next 10 years,high,15,Winter wheat,Clay loam,Suits
+Cambridgeshire,next 10 years,high,15,Winter wheat,Loamy sand,Unsuitable
+Cambridgeshire,next 10 years,high,15,Potatoes,Clay loam,Possible
+Cambridgeshire,next 10 years,high,15,Potatoes,Loamy sand,Possible
+Cambridgeshire,next 10 years,high,15,Forage maize,any,Suits
+Cambridgeshire,next 10 years,high,15,Soya,any,Suits
+Cambridgeshire,next 10 years,high,15,Sunflower,any,Suits
+Cambridgeshire,next 10 years,high,15,Wine grapes,any,Suits
+Cambridgeshire,around 2046,low,01,Winter wheat,Clay loam,Suits
+Cambridgeshire,around 2046,low,01,Winter wheat,Loamy sand,Unsuitable
+Cambridgeshire,around 2046,low,01,Potatoes,Clay loam,Possible
+Cambridgeshire,around 2046,low,01,Potatoes,Loamy sand,Possible
+Cambridgeshire,around 2046,low,01,Forage maize,any,Suits
+Cambridgeshire,around 2046,low,01,Soya,any,Suits
+Cambridgeshire,around 2046,low,01,Sunflower,any,Suits
+Cambridgeshire,around 2046,low,01,Wine grapes,any,Suits
+Cambridgeshire,around 2046,low,04,Winter wheat,Clay loam,Suits
+Cambridgeshire,around 2046,low,04,Winter wheat,Loamy sand,Unsuitable
+Cambridgeshire,around 2046,low,04,Potatoes,Clay loam,Possible
+Cambridgeshire,around 2046,low,04,Potatoes,Loamy sand,Possible
+Cambridgeshire,around 2046,low,04,Forage maize,any,Suits
+Cambridgeshire,around 2046,low,04,Soya,any,Suits
+Cambridgeshire,around 2046,low,04,Sunflower,any,Suits
+Cambridgeshire,around 2046,low,04,Wine grapes,any,Suits
+Cambridgeshire,around 2046,low,06,Winter wheat,Clay loam,Suits
+Cambridgeshire,around 2046,low,06,Winter wheat,Loamy sand,Unsuitable
+Cambridgeshire,around 2046,low,06,Potatoes,Clay loam,Possible
+Cambridgeshire,around 2046,low,06,Potatoes,Loamy sand,Possible
+Cambridgeshire,around 2046,low,06,Forage maize,any,Suits
+Cambridgeshire,around 2046,low,06,Soya,any,Suits
+Cambridgeshire,around 2046,low,06,Sunflower,any,Suits
+Cambridgeshire,around 2046,low,06,Wine grapes,any,Suits
+Cambridgeshire,around 2046,low,15,Winter wheat,Clay loam,Suits
+Cambridgeshire,around 2046,low,15,Winter wheat,Loamy sand,Unsuitable
+Cambridgeshire,around 2046,low,15,Potatoes,Clay loam,Possible
+Cambridgeshire,around 2046,low,15,Potatoes,Loamy sand,Possible
+Cambridgeshire,around 2046,low,15,Forage maize,any,Suits
+Cambridgeshire,around 2046,low,15,Soya,any,Possible
+Cambridgeshire,around 2046,low,15,Sunflower,any,Suits
+Cambridgeshire,around 2046,low,15,Wine grapes,any,Suits
+Cambridgeshire,around 2046,high,01,Winter wheat,Clay loam,Possible
+Cambridgeshire,around 2046,high,01,Winter wheat,Loamy sand,Unsuitable
+Cambridgeshire,around 2046,high,01,Potatoes,Clay loam,Possible
+Cambridgeshire,around 2046,high,01,Potatoes,Loamy sand,Possible
+Cambridgeshire,around 2046,high,01,Forage maize,any,Suits
+Cambridgeshire,around 2046,high,01,Soya,any,Suits
+Cambridgeshire,around 2046,high,01,Sunflower,any,Suits
+Cambridgeshire,around 2046,high,01,Wine grapes,any,Suits
+Cambridgeshire,around 2046,high,04,Winter wheat,Clay loam,Possible
+Cambridgeshire,around 2046,high,04,Winter wheat,Loamy sand,Unsuitable
+Cambridgeshire,around 2046,high,04,Potatoes,Clay loam,Possible
+Cambridgeshire,around 2046,high,04,Potatoes,Loamy sand,Possible
+Cambridgeshire,around 2046,high,04,Forage maize,any,Suits
+Cambridgeshire,around 2046,high,04,Soya,any,Suits
+Cambridgeshire,around 2046,high,04,Sunflower,any,Suits
+Cambridgeshire,around 2046,high,04,Wine grapes,any,Suits
+Cambridgeshire,around 2046,high,06,Winter wheat,Clay loam,Suits
+Cambridgeshire,around 2046,high,06,Winter wheat,Loamy sand,Unsuitable
+Cambridgeshire,around 2046,high,06,Potatoes,Clay loam,Possible
+Cambridgeshire,around 2046,high,06,Potatoes,Loamy sand,Possible
+Cambridgeshire,around 2046,high,06,Forage maize,any,Suits
+Cambridgeshire,around 2046,high,06,Soya,any,Suits
+Cambridgeshire,around 2046,high,06,Sunflower,any,Suits
+Cambridgeshire,around 2046,high,06,Wine grapes,any,Suits
+Cambridgeshire,around 2046,high,15,Winter wheat,Clay loam,Possible
+Cambridgeshire,around 2046,high,15,Winter wheat,Loamy sand,Unsuitable
+Cambridgeshire,around 2046,high,15,Potatoes,Clay loam,Possible
+Cambridgeshire,around 2046,high,15,Potatoes,Loamy sand,Possible
+Cambridgeshire,around 2046,high,15,Forage maize,any,Suits
+Cambridgeshire,around 2046,high,15,Soya,any,Suits
+Cambridgeshire,around 2046,high,15,Sunflower,any,Suits
+Cambridgeshire,around 2046,high,15,Wine grapes,any,Suits
+Herefordshire,now,recorded,recorded,Winter wheat,Clay loam,Suits
+Herefordshire,now,recorded,recorded,Winter wheat,Loamy sand,Possible
+Herefordshire,now,recorded,recorded,Potatoes,Clay loam,Suits
+Herefordshire,now,recorded,recorded,Potatoes,Loamy sand,Possible
+Herefordshire,now,recorded,recorded,Forage maize,any,Possible
+Herefordshire,now,recorded,recorded,Soya,any,Possible
+Herefordshire,now,recorded,recorded,Sunflower,any,Possible
+Herefordshire,now,recorded,recorded,Wine grapes,any,Possible
+Herefordshire,next 10 years,low,01,Winter wheat,Clay loam,Suits
+Herefordshire,next 10 years,low,01,Winter wheat,Loamy sand,Possible
+Herefordshire,next 10 years,low,01,Potatoes,Clay loam,Suits
+Herefordshire,next 10 years,low,01,Potatoes,Loamy sand,Possible
+Herefordshire,next 10 years,low,01,Forage maize,any,Suits
+Herefordshire,next 10 years,low,01,Soya,any,Possible
+Herefordshire,next 10 years,low,01,Sunflower,any,Suits
+Herefordshire,next 10 years,low,01,Wine grapes,any,Suits
+Herefordshire,next 10 years,low,04,Winter wheat,Clay loam,Suits
+Herefordshire,next 10 years,low,04,Winter wheat,Loamy sand,Possible
+Herefordshire,next 10 years,low,04,Potatoes,Clay loam,Suits
+Herefordshire,next 10 years,low,04,Potatoes,Loamy sand,Possible
+Herefordshire,next 10 years,low,04,Forage maize,any,Suits
+Herefordshire,next 10 years,low,04,Soya,any,Possible
+Herefordshire,next 10 years,low,04,Sunflower,any,Suits
+Herefordshire,next 10 years,low,04,Wine grapes,any,Possible
+Herefordshire,next 10 years,low,06,Winter wheat,Clay loam,Suits
+Herefordshire,next 10 years,low,06,Winter wheat,Loamy sand,Possible
+Herefordshire,next 10 years,low,06,Potatoes,Clay loam,Suits
+Herefordshire,next 10 years,low,06,Potatoes,Loamy sand,Possible
+Herefordshire,next 10 years,low,06,Forage maize,any,Suits
+Herefordshire,next 10 years,low,06,Soya,any,Possible
+Herefordshire,next 10 years,low,06,Sunflower,any,Suits
+Herefordshire,next 10 years,low,06,Wine grapes,any,Suits
+Herefordshire,next 10 years,low,15,Winter wheat,Clay loam,Suits
+Herefordshire,next 10 years,low,15,Winter wheat,Loamy sand,Possible
+Herefordshire,next 10 years,low,15,Potatoes,Clay loam,Suits
+Herefordshire,next 10 years,low,15,Potatoes,Loamy sand,Possible
+Herefordshire,next 10 years,low,15,Forage maize,any,Possible
+Herefordshire,next 10 years,low,15,Soya,any,Unsuitable
+Herefordshire,next 10 years,low,15,Sunflower,any,Unsuitable
+Herefordshire,next 10 years,low,15,Wine grapes,any,Possible
+Herefordshire,next 10 years,high,01,Winter wheat,Clay loam,Suits
+Herefordshire,next 10 years,high,01,Winter wheat,Loamy sand,Possible
+Herefordshire,next 10 years,high,01,Potatoes,Clay loam,Suits
+Herefordshire,next 10 years,high,01,Potatoes,Loamy sand,Possible
+Herefordshire,next 10 years,high,01,Forage maize,any,Suits
+Herefordshire,next 10 years,high,01,Soya,any,Suits
+Herefordshire,next 10 years,high,01,Sunflower,any,Suits
+Herefordshire,next 10 years,high,01,Wine grapes,any,Suits
+Herefordshire,next 10 years,high,04,Winter wheat,Clay loam,Suits
+Herefordshire,next 10 years,high,04,Winter wheat,Loamy sand,Possible
+Herefordshire,next 10 years,high,04,Potatoes,Clay loam,Suits
+Herefordshire,next 10 years,high,04,Potatoes,Loamy sand,Possible
+Herefordshire,next 10 years,high,04,Forage maize,any,Suits
+Herefordshire,next 10 years,high,04,Soya,any,Possible
+Herefordshire,next 10 years,high,04,Sunflower,any,Suits
+Herefordshire,next 10 years,high,04,Wine grapes,any,Suits
+Herefordshire,next 10 years,high,06,Winter wheat,Clay loam,Suits
+Herefordshire,next 10 years,high,06,Winter wheat,Loamy sand,Possible
+Herefordshire,next 10 years,high,06,Potatoes,Clay loam,Suits
+Herefordshire,next 10 years,high,06,Potatoes,Loamy sand,Possible
+Herefordshire,next 10 years,high,06,Forage maize,any,Suits
+Herefordshire,next 10 years,high,06,Soya,any,Possible
+Herefordshire,next 10 years,high,06,Sunflower,any,Suits
+Herefordshire,next 10 years,high,06,Wine grapes,any,Suits
+Herefordshire,next 10 years,high,15,Winter wheat,Clay loam,Suits
+Herefordshire,next 10 years,high,15,Winter wheat,Loamy sand,Possible
+Herefordshire,next 10 years,high,15,Potatoes,Clay loam,Possible
+Herefordshire,next 10 years,high,15,Potatoes,Loamy sand,Possible
+Herefordshire,next 10 years,high,15,Forage maize,any,Suits
+Herefordshire,next 10 years,high,15,Soya,any,Possible
+Herefordshire,next 10 years,high,15,Sunflower,any,Suits
+Herefordshire,next 10 years,high,15,Wine grapes,any,Possible
+Herefordshire,around 2046,low,01,Winter wheat,Clay loam,Suits
+Herefordshire,around 2046,low,01,Winter wheat,Loamy sand,Possible
+Herefordshire,around 2046,low,01,Potatoes,Clay loam,Suits
+Herefordshire,around 2046,low,01,Potatoes,Loamy sand,Possible
+Herefordshire,around 2046,low,01,Forage maize,any,Suits
+Herefordshire,around 2046,low,01,Soya,any,Possible
+Herefordshire,around 2046,low,01,Sunflower,any,Suits
+Herefordshire,around 2046,low,01,Wine grapes,any,Suits
+Herefordshire,around 2046,low,04,Winter wheat,Clay loam,Suits
+Herefordshire,around 2046,low,04,Winter wheat,Loamy sand,Possible
+Herefordshire,around 2046,low,04,Potatoes,Clay loam,Suits
+Herefordshire,around 2046,low,04,Potatoes,Loamy sand,Possible
+Herefordshire,around 2046,low,04,Forage maize,any,Suits
+Herefordshire,around 2046,low,04,Soya,any,Possible
+Herefordshire,around 2046,low,04,Sunflower,any,Suits
+Herefordshire,around 2046,low,04,Wine grapes,any,Suits
+Herefordshire,around 2046,low,06,Winter wheat,Clay loam,Suits
+Herefordshire,around 2046,low,06,Winter wheat,Loamy sand,Possible
+Herefordshire,around 2046,low,06,Potatoes,Clay loam,Possible
+Herefordshire,around 2046,low,06,Potatoes,Loamy sand,Possible
+Herefordshire,around 2046,low,06,Forage maize,any,Suits
+Herefordshire,around 2046,low,06,Soya,any,Possible
+Herefordshire,around 2046,low,06,Sunflower,any,Suits
+Herefordshire,around 2046,low,06,Wine grapes,any,Suits
+Herefordshire,around 2046,low,15,Winter wheat,Clay loam,Suits
+Herefordshire,around 2046,low,15,Winter wheat,Loamy sand,Possible
+Herefordshire,around 2046,low,15,Potatoes,Clay loam,Suits
+Herefordshire,around 2046,low,15,Potatoes,Loamy sand,Possible
+Herefordshire,around 2046,low,15,Forage maize,any,Suits
+Herefordshire,around 2046,low,15,Soya,any,Possible
+Herefordshire,around 2046,low,15,Sunflower,any,Possible
+Herefordshire,around 2046,low,15,Wine grapes,any,Possible
+Herefordshire,around 2046,high,01,Winter wheat,Clay loam,Suits
+Herefordshire,around 2046,high,01,Winter wheat,Loamy sand,Possible
+Herefordshire,around 2046,high,01,Potatoes,Clay loam,Possible
+Herefordshire,around 2046,high,01,Potatoes,Loamy sand,Possible
+Herefordshire,around 2046,high,01,Forage maize,any,Suits
+Herefordshire,around 2046,high,01,Soya,any,Suits
+Herefordshire,around 2046,high,01,Sunflower,any,Suits
+Herefordshire,around 2046,high,01,Wine grapes,any,Suits
+Herefordshire,around 2046,high,04,Winter wheat,Clay loam,Suits
+Herefordshire,around 2046,high,04,Winter wheat,Loamy sand,Possible
+Herefordshire,around 2046,high,04,Potatoes,Clay loam,Possible
+Herefordshire,around 2046,high,04,Potatoes,Loamy sand,Possible
+Herefordshire,around 2046,high,04,Forage maize,any,Suits
+Herefordshire,around 2046,high,04,Soya,any,Suits
+Herefordshire,around 2046,high,04,Sunflower,any,Suits
+Herefordshire,around 2046,high,04,Wine grapes,any,Suits
+Herefordshire,around 2046,high,06,Winter wheat,Clay loam,Suits
+Herefordshire,around 2046,high,06,Winter wheat,Loamy sand,Possible
+Herefordshire,around 2046,high,06,Potatoes,Clay loam,Possible
+Herefordshire,around 2046,high,06,Potatoes,Loamy sand,Possible
+Herefordshire,around 2046,high,06,Forage maize,any,Suits
+Herefordshire,around 2046,high,06,Soya,any,Suits
+Herefordshire,around 2046,high,06,Sunflower,any,Suits
+Herefordshire,around 2046,high,06,Wine grapes,any,Suits
+Herefordshire,around 2046,high,15,Winter wheat,Clay loam,Suits
+Herefordshire,around 2046,high,15,Winter wheat,Loamy sand,Unsuitable
+Herefordshire,around 2046,high,15,Potatoes,Clay loam,Possible
+Herefordshire,around 2046,high,15,Potatoes,Loamy sand,Possible
+Herefordshire,around 2046,high,15,Forage maize,any,Suits
+Herefordshire,around 2046,high,15,Soya,any,Suits
+Herefordshire,around 2046,high,15,Sunflower,any,Suits
+Herefordshire,around 2046,high,15,Wine grapes,any,Suits
+Devon,now,recorded,recorded,Winter wheat,Clay loam,Suits
+Devon,now,recorded,recorded,Winter wheat,Loamy sand,Possible
+Devon,now,recorded,recorded,Potatoes,Clay loam,Suits
+Devon,now,recorded,recorded,Potatoes,Loamy sand,Possible
+Devon,now,recorded,recorded,Forage maize,any,Suits
+Devon,now,recorded,recorded,Soya,any,Possible
+Devon,now,recorded,recorded,Sunflower,any,Suits
+Devon,now,recorded,recorded,Wine grapes,any,Possible
+Devon,next 10 years,low,01,Winter wheat,Clay loam,Suits
+Devon,next 10 years,low,01,Winter wheat,Loamy sand,Possible
+Devon,next 10 years,low,01,Potatoes,Clay loam,Suits
+Devon,next 10 years,low,01,Potatoes,Loamy sand,Possible
+Devon,next 10 years,low,01,Forage maize,any,Suits
+Devon,next 10 years,low,01,Soya,any,Suits
+Devon,next 10 years,low,01,Sunflower,any,Suits
+Devon,next 10 years,low,01,Wine grapes,any,Suits
+Devon,next 10 years,low,04,Winter wheat,Clay loam,Suits
+Devon,next 10 years,low,04,Winter wheat,Loamy sand,Possible
+Devon,next 10 years,low,04,Potatoes,Clay loam,Suits
+Devon,next 10 years,low,04,Potatoes,Loamy sand,Possible
+Devon,next 10 years,low,04,Forage maize,any,Suits
+Devon,next 10 years,low,04,Soya,any,Possible
+Devon,next 10 years,low,04,Sunflower,any,Suits
+Devon,next 10 years,low,04,Wine grapes,any,Suits
+Devon,next 10 years,low,06,Winter wheat,Clay loam,Suits
+Devon,next 10 years,low,06,Winter wheat,Loamy sand,Possible
+Devon,next 10 years,low,06,Potatoes,Clay loam,Possible
+Devon,next 10 years,low,06,Potatoes,Loamy sand,Possible
+Devon,next 10 years,low,06,Forage maize,any,Suits
+Devon,next 10 years,low,06,Soya,any,Suits
+Devon,next 10 years,low,06,Sunflower,any,Suits
+Devon,next 10 years,low,06,Wine grapes,any,Suits
+Devon,next 10 years,low,15,Winter wheat,Clay loam,Suits
+Devon,next 10 years,low,15,Winter wheat,Loamy sand,Possible
+Devon,next 10 years,low,15,Potatoes,Clay loam,Suits
+Devon,next 10 years,low,15,Potatoes,Loamy sand,Possible
+Devon,next 10 years,low,15,Forage maize,any,Suits
+Devon,next 10 years,low,15,Soya,any,Possible
+Devon,next 10 years,low,15,Sunflower,any,Suits
+Devon,next 10 years,low,15,Wine grapes,any,Possible
+Devon,next 10 years,high,01,Winter wheat,Clay loam,Suits
+Devon,next 10 years,high,01,Winter wheat,Loamy sand,Possible
+Devon,next 10 years,high,01,Potatoes,Clay loam,Suits
+Devon,next 10 years,high,01,Potatoes,Loamy sand,Possible
+Devon,next 10 years,high,01,Forage maize,any,Suits
+Devon,next 10 years,high,01,Soya,any,Suits
+Devon,next 10 years,high,01,Sunflower,any,Suits
+Devon,next 10 years,high,01,Wine grapes,any,Suits
+Devon,next 10 years,high,04,Winter wheat,Clay loam,Suits
+Devon,next 10 years,high,04,Winter wheat,Loamy sand,Possible
+Devon,next 10 years,high,04,Potatoes,Clay loam,Suits
+Devon,next 10 years,high,04,Potatoes,Loamy sand,Possible
+Devon,next 10 years,high,04,Forage maize,any,Suits
+Devon,next 10 years,high,04,Soya,any,Suits
+Devon,next 10 years,high,04,Sunflower,any,Suits
+Devon,next 10 years,high,04,Wine grapes,any,Suits
+Devon,next 10 years,high,06,Winter wheat,Clay loam,Suits
+Devon,next 10 years,high,06,Winter wheat,Loamy sand,Unsuitable
+Devon,next 10 years,high,06,Potatoes,Clay loam,Possible
+Devon,next 10 years,high,06,Potatoes,Loamy sand,Possible
+Devon,next 10 years,high,06,Forage maize,any,Suits
+Devon,next 10 years,high,06,Soya,any,Suits
+Devon,next 10 years,high,06,Sunflower,any,Suits
+Devon,next 10 years,high,06,Wine grapes,any,Suits
+Devon,next 10 years,high,15,Winter wheat,Clay loam,Suits
+Devon,next 10 years,high,15,Winter wheat,Loamy sand,Unsuitable
+Devon,next 10 years,high,15,Potatoes,Clay loam,Possible
+Devon,next 10 years,high,15,Potatoes,Loamy sand,Possible
+Devon,next 10 years,high,15,Forage maize,any,Suits
+Devon,next 10 years,high,15,Soya,any,Suits
+Devon,next 10 years,high,15,Sunflower,any,Suits
+Devon,next 10 years,high,15,Wine grapes,any,Suits
+Devon,around 2046,low,01,Winter wheat,Clay loam,Suits
+Devon,around 2046,low,01,Winter wheat,Loamy sand,Possible
+Devon,around 2046,low,01,Potatoes,Clay loam,Suits
+Devon,around 2046,low,01,Potatoes,Loamy sand,Possible
+Devon,around 2046,low,01,Forage maize,any,Suits
+Devon,around 2046,low,01,Soya,any,Suits
+Devon,around 2046,low,01,Sunflower,any,Suits
+Devon,around 2046,low,01,Wine grapes,any,Suits
+Devon,around 2046,low,04,Winter wheat,Clay loam,Suits
+Devon,around 2046,low,04,Winter wheat,Loamy sand,Possible
+Devon,around 2046,low,04,Potatoes,Clay loam,Suits
+Devon,around 2046,low,04,Potatoes,Loamy sand,Possible
+Devon,around 2046,low,04,Forage maize,any,Suits
+Devon,around 2046,low,04,Soya,any,Suits
+Devon,around 2046,low,04,Sunflower,any,Suits
+Devon,around 2046,low,04,Wine grapes,any,Suits
+Devon,around 2046,low,06,Winter wheat,Clay loam,Suits
+Devon,around 2046,low,06,Winter wheat,Loamy sand,Unsuitable
+Devon,around 2046,low,06,Potatoes,Clay loam,Possible
+Devon,around 2046,low,06,Potatoes,Loamy sand,Possible
+Devon,around 2046,low,06,Forage maize,any,Suits
+Devon,around 2046,low,06,Soya,any,Suits
+Devon,around 2046,low,06,Sunflower,any,Suits
+Devon,around 2046,low,06,Wine grapes,any,Suits
+Devon,around 2046,low,15,Winter wheat,Clay loam,Suits
+Devon,around 2046,low,15,Winter wheat,Loamy sand,Possible
+Devon,around 2046,low,15,Potatoes,Clay loam,Suits
+Devon,around 2046,low,15,Potatoes,Loamy sand,Possible
+Devon,around 2046,low,15,Forage maize,any,Suits
+Devon,around 2046,low,15,Soya,any,Possible
+Devon,around 2046,low,15,Sunflower,any,Suits
+Devon,around 2046,low,15,Wine grapes,any,Suits
+Devon,around 2046,high,01,Winter wheat,Clay loam,Suits
+Devon,around 2046,high,01,Winter wheat,Loamy sand,Unsuitable
+Devon,around 2046,high,01,Potatoes,Clay loam,Possible
+Devon,around 2046,high,01,Potatoes,Loamy sand,Possible
+Devon,around 2046,high,01,Forage maize,any,Suits
+Devon,around 2046,high,01,Soya,any,Suits
+Devon,around 2046,high,01,Sunflower,any,Suits
+Devon,around 2046,high,01,Wine grapes,any,Suits
+Devon,around 2046,high,04,Winter wheat,Clay loam,Suits
+Devon,around 2046,high,04,Winter wheat,Loamy sand,Possible
+Devon,around 2046,high,04,Potatoes,Clay loam,Possible
+Devon,around 2046,high,04,Potatoes,Loamy sand,Possible
+Devon,around 2046,high,04,Forage maize,any,Suits
+Devon,around 2046,high,04,Soya,any,Suits
+Devon,around 2046,high,04,Sunflower,any,Suits
+Devon,around 2046,high,04,Wine grapes,any,Suits
+Devon,around 2046,high,06,Winter wheat,Clay loam,Suits
+Devon,around 2046,high,06,Winter wheat,Loamy sand,Unsuitable
+Devon,around 2046,high,06,Potatoes,Clay loam,Possible
+Devon,around 2046,high,06,Potatoes,Loamy sand,Possible
+Devon,around 2046,high,06,Forage maize,any,Suits
+Devon,around 2046,high,06,Soya,any,Suits
+Devon,around 2046,high,06,Sunflower,any,Suits
+Devon,around 2046,high,06,Wine grapes,any,Suits
+Devon,around 2046,high,15,Winter wheat,Clay loam,Suits
+Devon,around 2046,high,15,Winter wheat,Loamy sand,Unsuitable
+Devon,around 2046,high,15,Potatoes,Clay loam,Possible
+Devon,around 2046,high,15,Potatoes,Loamy sand,Possible
+Devon,around 2046,high,15,Forage maize,any,Suits
+Devon,around 2046,high,15,Soya,any,Suits
+Devon,around 2046,high,15,Sunflower,any,Suits
+Devon,around 2046,high,15,Wine grapes,any,Suits
+Vale of Glamorgan,now,recorded,recorded,Winter wheat,Clay loam,Suits
+Vale of Glamorgan,now,recorded,recorded,Winter wheat,Loamy sand,Suits
+Vale of Glamorgan,now,recorded,recorded,Potatoes,Clay loam,Suits
+Vale of Glamorgan,now,recorded,recorded,Potatoes,Loamy sand,Suits
+Vale of Glamorgan,now,recorded,recorded,Forage maize,any,Suits
+Vale of Glamorgan,now,recorded,recorded,Soya,any,Possible
+Vale of Glamorgan,now,recorded,recorded,Sunflower,any,Suits
+Vale of Glamorgan,now,recorded,recorded,Wine grapes,any,Possible
+Vale of Glamorgan,next 10 years,low,01,Winter wheat,Clay loam,Suits
+Vale of Glamorgan,next 10 years,low,01,Winter wheat,Loamy sand,Suits
+Vale of Glamorgan,next 10 years,low,01,Potatoes,Clay loam,Suits
+Vale of Glamorgan,next 10 years,low,01,Potatoes,Loamy sand,Possible
+Vale of Glamorgan,next 10 years,low,01,Forage maize,any,Suits
+Vale of Glamorgan,next 10 years,low,01,Soya,any,Suits
+Vale of Glamorgan,next 10 years,low,01,Sunflower,any,Suits
+Vale of Glamorgan,next 10 years,low,01,Wine grapes,any,Suits
+Vale of Glamorgan,next 10 years,low,04,Winter wheat,Clay loam,Suits
+Vale of Glamorgan,next 10 years,low,04,Winter wheat,Loamy sand,Suits
+Vale of Glamorgan,next 10 years,low,04,Potatoes,Clay loam,Suits
+Vale of Glamorgan,next 10 years,low,04,Potatoes,Loamy sand,Possible
+Vale of Glamorgan,next 10 years,low,04,Forage maize,any,Suits
+Vale of Glamorgan,next 10 years,low,04,Soya,any,Possible
+Vale of Glamorgan,next 10 years,low,04,Sunflower,any,Suits
+Vale of Glamorgan,next 10 years,low,04,Wine grapes,any,Suits
+Vale of Glamorgan,next 10 years,low,06,Winter wheat,Clay loam,Suits
+Vale of Glamorgan,next 10 years,low,06,Winter wheat,Loamy sand,Suits
+Vale of Glamorgan,next 10 years,low,06,Potatoes,Clay loam,Suits
+Vale of Glamorgan,next 10 years,low,06,Potatoes,Loamy sand,Possible
+Vale of Glamorgan,next 10 years,low,06,Forage maize,any,Suits
+Vale of Glamorgan,next 10 years,low,06,Soya,any,Suits
+Vale of Glamorgan,next 10 years,low,06,Sunflower,any,Suits
+Vale of Glamorgan,next 10 years,low,06,Wine grapes,any,Suits
+Vale of Glamorgan,next 10 years,low,15,Winter wheat,Clay loam,Suits
+Vale of Glamorgan,next 10 years,low,15,Winter wheat,Loamy sand,Suits
+Vale of Glamorgan,next 10 years,low,15,Potatoes,Clay loam,Suits
+Vale of Glamorgan,next 10 years,low,15,Potatoes,Loamy sand,Suits
+Vale of Glamorgan,next 10 years,low,15,Forage maize,any,Suits
+Vale of Glamorgan,next 10 years,low,15,Soya,any,Possible
+Vale of Glamorgan,next 10 years,low,15,Sunflower,any,Suits
+Vale of Glamorgan,next 10 years,low,15,Wine grapes,any,Possible
+Vale of Glamorgan,next 10 years,high,01,Winter wheat,Clay loam,Suits
+Vale of Glamorgan,next 10 years,high,01,Winter wheat,Loamy sand,Suits
+Vale of Glamorgan,next 10 years,high,01,Potatoes,Clay loam,Suits
+Vale of Glamorgan,next 10 years,high,01,Potatoes,Loamy sand,Possible
+Vale of Glamorgan,next 10 years,high,01,Forage maize,any,Suits
+Vale of Glamorgan,next 10 years,high,01,Soya,any,Suits
+Vale of Glamorgan,next 10 years,high,01,Sunflower,any,Suits
+Vale of Glamorgan,next 10 years,high,01,Wine grapes,any,Suits
+Vale of Glamorgan,next 10 years,high,04,Winter wheat,Clay loam,Suits
+Vale of Glamorgan,next 10 years,high,04,Winter wheat,Loamy sand,Suits
+Vale of Glamorgan,next 10 years,high,04,Potatoes,Clay loam,Suits
+Vale of Glamorgan,next 10 years,high,04,Potatoes,Loamy sand,Possible
+Vale of Glamorgan,next 10 years,high,04,Forage maize,any,Suits
+Vale of Glamorgan,next 10 years,high,04,Soya,any,Suits
+Vale of Glamorgan,next 10 years,high,04,Sunflower,any,Suits
+Vale of Glamorgan,next 10 years,high,04,Wine grapes,any,Suits
+Vale of Glamorgan,next 10 years,high,06,Winter wheat,Clay loam,Suits
+Vale of Glamorgan,next 10 years,high,06,Winter wheat,Loamy sand,Suits
+Vale of Glamorgan,next 10 years,high,06,Potatoes,Clay loam,Suits
+Vale of Glamorgan,next 10 years,high,06,Potatoes,Loamy sand,Possible
+Vale of Glamorgan,next 10 years,high,06,Forage maize,any,Suits
+Vale of Glamorgan,next 10 years,high,06,Soya,any,Suits
+Vale of Glamorgan,next 10 years,high,06,Sunflower,any,Suits
+Vale of Glamorgan,next 10 years,high,06,Wine grapes,any,Suits
+Vale of Glamorgan,next 10 years,high,15,Winter wheat,Clay loam,Suits
+Vale of Glamorgan,next 10 years,high,15,Winter wheat,Loamy sand,Suits
+Vale of Glamorgan,next 10 years,high,15,Potatoes,Clay loam,Suits
+Vale of Glamorgan,next 10 years,high,15,Potatoes,Loamy sand,Possible
+Vale of Glamorgan,next 10 years,high,15,Forage maize,any,Suits
+Vale of Glamorgan,next 10 years,high,15,Soya,any,Possible
+Vale of Glamorgan,next 10 years,high,15,Sunflower,any,Suits
+Vale of Glamorgan,next 10 years,high,15,Wine grapes,any,Suits
+Vale of Glamorgan,around 2046,low,01,Winter wheat,Clay loam,Suits
+Vale of Glamorgan,around 2046,low,01,Winter wheat,Loamy sand,Suits
+Vale of Glamorgan,around 2046,low,01,Potatoes,Clay loam,Suits
+Vale of Glamorgan,around 2046,low,01,Potatoes,Loamy sand,Possible
+Vale of Glamorgan,around 2046,low,01,Forage maize,any,Suits
+Vale of Glamorgan,around 2046,low,01,Soya,any,Suits
+Vale of Glamorgan,around 2046,low,01,Sunflower,any,Suits
+Vale of Glamorgan,around 2046,low,01,Wine grapes,any,Suits
+Vale of Glamorgan,around 2046,low,04,Winter wheat,Clay loam,Suits
+Vale of Glamorgan,around 2046,low,04,Winter wheat,Loamy sand,Suits
+Vale of Glamorgan,around 2046,low,04,Potatoes,Clay loam,Suits
+Vale of Glamorgan,around 2046,low,04,Potatoes,Loamy sand,Suits
+Vale of Glamorgan,around 2046,low,04,Forage maize,any,Suits
+Vale of Glamorgan,around 2046,low,04,Soya,any,Suits
+Vale of Glamorgan,around 2046,low,04,Sunflower,any,Suits
+Vale of Glamorgan,around 2046,low,04,Wine grapes,any,Suits
+Vale of Glamorgan,around 2046,low,06,Winter wheat,Clay loam,Suits
+Vale of Glamorgan,around 2046,low,06,Winter wheat,Loamy sand,Possible
+Vale of Glamorgan,around 2046,low,06,Potatoes,Clay loam,Suits
+Vale of Glamorgan,around 2046,low,06,Potatoes,Loamy sand,Possible
+Vale of Glamorgan,around 2046,low,06,Forage maize,any,Suits
+Vale of Glamorgan,around 2046,low,06,Soya,any,Suits
+Vale of Glamorgan,around 2046,low,06,Sunflower,any,Suits
+Vale of Glamorgan,around 2046,low,06,Wine grapes,any,Suits
+Vale of Glamorgan,around 2046,low,15,Winter wheat,Clay loam,Suits
+Vale of Glamorgan,around 2046,low,15,Winter wheat,Loamy sand,Suits
+Vale of Glamorgan,around 2046,low,15,Potatoes,Clay loam,Suits
+Vale of Glamorgan,around 2046,low,15,Potatoes,Loamy sand,Suits
+Vale of Glamorgan,around 2046,low,15,Forage maize,any,Suits
+Vale of Glamorgan,around 2046,low,15,Soya,any,Possible
+Vale of Glamorgan,around 2046,low,15,Sunflower,any,Suits
+Vale of Glamorgan,around 2046,low,15,Wine grapes,any,Suits
+Vale of Glamorgan,around 2046,high,01,Winter wheat,Clay loam,Suits
+Vale of Glamorgan,around 2046,high,01,Winter wheat,Loamy sand,Possible
+Vale of Glamorgan,around 2046,high,01,Potatoes,Clay loam,Suits
+Vale of Glamorgan,around 2046,high,01,Potatoes,Loamy sand,Possible
+Vale of Glamorgan,around 2046,high,01,Forage maize,any,Suits
+Vale of Glamorgan,around 2046,high,01,Soya,any,Suits
+Vale of Glamorgan,around 2046,high,01,Sunflower,any,Suits
+Vale of Glamorgan,around 2046,high,01,Wine grapes,any,Suits
+Vale of Glamorgan,around 2046,high,04,Winter wheat,Clay loam,Suits
+Vale of Glamorgan,around 2046,high,04,Winter wheat,Loamy sand,Possible
+Vale of Glamorgan,around 2046,high,04,Potatoes,Clay loam,Suits
+Vale of Glamorgan,around 2046,high,04,Potatoes,Loamy sand,Possible
+Vale of Glamorgan,around 2046,high,04,Forage maize,any,Suits
+Vale of Glamorgan,around 2046,high,04,Soya,any,Suits
+Vale of Glamorgan,around 2046,high,04,Sunflower,any,Suits
+Vale of Glamorgan,around 2046,high,04,Wine grapes,any,Suits
+Vale of Glamorgan,around 2046,high,06,Winter wheat,Clay loam,Suits
+Vale of Glamorgan,around 2046,high,06,Winter wheat,Loamy sand,Possible
+Vale of Glamorgan,around 2046,high,06,Potatoes,Clay loam,Suits
+Vale of Glamorgan,around 2046,high,06,Potatoes,Loamy sand,Possible
+Vale of Glamorgan,around 2046,high,06,Forage maize,any,Suits
+Vale of Glamorgan,around 2046,high,06,Soya,any,Suits
+Vale of Glamorgan,around 2046,high,06,Sunflower,any,Suits
+Vale of Glamorgan,around 2046,high,06,Wine grapes,any,Suits
+Vale of Glamorgan,around 2046,high,15,Winter wheat,Clay loam,Suits
+Vale of Glamorgan,around 2046,high,15,Winter wheat,Loamy sand,Possible
+Vale of Glamorgan,around 2046,high,15,Potatoes,Clay loam,Suits
+Vale of Glamorgan,around 2046,high,15,Potatoes,Loamy sand,Possible
+Vale of Glamorgan,around 2046,high,15,Forage maize,any,Suits
+Vale of Glamorgan,around 2046,high,15,Soya,any,Suits
+Vale of Glamorgan,around 2046,high,15,Sunflower,any,Suits
+Vale of Glamorgan,around 2046,high,15,Wine grapes,any,Suits
+Pembrokeshire,now,recorded,recorded,Winter wheat,Clay loam,Suits
+Pembrokeshire,now,recorded,recorded,Winter wheat,Loamy sand,Suits
+Pembrokeshire,now,recorded,recorded,Potatoes,Clay loam,Suits
+Pembrokeshire,now,recorded,recorded,Potatoes,Loamy sand,Suits
+Pembrokeshire,now,recorded,recorded,Forage maize,any,Possible
+Pembrokeshire,now,recorded,recorded,Soya,any,Unsuitable
+Pembrokeshire,now,recorded,recorded,Sunflower,any,Unsuitable
+Pembrokeshire,now,recorded,recorded,Wine grapes,any,Possible
+Pembrokeshire,next 10 years,low,01,Winter wheat,Clay loam,Suits
+Pembrokeshire,next 10 years,low,01,Winter wheat,Loamy sand,Suits
+Pembrokeshire,next 10 years,low,01,Potatoes,Clay loam,Suits
+Pembrokeshire,next 10 years,low,01,Potatoes,Loamy sand,Suits
+Pembrokeshire,next 10 years,low,01,Forage maize,any,Suits
+Pembrokeshire,next 10 years,low,01,Soya,any,Possible
+Pembrokeshire,next 10 years,low,01,Sunflower,any,Possible
+Pembrokeshire,next 10 years,low,01,Wine grapes,any,Possible
+Pembrokeshire,next 10 years,low,04,Winter wheat,Clay loam,Suits
+Pembrokeshire,next 10 years,low,04,Winter wheat,Loamy sand,Suits
+Pembrokeshire,next 10 years,low,04,Potatoes,Clay loam,Suits
+Pembrokeshire,next 10 years,low,04,Potatoes,Loamy sand,Suits
+Pembrokeshire,next 10 years,low,04,Forage maize,any,Suits
+Pembrokeshire,next 10 years,low,04,Soya,any,Possible
+Pembrokeshire,next 10 years,low,04,Sunflower,any,Unsuitable
+Pembrokeshire,next 10 years,low,04,Wine grapes,any,Possible
+Pembrokeshire,next 10 years,low,06,Winter wheat,Clay loam,Suits
+Pembrokeshire,next 10 years,low,06,Winter wheat,Loamy sand,Suits
+Pembrokeshire,next 10 years,low,06,Potatoes,Clay loam,Suits
+Pembrokeshire,next 10 years,low,06,Potatoes,Loamy sand,Suits
+Pembrokeshire,next 10 years,low,06,Forage maize,any,Suits
+Pembrokeshire,next 10 years,low,06,Soya,any,Possible
+Pembrokeshire,next 10 years,low,06,Sunflower,any,Suits
+Pembrokeshire,next 10 years,low,06,Wine grapes,any,Possible
+Pembrokeshire,next 10 years,low,15,Winter wheat,Clay loam,Suits
+Pembrokeshire,next 10 years,low,15,Winter wheat,Loamy sand,Suits
+Pembrokeshire,next 10 years,low,15,Potatoes,Clay loam,Suits
+Pembrokeshire,next 10 years,low,15,Potatoes,Loamy sand,Suits
+Pembrokeshire,next 10 years,low,15,Forage maize,any,Possible
+Pembrokeshire,next 10 years,low,15,Soya,any,Unsuitable
+Pembrokeshire,next 10 years,low,15,Sunflower,any,Unsuitable
+Pembrokeshire,next 10 years,low,15,Wine grapes,any,Unsuitable
+Pembrokeshire,next 10 years,high,01,Winter wheat,Clay loam,Suits
+Pembrokeshire,next 10 years,high,01,Winter wheat,Loamy sand,Suits
+Pembrokeshire,next 10 years,high,01,Potatoes,Clay loam,Suits
+Pembrokeshire,next 10 years,high,01,Potatoes,Loamy sand,Suits
+Pembrokeshire,next 10 years,high,01,Forage maize,any,Suits
+Pembrokeshire,next 10 years,high,01,Soya,any,Possible
+Pembrokeshire,next 10 years,high,01,Sunflower,any,Suits
+Pembrokeshire,next 10 years,high,01,Wine grapes,any,Suits
+Pembrokeshire,next 10 years,high,04,Winter wheat,Clay loam,Suits
+Pembrokeshire,next 10 years,high,04,Winter wheat,Loamy sand,Suits
+Pembrokeshire,next 10 years,high,04,Potatoes,Clay loam,Suits
+Pembrokeshire,next 10 years,high,04,Potatoes,Loamy sand,Suits
+Pembrokeshire,next 10 years,high,04,Forage maize,any,Suits
+Pembrokeshire,next 10 years,high,04,Soya,any,Possible
+Pembrokeshire,next 10 years,high,04,Sunflower,any,Suits
+Pembrokeshire,next 10 years,high,04,Wine grapes,any,Possible
+Pembrokeshire,next 10 years,high,06,Winter wheat,Clay loam,Suits
+Pembrokeshire,next 10 years,high,06,Winter wheat,Loamy sand,Suits
+Pembrokeshire,next 10 years,high,06,Potatoes,Clay loam,Suits
+Pembrokeshire,next 10 years,high,06,Potatoes,Loamy sand,Suits
+Pembrokeshire,next 10 years,high,06,Forage maize,any,Suits
+Pembrokeshire,next 10 years,high,06,Soya,any,Possible
+Pembrokeshire,next 10 years,high,06,Sunflower,any,Suits
+Pembrokeshire,next 10 years,high,06,Wine grapes,any,Possible
+Pembrokeshire,next 10 years,high,15,Winter wheat,Clay loam,Suits
+Pembrokeshire,next 10 years,high,15,Winter wheat,Loamy sand,Suits
+Pembrokeshire,next 10 years,high,15,Potatoes,Clay loam,Suits
+Pembrokeshire,next 10 years,high,15,Potatoes,Loamy sand,Suits
+Pembrokeshire,next 10 years,high,15,Forage maize,any,Suits
+Pembrokeshire,next 10 years,high,15,Soya,any,Unsuitable
+Pembrokeshire,next 10 years,high,15,Sunflower,any,Possible
+Pembrokeshire,next 10 years,high,15,Wine grapes,any,Possible
+Pembrokeshire,around 2046,low,01,Winter wheat,Clay loam,Suits
+Pembrokeshire,around 2046,low,01,Winter wheat,Loamy sand,Suits
+Pembrokeshire,around 2046,low,01,Potatoes,Clay loam,Suits
+Pembrokeshire,around 2046,low,01,Potatoes,Loamy sand,Suits
+Pembrokeshire,around 2046,low,01,Forage maize,any,Suits
+Pembrokeshire,around 2046,low,01,Soya,any,Possible
+Pembrokeshire,around 2046,low,01,Sunflower,any,Suits
+Pembrokeshire,around 2046,low,01,Wine grapes,any,Possible
+Pembrokeshire,around 2046,low,04,Winter wheat,Clay loam,Suits
+Pembrokeshire,around 2046,low,04,Winter wheat,Loamy sand,Suits
+Pembrokeshire,around 2046,low,04,Potatoes,Clay loam,Suits
+Pembrokeshire,around 2046,low,04,Potatoes,Loamy sand,Suits
+Pembrokeshire,around 2046,low,04,Forage maize,any,Suits
+Pembrokeshire,around 2046,low,04,Soya,any,Possible
+Pembrokeshire,around 2046,low,04,Sunflower,any,Possible
+Pembrokeshire,around 2046,low,04,Wine grapes,any,Possible
+Pembrokeshire,around 2046,low,06,Winter wheat,Clay loam,Suits
+Pembrokeshire,around 2046,low,06,Winter wheat,Loamy sand,Suits
+Pembrokeshire,around 2046,low,06,Potatoes,Clay loam,Suits
+Pembrokeshire,around 2046,low,06,Potatoes,Loamy sand,Suits
+Pembrokeshire,around 2046,low,06,Forage maize,any,Suits
+Pembrokeshire,around 2046,low,06,Soya,any,Possible
+Pembrokeshire,around 2046,low,06,Sunflower,any,Suits
+Pembrokeshire,around 2046,low,06,Wine grapes,any,Possible
+Pembrokeshire,around 2046,low,15,Winter wheat,Clay loam,Suits
+Pembrokeshire,around 2046,low,15,Winter wheat,Loamy sand,Suits
+Pembrokeshire,around 2046,low,15,Potatoes,Clay loam,Suits
+Pembrokeshire,around 2046,low,15,Potatoes,Loamy sand,Suits
+Pembrokeshire,around 2046,low,15,Forage maize,any,Possible
+Pembrokeshire,around 2046,low,15,Soya,any,Unsuitable
+Pembrokeshire,around 2046,low,15,Sunflower,any,Unsuitable
+Pembrokeshire,around 2046,low,15,Wine grapes,any,Possible
+Pembrokeshire,around 2046,high,01,Winter wheat,Clay loam,Suits
+Pembrokeshire,around 2046,high,01,Winter wheat,Loamy sand,Suits
+Pembrokeshire,around 2046,high,01,Potatoes,Clay loam,Suits
+Pembrokeshire,around 2046,high,01,Potatoes,Loamy sand,Possible
+Pembrokeshire,around 2046,high,01,Forage maize,any,Suits
+Pembrokeshire,around 2046,high,01,Soya,any,Suits
+Pembrokeshire,around 2046,high,01,Sunflower,any,Suits
+Pembrokeshire,around 2046,high,01,Wine grapes,any,Suits
+Pembrokeshire,around 2046,high,04,Winter wheat,Clay loam,Suits
+Pembrokeshire,around 2046,high,04,Winter wheat,Loamy sand,Suits
+Pembrokeshire,around 2046,high,04,Potatoes,Clay loam,Suits
+Pembrokeshire,around 2046,high,04,Potatoes,Loamy sand,Possible
+Pembrokeshire,around 2046,high,04,Forage maize,any,Suits
+Pembrokeshire,around 2046,high,04,Soya,any,Suits
+Pembrokeshire,around 2046,high,04,Sunflower,any,Suits
+Pembrokeshire,around 2046,high,04,Wine grapes,any,Suits
+Pembrokeshire,around 2046,high,06,Winter wheat,Clay loam,Suits
+Pembrokeshire,around 2046,high,06,Winter wheat,Loamy sand,Suits
+Pembrokeshire,around 2046,high,06,Potatoes,Clay loam,Suits
+Pembrokeshire,around 2046,high,06,Potatoes,Loamy sand,Suits
+Pembrokeshire,around 2046,high,06,Forage maize,any,Suits
+Pembrokeshire,around 2046,high,06,Soya,any,Possible
+Pembrokeshire,around 2046,high,06,Sunflower,any,Suits
+Pembrokeshire,around 2046,high,06,Wine grapes,any,Suits
+Pembrokeshire,around 2046,high,15,Winter wheat,Clay loam,Suits
+Pembrokeshire,around 2046,high,15,Winter wheat,Loamy sand,Suits
+Pembrokeshire,around 2046,high,15,Potatoes,Clay loam,Suits
+Pembrokeshire,around 2046,high,15,Potatoes,Loamy sand,Suits
+Pembrokeshire,around 2046,high,15,Forage maize,any,Suits
+Pembrokeshire,around 2046,high,15,Soya,any,Possible
+Pembrokeshire,around 2046,high,15,Sunflower,any,Suits
+Pembrokeshire,around 2046,high,15,Wine grapes,any,Suits
+Cheshire,now,recorded,recorded,Winter wheat,Clay loam,Suits
+Cheshire,now,recorded,recorded,Winter wheat,Loamy sand,Suits
+Cheshire,now,recorded,recorded,Potatoes,Clay loam,Suits
+Cheshire,now,recorded,recorded,Potatoes,Loamy sand,Possible
+Cheshire,now,recorded,recorded,Forage maize,any,Possible
+Cheshire,now,recorded,recorded,Soya,any,Unsuitable
+Cheshire,now,recorded,recorded,Sunflower,any,Unsuitable
+Cheshire,now,recorded,recorded,Wine grapes,any,Possible
+Cheshire,next 10 years,low,01,Winter wheat,Clay loam,Suits
+Cheshire,next 10 years,low,01,Winter wheat,Loamy sand,Possible
+Cheshire,next 10 years,low,01,Potatoes,Clay loam,Suits
+Cheshire,next 10 years,low,01,Potatoes,Loamy sand,Possible
+Cheshire,next 10 years,low,01,Forage maize,any,Suits
+Cheshire,next 10 years,low,01,Soya,any,Possible
+Cheshire,next 10 years,low,01,Sunflower,any,Suits
+Cheshire,next 10 years,low,01,Wine grapes,any,Possible
+Cheshire,next 10 years,low,04,Winter wheat,Clay loam,Suits
+Cheshire,next 10 years,low,04,Winter wheat,Loamy sand,Possible
+Cheshire,next 10 years,low,04,Potatoes,Clay loam,Suits
+Cheshire,next 10 years,low,04,Potatoes,Loamy sand,Possible
+Cheshire,next 10 years,low,04,Forage maize,any,Suits
+Cheshire,next 10 years,low,04,Soya,any,Possible
+Cheshire,next 10 years,low,04,Sunflower,any,Possible
+Cheshire,next 10 years,low,04,Wine grapes,any,Possible
+Cheshire,next 10 years,low,06,Winter wheat,Clay loam,Suits
+Cheshire,next 10 years,low,06,Winter wheat,Loamy sand,Possible
+Cheshire,next 10 years,low,06,Potatoes,Clay loam,Suits
+Cheshire,next 10 years,low,06,Potatoes,Loamy sand,Possible
+Cheshire,next 10 years,low,06,Forage maize,any,Suits
+Cheshire,next 10 years,low,06,Soya,any,Possible
+Cheshire,next 10 years,low,06,Sunflower,any,Suits
+Cheshire,next 10 years,low,06,Wine grapes,any,Possible
+Cheshire,next 10 years,low,15,Winter wheat,Clay loam,Suits
+Cheshire,next 10 years,low,15,Winter wheat,Loamy sand,Suits
+Cheshire,next 10 years,low,15,Potatoes,Clay loam,Suits
+Cheshire,next 10 years,low,15,Potatoes,Loamy sand,Possible
+Cheshire,next 10 years,low,15,Forage maize,any,Possible
+Cheshire,next 10 years,low,15,Soya,any,Unsuitable
+Cheshire,next 10 years,low,15,Sunflower,any,Unsuitable
+Cheshire,next 10 years,low,15,Wine grapes,any,Possible
+Cheshire,next 10 years,high,01,Winter wheat,Clay loam,Suits
+Cheshire,next 10 years,high,01,Winter wheat,Loamy sand,Possible
+Cheshire,next 10 years,high,01,Potatoes,Clay loam,Suits
+Cheshire,next 10 years,high,01,Potatoes,Loamy sand,Possible
+Cheshire,next 10 years,high,01,Forage maize,any,Suits
+Cheshire,next 10 years,high,01,Soya,any,Possible
+Cheshire,next 10 years,high,01,Sunflower,any,Suits
+Cheshire,next 10 years,high,01,Wine grapes,any,Suits
+Cheshire,next 10 years,high,04,Winter wheat,Clay loam,Suits
+Cheshire,next 10 years,high,04,Winter wheat,Loamy sand,Possible
+Cheshire,next 10 years,high,04,Potatoes,Clay loam,Suits
+Cheshire,next 10 years,high,04,Potatoes,Loamy sand,Possible
+Cheshire,next 10 years,high,04,Forage maize,any,Suits
+Cheshire,next 10 years,high,04,Soya,any,Possible
+Cheshire,next 10 years,high,04,Sunflower,any,Suits
+Cheshire,next 10 years,high,04,Wine grapes,any,Possible
+Cheshire,next 10 years,high,06,Winter wheat,Clay loam,Suits
+Cheshire,next 10 years,high,06,Winter wheat,Loamy sand,Possible
+Cheshire,next 10 years,high,06,Potatoes,Clay loam,Suits
+Cheshire,next 10 years,high,06,Potatoes,Loamy sand,Possible
+Cheshire,next 10 years,high,06,Forage maize,any,Suits
+Cheshire,next 10 years,high,06,Soya,any,Possible
+Cheshire,next 10 years,high,06,Sunflower,any,Suits
+Cheshire,next 10 years,high,06,Wine grapes,any,Possible
+Cheshire,next 10 years,high,15,Winter wheat,Clay loam,Suits
+Cheshire,next 10 years,high,15,Winter wheat,Loamy sand,Possible
+Cheshire,next 10 years,high,15,Potatoes,Clay loam,Suits
+Cheshire,next 10 years,high,15,Potatoes,Loamy sand,Possible
+Cheshire,next 10 years,high,15,Forage maize,any,Suits
+Cheshire,next 10 years,high,15,Soya,any,Possible
+Cheshire,next 10 years,high,15,Sunflower,any,Possible
+Cheshire,next 10 years,high,15,Wine grapes,any,Possible
+Cheshire,around 2046,low,01,Winter wheat,Clay loam,Suits
+Cheshire,around 2046,low,01,Winter wheat,Loamy sand,Possible
+Cheshire,around 2046,low,01,Potatoes,Clay loam,Suits
+Cheshire,around 2046,low,01,Potatoes,Loamy sand,Possible
+Cheshire,around 2046,low,01,Forage maize,any,Suits
+Cheshire,around 2046,low,01,Soya,any,Possible
+Cheshire,around 2046,low,01,Sunflower,any,Suits
+Cheshire,around 2046,low,01,Wine grapes,any,Possible
+Cheshire,around 2046,low,04,Winter wheat,Clay loam,Suits
+Cheshire,around 2046,low,04,Winter wheat,Loamy sand,Possible
+Cheshire,around 2046,low,04,Potatoes,Clay loam,Suits
+Cheshire,around 2046,low,04,Potatoes,Loamy sand,Possible
+Cheshire,around 2046,low,04,Forage maize,any,Suits
+Cheshire,around 2046,low,04,Soya,any,Possible
+Cheshire,around 2046,low,04,Sunflower,any,Suits
+Cheshire,around 2046,low,04,Wine grapes,any,Possible
+Cheshire,around 2046,low,06,Winter wheat,Clay loam,Suits
+Cheshire,around 2046,low,06,Winter wheat,Loamy sand,Possible
+Cheshire,around 2046,low,06,Potatoes,Clay loam,Suits
+Cheshire,around 2046,low,06,Potatoes,Loamy sand,Possible
+Cheshire,around 2046,low,06,Forage maize,any,Suits
+Cheshire,around 2046,low,06,Soya,any,Possible
+Cheshire,around 2046,low,06,Sunflower,any,Suits
+Cheshire,around 2046,low,06,Wine grapes,any,Possible
+Cheshire,around 2046,low,15,Winter wheat,Clay loam,Suits
+Cheshire,around 2046,low,15,Winter wheat,Loamy sand,Possible
+Cheshire,around 2046,low,15,Potatoes,Clay loam,Suits
+Cheshire,around 2046,low,15,Potatoes,Loamy sand,Possible
+Cheshire,around 2046,low,15,Forage maize,any,Suits
+Cheshire,around 2046,low,15,Soya,any,Possible
+Cheshire,around 2046,low,15,Sunflower,any,Possible
+Cheshire,around 2046,low,15,Wine grapes,any,Possible
+Cheshire,around 2046,high,01,Winter wheat,Clay loam,Suits
+Cheshire,around 2046,high,01,Winter wheat,Loamy sand,Possible
+Cheshire,around 2046,high,01,Potatoes,Clay loam,Suits
+Cheshire,around 2046,high,01,Potatoes,Loamy sand,Possible
+Cheshire,around 2046,high,01,Forage maize,any,Suits
+Cheshire,around 2046,high,01,Soya,any,Suits
+Cheshire,around 2046,high,01,Sunflower,any,Suits
+Cheshire,around 2046,high,01,Wine grapes,any,Suits
+Cheshire,around 2046,high,04,Winter wheat,Clay loam,Suits
+Cheshire,around 2046,high,04,Winter wheat,Loamy sand,Possible
+Cheshire,around 2046,high,04,Potatoes,Clay loam,Suits
+Cheshire,around 2046,high,04,Potatoes,Loamy sand,Possible
+Cheshire,around 2046,high,04,Forage maize,any,Suits
+Cheshire,around 2046,high,04,Soya,any,Suits
+Cheshire,around 2046,high,04,Sunflower,any,Suits
+Cheshire,around 2046,high,04,Wine grapes,any,Suits
+Cheshire,around 2046,high,06,Winter wheat,Clay loam,Suits
+Cheshire,around 2046,high,06,Winter wheat,Loamy sand,Possible
+Cheshire,around 2046,high,06,Potatoes,Clay loam,Suits
+Cheshire,around 2046,high,06,Potatoes,Loamy sand,Possible
+Cheshire,around 2046,high,06,Forage maize,any,Suits
+Cheshire,around 2046,high,06,Soya,any,Possible
+Cheshire,around 2046,high,06,Sunflower,any,Suits
+Cheshire,around 2046,high,06,Wine grapes,any,Suits
+Cheshire,around 2046,high,15,Winter wheat,Clay loam,Suits
+Cheshire,around 2046,high,15,Winter wheat,Loamy sand,Possible
+Cheshire,around 2046,high,15,Potatoes,Clay loam,Suits
+Cheshire,around 2046,high,15,Potatoes,Loamy sand,Possible
+Cheshire,around 2046,high,15,Forage maize,any,Suits
+Cheshire,around 2046,high,15,Soya,any,Possible
+Cheshire,around 2046,high,15,Sunflower,any,Suits
+Cheshire,around 2046,high,15,Wine grapes,any,Suits
+Vale of York,now,recorded,recorded,Winter wheat,Clay loam,Suits
+Vale of York,now,recorded,recorded,Winter wheat,Loamy sand,Possible
+Vale of York,now,recorded,recorded,Potatoes,Clay loam,Suits
+Vale of York,now,recorded,recorded,Potatoes,Loamy sand,Possible
+Vale of York,now,recorded,recorded,Forage maize,any,Suits
+Vale of York,now,recorded,recorded,Soya,any,Possible
+Vale of York,now,recorded,recorded,Sunflower,any,Possible
+Vale of York,now,recorded,recorded,Wine grapes,any,Possible
+Vale of York,next 10 years,low,01,Winter wheat,Clay loam,Suits
+Vale of York,next 10 years,low,01,Winter wheat,Loamy sand,Possible
+Vale of York,next 10 years,low,01,Potatoes,Clay loam,Suits
+Vale of York,next 10 years,low,01,Potatoes,Loamy sand,Possible
+Vale of York,next 10 years,low,01,Forage maize,any,Suits
+Vale of York,next 10 years,low,01,Soya,any,Possible
+Vale of York,next 10 years,low,01,Sunflower,any,Suits
+Vale of York,next 10 years,low,01,Wine grapes,any,Suits
+Vale of York,next 10 years,low,04,Winter wheat,Clay loam,Suits
+Vale of York,next 10 years,low,04,Winter wheat,Loamy sand,Possible
+Vale of York,next 10 years,low,04,Potatoes,Clay loam,Suits
+Vale of York,next 10 years,low,04,Potatoes,Loamy sand,Possible
+Vale of York,next 10 years,low,04,Forage maize,any,Suits
+Vale of York,next 10 years,low,04,Soya,any,Possible
+Vale of York,next 10 years,low,04,Sunflower,any,Suits
+Vale of York,next 10 years,low,04,Wine grapes,any,Possible
+Vale of York,next 10 years,low,06,Winter wheat,Clay loam,Suits
+Vale of York,next 10 years,low,06,Winter wheat,Loamy sand,Possible
+Vale of York,next 10 years,low,06,Potatoes,Clay loam,Suits
+Vale of York,next 10 years,low,06,Potatoes,Loamy sand,Possible
+Vale of York,next 10 years,low,06,Forage maize,any,Suits
+Vale of York,next 10 years,low,06,Soya,any,Possible
+Vale of York,next 10 years,low,06,Sunflower,any,Suits
+Vale of York,next 10 years,low,06,Wine grapes,any,Possible
+Vale of York,next 10 years,low,15,Winter wheat,Clay loam,Suits
+Vale of York,next 10 years,low,15,Winter wheat,Loamy sand,Possible
+Vale of York,next 10 years,low,15,Potatoes,Clay loam,Suits
+Vale of York,next 10 years,low,15,Potatoes,Loamy sand,Possible
+Vale of York,next 10 years,low,15,Forage maize,any,Suits
+Vale of York,next 10 years,low,15,Soya,any,Possible
+Vale of York,next 10 years,low,15,Sunflower,any,Possible
+Vale of York,next 10 years,low,15,Wine grapes,any,Possible
+Vale of York,next 10 years,high,01,Winter wheat,Clay loam,Suits
+Vale of York,next 10 years,high,01,Winter wheat,Loamy sand,Possible
+Vale of York,next 10 years,high,01,Potatoes,Clay loam,Suits
+Vale of York,next 10 years,high,01,Potatoes,Loamy sand,Possible
+Vale of York,next 10 years,high,01,Forage maize,any,Suits
+Vale of York,next 10 years,high,01,Soya,any,Suits
+Vale of York,next 10 years,high,01,Sunflower,any,Suits
+Vale of York,next 10 years,high,01,Wine grapes,any,Suits
+Vale of York,next 10 years,high,04,Winter wheat,Clay loam,Suits
+Vale of York,next 10 years,high,04,Winter wheat,Loamy sand,Possible
+Vale of York,next 10 years,high,04,Potatoes,Clay loam,Suits
+Vale of York,next 10 years,high,04,Potatoes,Loamy sand,Possible
+Vale of York,next 10 years,high,04,Forage maize,any,Suits
+Vale of York,next 10 years,high,04,Soya,any,Possible
+Vale of York,next 10 years,high,04,Sunflower,any,Suits
+Vale of York,next 10 years,high,04,Wine grapes,any,Suits
+Vale of York,next 10 years,high,06,Winter wheat,Clay loam,Suits
+Vale of York,next 10 years,high,06,Winter wheat,Loamy sand,Possible
+Vale of York,next 10 years,high,06,Potatoes,Clay loam,Suits
+Vale of York,next 10 years,high,06,Potatoes,Loamy sand,Possible
+Vale of York,next 10 years,high,06,Forage maize,any,Suits
+Vale of York,next 10 years,high,06,Soya,any,Possible
+Vale of York,next 10 years,high,06,Sunflower,any,Suits
+Vale of York,next 10 years,high,06,Wine grapes,any,Suits
+Vale of York,next 10 years,high,15,Winter wheat,Clay loam,Suits
+Vale of York,next 10 years,high,15,Winter wheat,Loamy sand,Possible
+Vale of York,next 10 years,high,15,Potatoes,Clay loam,Suits
+Vale of York,next 10 years,high,15,Potatoes,Loamy sand,Possible
+Vale of York,next 10 years,high,15,Forage maize,any,Suits
+Vale of York,next 10 years,high,15,Soya,any,Possible
+Vale of York,next 10 years,high,15,Sunflower,any,Suits
+Vale of York,next 10 years,high,15,Wine grapes,any,Possible
+Vale of York,around 2046,low,01,Winter wheat,Clay loam,Suits
+Vale of York,around 2046,low,01,Winter wheat,Loamy sand,Possible
+Vale of York,around 2046,low,01,Potatoes,Clay loam,Suits
+Vale of York,around 2046,low,01,Potatoes,Loamy sand,Possible
+Vale of York,around 2046,low,01,Forage maize,any,Suits
+Vale of York,around 2046,low,01,Soya,any,Possible
+Vale of York,around 2046,low,01,Sunflower,any,Suits
+Vale of York,around 2046,low,01,Wine grapes,any,Suits
+Vale of York,around 2046,low,04,Winter wheat,Clay loam,Suits
+Vale of York,around 2046,low,04,Winter wheat,Loamy sand,Possible
+Vale of York,around 2046,low,04,Potatoes,Clay loam,Suits
+Vale of York,around 2046,low,04,Potatoes,Loamy sand,Possible
+Vale of York,around 2046,low,04,Forage maize,any,Suits
+Vale of York,around 2046,low,04,Soya,any,Possible
+Vale of York,around 2046,low,04,Sunflower,any,Suits
+Vale of York,around 2046,low,04,Wine grapes,any,Suits
+Vale of York,around 2046,low,06,Winter wheat,Clay loam,Suits
+Vale of York,around 2046,low,06,Winter wheat,Loamy sand,Possible
+Vale of York,around 2046,low,06,Potatoes,Clay loam,Suits
+Vale of York,around 2046,low,06,Potatoes,Loamy sand,Possible
+Vale of York,around 2046,low,06,Forage maize,any,Suits
+Vale of York,around 2046,low,06,Soya,any,Possible
+Vale of York,around 2046,low,06,Sunflower,any,Suits
+Vale of York,around 2046,low,06,Wine grapes,any,Suits
+Vale of York,around 2046,low,15,Winter wheat,Clay loam,Suits
+Vale of York,around 2046,low,15,Winter wheat,Loamy sand,Possible
+Vale of York,around 2046,low,15,Potatoes,Clay loam,Suits
+Vale of York,around 2046,low,15,Potatoes,Loamy sand,Possible
+Vale of York,around 2046,low,15,Forage maize,any,Suits
+Vale of York,around 2046,low,15,Soya,any,Possible
+Vale of York,around 2046,low,15,Sunflower,any,Possible
+Vale of York,around 2046,low,15,Wine grapes,any,Possible
+Vale of York,around 2046,high,01,Winter wheat,Clay loam,Suits
+Vale of York,around 2046,high,01,Winter wheat,Loamy sand,Possible
+Vale of York,around 2046,high,01,Potatoes,Clay loam,Possible
+Vale of York,around 2046,high,01,Potatoes,Loamy sand,Possible
+Vale of York,around 2046,high,01,Forage maize,any,Suits
+Vale of York,around 2046,high,01,Soya,any,Suits
+Vale of York,around 2046,high,01,Sunflower,any,Suits
+Vale of York,around 2046,high,01,Wine grapes,any,Suits
+Vale of York,around 2046,high,04,Winter wheat,Clay loam,Suits
+Vale of York,around 2046,high,04,Winter wheat,Loamy sand,Unsuitable
+Vale of York,around 2046,high,04,Potatoes,Clay loam,Possible
+Vale of York,around 2046,high,04,Potatoes,Loamy sand,Possible
+Vale of York,around 2046,high,04,Forage maize,any,Suits
+Vale of York,around 2046,high,04,Soya,any,Suits
+Vale of York,around 2046,high,04,Sunflower,any,Suits
+Vale of York,around 2046,high,04,Wine grapes,any,Suits
+Vale of York,around 2046,high,06,Winter wheat,Clay loam,Suits
+Vale of York,around 2046,high,06,Winter wheat,Loamy sand,Possible
+Vale of York,around 2046,high,06,Potatoes,Clay loam,Suits
+Vale of York,around 2046,high,06,Potatoes,Loamy sand,Possible
+Vale of York,around 2046,high,06,Forage maize,any,Suits
+Vale of York,around 2046,high,06,Soya,any,Suits
+Vale of York,around 2046,high,06,Sunflower,any,Suits
+Vale of York,around 2046,high,06,Wine grapes,any,Suits
+Vale of York,around 2046,high,15,Winter wheat,Clay loam,Suits
+Vale of York,around 2046,high,15,Winter wheat,Loamy sand,Unsuitable
+Vale of York,around 2046,high,15,Potatoes,Clay loam,Possible
+Vale of York,around 2046,high,15,Potatoes,Loamy sand,Possible
+Vale of York,around 2046,high,15,Forage maize,any,Suits
+Vale of York,around 2046,high,15,Soya,any,Suits
+Vale of York,around 2046,high,15,Sunflower,any,Suits
+Vale of York,around 2046,high,15,Wine grapes,any,Suits
+Ayrshire,now,recorded,recorded,Winter wheat,Clay loam,Suits
+Ayrshire,now,recorded,recorded,Winter wheat,Loamy sand,Suits
+Ayrshire,now,recorded,recorded,Potatoes,Clay loam,Suits
+Ayrshire,now,recorded,recorded,Potatoes,Loamy sand,Suits
+Ayrshire,now,recorded,recorded,Forage maize,any,Unsuitable
+Ayrshire,now,recorded,recorded,Soya,any,Unsuitable
+Ayrshire,now,recorded,recorded,Sunflower,any,Unsuitable
+Ayrshire,now,recorded,recorded,Wine grapes,any,Unsuitable
+Ayrshire,next 10 years,low,01,Winter wheat,Clay loam,Suits
+Ayrshire,next 10 years,low,01,Winter wheat,Loamy sand,Suits
+Ayrshire,next 10 years,low,01,Potatoes,Clay loam,Suits
+Ayrshire,next 10 years,low,01,Potatoes,Loamy sand,Suits
+Ayrshire,next 10 years,low,01,Forage maize,any,Unsuitable
+Ayrshire,next 10 years,low,01,Soya,any,Unsuitable
+Ayrshire,next 10 years,low,01,Sunflower,any,Unsuitable
+Ayrshire,next 10 years,low,01,Wine grapes,any,Unsuitable
+Ayrshire,next 10 years,low,04,Winter wheat,Clay loam,Suits
+Ayrshire,next 10 years,low,04,Winter wheat,Loamy sand,Suits
+Ayrshire,next 10 years,low,04,Potatoes,Clay loam,Suits
+Ayrshire,next 10 years,low,04,Potatoes,Loamy sand,Suits
+Ayrshire,next 10 years,low,04,Forage maize,any,Unsuitable
+Ayrshire,next 10 years,low,04,Soya,any,Unsuitable
+Ayrshire,next 10 years,low,04,Sunflower,any,Unsuitable
+Ayrshire,next 10 years,low,04,Wine grapes,any,Unsuitable
+Ayrshire,next 10 years,low,06,Winter wheat,Clay loam,Suits
+Ayrshire,next 10 years,low,06,Winter wheat,Loamy sand,Suits
+Ayrshire,next 10 years,low,06,Potatoes,Clay loam,Suits
+Ayrshire,next 10 years,low,06,Potatoes,Loamy sand,Suits
+Ayrshire,next 10 years,low,06,Forage maize,any,Unsuitable
+Ayrshire,next 10 years,low,06,Soya,any,Unsuitable
+Ayrshire,next 10 years,low,06,Sunflower,any,Unsuitable
+Ayrshire,next 10 years,low,06,Wine grapes,any,Unsuitable
+Ayrshire,next 10 years,low,15,Winter wheat,Clay loam,Suits
+Ayrshire,next 10 years,low,15,Winter wheat,Loamy sand,Suits
+Ayrshire,next 10 years,low,15,Potatoes,Clay loam,Suits
+Ayrshire,next 10 years,low,15,Potatoes,Loamy sand,Suits
+Ayrshire,next 10 years,low,15,Forage maize,any,Unsuitable
+Ayrshire,next 10 years,low,15,Soya,any,Unsuitable
+Ayrshire,next 10 years,low,15,Sunflower,any,Unsuitable
+Ayrshire,next 10 years,low,15,Wine grapes,any,Unsuitable
+Ayrshire,next 10 years,high,01,Winter wheat,Clay loam,Suits
+Ayrshire,next 10 years,high,01,Winter wheat,Loamy sand,Suits
+Ayrshire,next 10 years,high,01,Potatoes,Clay loam,Suits
+Ayrshire,next 10 years,high,01,Potatoes,Loamy sand,Suits
+Ayrshire,next 10 years,high,01,Forage maize,any,Possible
+Ayrshire,next 10 years,high,01,Soya,any,Unsuitable
+Ayrshire,next 10 years,high,01,Sunflower,any,Unsuitable
+Ayrshire,next 10 years,high,01,Wine grapes,any,Unsuitable
+Ayrshire,next 10 years,high,04,Winter wheat,Clay loam,Suits
+Ayrshire,next 10 years,high,04,Winter wheat,Loamy sand,Suits
+Ayrshire,next 10 years,high,04,Potatoes,Clay loam,Suits
+Ayrshire,next 10 years,high,04,Potatoes,Loamy sand,Suits
+Ayrshire,next 10 years,high,04,Forage maize,any,Unsuitable
+Ayrshire,next 10 years,high,04,Soya,any,Unsuitable
+Ayrshire,next 10 years,high,04,Sunflower,any,Unsuitable
+Ayrshire,next 10 years,high,04,Wine grapes,any,Unsuitable
+Ayrshire,next 10 years,high,06,Winter wheat,Clay loam,Suits
+Ayrshire,next 10 years,high,06,Winter wheat,Loamy sand,Suits
+Ayrshire,next 10 years,high,06,Potatoes,Clay loam,Suits
+Ayrshire,next 10 years,high,06,Potatoes,Loamy sand,Suits
+Ayrshire,next 10 years,high,06,Forage maize,any,Unsuitable
+Ayrshire,next 10 years,high,06,Soya,any,Unsuitable
+Ayrshire,next 10 years,high,06,Sunflower,any,Unsuitable
+Ayrshire,next 10 years,high,06,Wine grapes,any,Unsuitable
+Ayrshire,next 10 years,high,15,Winter wheat,Clay loam,Suits
+Ayrshire,next 10 years,high,15,Winter wheat,Loamy sand,Suits
+Ayrshire,next 10 years,high,15,Potatoes,Clay loam,Suits
+Ayrshire,next 10 years,high,15,Potatoes,Loamy sand,Suits
+Ayrshire,next 10 years,high,15,Forage maize,any,Unsuitable
+Ayrshire,next 10 years,high,15,Soya,any,Unsuitable
+Ayrshire,next 10 years,high,15,Sunflower,any,Unsuitable
+Ayrshire,next 10 years,high,15,Wine grapes,any,Unsuitable
+Ayrshire,around 2046,low,01,Winter wheat,Clay loam,Suits
+Ayrshire,around 2046,low,01,Winter wheat,Loamy sand,Suits
+Ayrshire,around 2046,low,01,Potatoes,Clay loam,Suits
+Ayrshire,around 2046,low,01,Potatoes,Loamy sand,Suits
+Ayrshire,around 2046,low,01,Forage maize,any,Unsuitable
+Ayrshire,around 2046,low,01,Soya,any,Unsuitable
+Ayrshire,around 2046,low,01,Sunflower,any,Unsuitable
+Ayrshire,around 2046,low,01,Wine grapes,any,Unsuitable
+Ayrshire,around 2046,low,04,Winter wheat,Clay loam,Suits
+Ayrshire,around 2046,low,04,Winter wheat,Loamy sand,Suits
+Ayrshire,around 2046,low,04,Potatoes,Clay loam,Suits
+Ayrshire,around 2046,low,04,Potatoes,Loamy sand,Suits
+Ayrshire,around 2046,low,04,Forage maize,any,Unsuitable
+Ayrshire,around 2046,low,04,Soya,any,Unsuitable
+Ayrshire,around 2046,low,04,Sunflower,any,Unsuitable
+Ayrshire,around 2046,low,04,Wine grapes,any,Unsuitable
+Ayrshire,around 2046,low,06,Winter wheat,Clay loam,Suits
+Ayrshire,around 2046,low,06,Winter wheat,Loamy sand,Suits
+Ayrshire,around 2046,low,06,Potatoes,Clay loam,Suits
+Ayrshire,around 2046,low,06,Potatoes,Loamy sand,Suits
+Ayrshire,around 2046,low,06,Forage maize,any,Unsuitable
+Ayrshire,around 2046,low,06,Soya,any,Unsuitable
+Ayrshire,around 2046,low,06,Sunflower,any,Unsuitable
+Ayrshire,around 2046,low,06,Wine grapes,any,Unsuitable
+Ayrshire,around 2046,low,15,Winter wheat,Clay loam,Suits
+Ayrshire,around 2046,low,15,Winter wheat,Loamy sand,Suits
+Ayrshire,around 2046,low,15,Potatoes,Clay loam,Suits
+Ayrshire,around 2046,low,15,Potatoes,Loamy sand,Suits
+Ayrshire,around 2046,low,15,Forage maize,any,Unsuitable
+Ayrshire,around 2046,low,15,Soya,any,Unsuitable
+Ayrshire,around 2046,low,15,Sunflower,any,Unsuitable
+Ayrshire,around 2046,low,15,Wine grapes,any,Unsuitable
+Ayrshire,around 2046,high,01,Winter wheat,Clay loam,Suits
+Ayrshire,around 2046,high,01,Winter wheat,Loamy sand,Suits
+Ayrshire,around 2046,high,01,Potatoes,Clay loam,Suits
+Ayrshire,around 2046,high,01,Potatoes,Loamy sand,Suits
+Ayrshire,around 2046,high,01,Forage maize,any,Suits
+Ayrshire,around 2046,high,01,Soya,any,Possible
+Ayrshire,around 2046,high,01,Sunflower,any,Possible
+Ayrshire,around 2046,high,01,Wine grapes,any,Possible
+Ayrshire,around 2046,high,04,Winter wheat,Clay loam,Suits
+Ayrshire,around 2046,high,04,Winter wheat,Loamy sand,Suits
+Ayrshire,around 2046,high,04,Potatoes,Clay loam,Suits
+Ayrshire,around 2046,high,04,Potatoes,Loamy sand,Suits
+Ayrshire,around 2046,high,04,Forage maize,any,Suits
+Ayrshire,around 2046,high,04,Soya,any,Possible
+Ayrshire,around 2046,high,04,Sunflower,any,Possible
+Ayrshire,around 2046,high,04,Wine grapes,any,Possible
+Ayrshire,around 2046,high,06,Winter wheat,Clay loam,Suits
+Ayrshire,around 2046,high,06,Winter wheat,Loamy sand,Suits
+Ayrshire,around 2046,high,06,Potatoes,Clay loam,Suits
+Ayrshire,around 2046,high,06,Potatoes,Loamy sand,Suits
+Ayrshire,around 2046,high,06,Forage maize,any,Possible
+Ayrshire,around 2046,high,06,Soya,any,Unsuitable
+Ayrshire,around 2046,high,06,Sunflower,any,Unsuitable
+Ayrshire,around 2046,high,06,Wine grapes,any,Unsuitable
+Ayrshire,around 2046,high,15,Winter wheat,Clay loam,Suits
+Ayrshire,around 2046,high,15,Winter wheat,Loamy sand,Suits
+Ayrshire,around 2046,high,15,Potatoes,Clay loam,Suits
+Ayrshire,around 2046,high,15,Potatoes,Loamy sand,Suits
+Ayrshire,around 2046,high,15,Forage maize,any,Possible
+Ayrshire,around 2046,high,15,Soya,any,Unsuitable
+Ayrshire,around 2046,high,15,Sunflower,any,Unsuitable
+Ayrshire,around 2046,high,15,Wine grapes,any,Unsuitable
+East Lothian,now,recorded,recorded,Winter wheat,Clay loam,Suits
+East Lothian,now,recorded,recorded,Winter wheat,Loamy sand,Suits
+East Lothian,now,recorded,recorded,Potatoes,Clay loam,Suits
+East Lothian,now,recorded,recorded,Potatoes,Loamy sand,Suits
+East Lothian,now,recorded,recorded,Forage maize,any,Unsuitable
+East Lothian,now,recorded,recorded,Soya,any,Unsuitable
+East Lothian,now,recorded,recorded,Sunflower,any,Unsuitable
+East Lothian,now,recorded,recorded,Wine grapes,any,Unsuitable
+East Lothian,next 10 years,low,01,Winter wheat,Clay loam,Suits
+East Lothian,next 10 years,low,01,Winter wheat,Loamy sand,Suits
+East Lothian,next 10 years,low,01,Potatoes,Clay loam,Suits
+East Lothian,next 10 years,low,01,Potatoes,Loamy sand,Suits
+East Lothian,next 10 years,low,01,Forage maize,any,Unsuitable
+East Lothian,next 10 years,low,01,Soya,any,Unsuitable
+East Lothian,next 10 years,low,01,Sunflower,any,Unsuitable
+East Lothian,next 10 years,low,01,Wine grapes,any,Unsuitable
+East Lothian,next 10 years,low,04,Winter wheat,Clay loam,Suits
+East Lothian,next 10 years,low,04,Winter wheat,Loamy sand,Suits
+East Lothian,next 10 years,low,04,Potatoes,Clay loam,Suits
+East Lothian,next 10 years,low,04,Potatoes,Loamy sand,Suits
+East Lothian,next 10 years,low,04,Forage maize,any,Unsuitable
+East Lothian,next 10 years,low,04,Soya,any,Unsuitable
+East Lothian,next 10 years,low,04,Sunflower,any,Unsuitable
+East Lothian,next 10 years,low,04,Wine grapes,any,Unsuitable
+East Lothian,next 10 years,low,06,Winter wheat,Clay loam,Suits
+East Lothian,next 10 years,low,06,Winter wheat,Loamy sand,Suits
+East Lothian,next 10 years,low,06,Potatoes,Clay loam,Suits
+East Lothian,next 10 years,low,06,Potatoes,Loamy sand,Suits
+East Lothian,next 10 years,low,06,Forage maize,any,Unsuitable
+East Lothian,next 10 years,low,06,Soya,any,Unsuitable
+East Lothian,next 10 years,low,06,Sunflower,any,Unsuitable
+East Lothian,next 10 years,low,06,Wine grapes,any,Unsuitable
+East Lothian,next 10 years,low,15,Winter wheat,Clay loam,Suits
+East Lothian,next 10 years,low,15,Winter wheat,Loamy sand,Suits
+East Lothian,next 10 years,low,15,Potatoes,Clay loam,Suits
+East Lothian,next 10 years,low,15,Potatoes,Loamy sand,Suits
+East Lothian,next 10 years,low,15,Forage maize,any,Unsuitable
+East Lothian,next 10 years,low,15,Soya,any,Unsuitable
+East Lothian,next 10 years,low,15,Sunflower,any,Unsuitable
+East Lothian,next 10 years,low,15,Wine grapes,any,Unsuitable
+East Lothian,next 10 years,high,01,Winter wheat,Clay loam,Suits
+East Lothian,next 10 years,high,01,Winter wheat,Loamy sand,Suits
+East Lothian,next 10 years,high,01,Potatoes,Clay loam,Suits
+East Lothian,next 10 years,high,01,Potatoes,Loamy sand,Suits
+East Lothian,next 10 years,high,01,Forage maize,any,Possible
+East Lothian,next 10 years,high,01,Soya,any,Unsuitable
+East Lothian,next 10 years,high,01,Sunflower,any,Unsuitable
+East Lothian,next 10 years,high,01,Wine grapes,any,Unsuitable
+East Lothian,next 10 years,high,04,Winter wheat,Clay loam,Suits
+East Lothian,next 10 years,high,04,Winter wheat,Loamy sand,Suits
+East Lothian,next 10 years,high,04,Potatoes,Clay loam,Suits
+East Lothian,next 10 years,high,04,Potatoes,Loamy sand,Suits
+East Lothian,next 10 years,high,04,Forage maize,any,Unsuitable
+East Lothian,next 10 years,high,04,Soya,any,Unsuitable
+East Lothian,next 10 years,high,04,Sunflower,any,Unsuitable
+East Lothian,next 10 years,high,04,Wine grapes,any,Unsuitable
+East Lothian,next 10 years,high,06,Winter wheat,Clay loam,Suits
+East Lothian,next 10 years,high,06,Winter wheat,Loamy sand,Suits
+East Lothian,next 10 years,high,06,Potatoes,Clay loam,Suits
+East Lothian,next 10 years,high,06,Potatoes,Loamy sand,Suits
+East Lothian,next 10 years,high,06,Forage maize,any,Unsuitable
+East Lothian,next 10 years,high,06,Soya,any,Unsuitable
+East Lothian,next 10 years,high,06,Sunflower,any,Unsuitable
+East Lothian,next 10 years,high,06,Wine grapes,any,Unsuitable
+East Lothian,next 10 years,high,15,Winter wheat,Clay loam,Suits
+East Lothian,next 10 years,high,15,Winter wheat,Loamy sand,Suits
+East Lothian,next 10 years,high,15,Potatoes,Clay loam,Suits
+East Lothian,next 10 years,high,15,Potatoes,Loamy sand,Suits
+East Lothian,next 10 years,high,15,Forage maize,any,Unsuitable
+East Lothian,next 10 years,high,15,Soya,any,Unsuitable
+East Lothian,next 10 years,high,15,Sunflower,any,Unsuitable
+East Lothian,next 10 years,high,15,Wine grapes,any,Unsuitable
+East Lothian,around 2046,low,01,Winter wheat,Clay loam,Suits
+East Lothian,around 2046,low,01,Winter wheat,Loamy sand,Suits
+East Lothian,around 2046,low,01,Potatoes,Clay loam,Suits
+East Lothian,around 2046,low,01,Potatoes,Loamy sand,Suits
+East Lothian,around 2046,low,01,Forage maize,any,Unsuitable
+East Lothian,around 2046,low,01,Soya,any,Unsuitable
+East Lothian,around 2046,low,01,Sunflower,any,Unsuitable
+East Lothian,around 2046,low,01,Wine grapes,any,Unsuitable
+East Lothian,around 2046,low,04,Winter wheat,Clay loam,Suits
+East Lothian,around 2046,low,04,Winter wheat,Loamy sand,Suits
+East Lothian,around 2046,low,04,Potatoes,Clay loam,Suits
+East Lothian,around 2046,low,04,Potatoes,Loamy sand,Suits
+East Lothian,around 2046,low,04,Forage maize,any,Unsuitable
+East Lothian,around 2046,low,04,Soya,any,Unsuitable
+East Lothian,around 2046,low,04,Sunflower,any,Unsuitable
+East Lothian,around 2046,low,04,Wine grapes,any,Unsuitable
+East Lothian,around 2046,low,06,Winter wheat,Clay loam,Suits
+East Lothian,around 2046,low,06,Winter wheat,Loamy sand,Suits
+East Lothian,around 2046,low,06,Potatoes,Clay loam,Suits
+East Lothian,around 2046,low,06,Potatoes,Loamy sand,Suits
+East Lothian,around 2046,low,06,Forage maize,any,Unsuitable
+East Lothian,around 2046,low,06,Soya,any,Unsuitable
+East Lothian,around 2046,low,06,Sunflower,any,Unsuitable
+East Lothian,around 2046,low,06,Wine grapes,any,Unsuitable
+East Lothian,around 2046,low,15,Winter wheat,Clay loam,Suits
+East Lothian,around 2046,low,15,Winter wheat,Loamy sand,Suits
+East Lothian,around 2046,low,15,Potatoes,Clay loam,Suits
+East Lothian,around 2046,low,15,Potatoes,Loamy sand,Suits
+East Lothian,around 2046,low,15,Forage maize,any,Unsuitable
+East Lothian,around 2046,low,15,Soya,any,Unsuitable
+East Lothian,around 2046,low,15,Sunflower,any,Unsuitable
+East Lothian,around 2046,low,15,Wine grapes,any,Unsuitable
+East Lothian,around 2046,high,01,Winter wheat,Clay loam,Suits
+East Lothian,around 2046,high,01,Winter wheat,Loamy sand,Suits
+East Lothian,around 2046,high,01,Potatoes,Clay loam,Suits
+East Lothian,around 2046,high,01,Potatoes,Loamy sand,Possible
+East Lothian,around 2046,high,01,Forage maize,any,Possible
+East Lothian,around 2046,high,01,Soya,any,Possible
+East Lothian,around 2046,high,01,Sunflower,any,Unsuitable
+East Lothian,around 2046,high,01,Wine grapes,any,Possible
+East Lothian,around 2046,high,04,Winter wheat,Clay loam,Suits
+East Lothian,around 2046,high,04,Winter wheat,Loamy sand,Suits
+East Lothian,around 2046,high,04,Potatoes,Clay loam,Suits
+East Lothian,around 2046,high,04,Potatoes,Loamy sand,Suits
+East Lothian,around 2046,high,04,Forage maize,any,Possible
+East Lothian,around 2046,high,04,Soya,any,Possible
+East Lothian,around 2046,high,04,Sunflower,any,Unsuitable
+East Lothian,around 2046,high,04,Wine grapes,any,Possible
+East Lothian,around 2046,high,06,Winter wheat,Clay loam,Suits
+East Lothian,around 2046,high,06,Winter wheat,Loamy sand,Suits
+East Lothian,around 2046,high,06,Potatoes,Clay loam,Suits
+East Lothian,around 2046,high,06,Potatoes,Loamy sand,Suits
+East Lothian,around 2046,high,06,Forage maize,any,Possible
+East Lothian,around 2046,high,06,Soya,any,Unsuitable
+East Lothian,around 2046,high,06,Sunflower,any,Unsuitable
+East Lothian,around 2046,high,06,Wine grapes,any,Unsuitable
+East Lothian,around 2046,high,15,Winter wheat,Clay loam,Suits
+East Lothian,around 2046,high,15,Winter wheat,Loamy sand,Suits
+East Lothian,around 2046,high,15,Potatoes,Clay loam,Suits
+East Lothian,around 2046,high,15,Potatoes,Loamy sand,Suits
+East Lothian,around 2046,high,15,Forage maize,any,Possible
+East Lothian,around 2046,high,15,Soya,any,Unsuitable
+East Lothian,around 2046,high,15,Sunflower,any,Unsuitable
+East Lothian,around 2046,high,15,Wine grapes,any,Unsuitable
+Aberdeenshire,now,recorded,recorded,Winter wheat,Clay loam,Suits
+Aberdeenshire,now,recorded,recorded,Winter wheat,Loamy sand,Suits
+Aberdeenshire,now,recorded,recorded,Potatoes,Clay loam,Suits
+Aberdeenshire,now,recorded,recorded,Potatoes,Loamy sand,Suits
+Aberdeenshire,now,recorded,recorded,Forage maize,any,Unsuitable
+Aberdeenshire,now,recorded,recorded,Soya,any,Unsuitable
+Aberdeenshire,now,recorded,recorded,Sunflower,any,Unsuitable
+Aberdeenshire,now,recorded,recorded,Wine grapes,any,Unsuitable
+Aberdeenshire,next 10 years,low,01,Winter wheat,Clay loam,Suits
+Aberdeenshire,next 10 years,low,01,Winter wheat,Loamy sand,Suits
+Aberdeenshire,next 10 years,low,01,Potatoes,Clay loam,Suits
+Aberdeenshire,next 10 years,low,01,Potatoes,Loamy sand,Suits
+Aberdeenshire,next 10 years,low,01,Forage maize,any,Unsuitable
+Aberdeenshire,next 10 years,low,01,Soya,any,Unsuitable
+Aberdeenshire,next 10 years,low,01,Sunflower,any,Unsuitable
+Aberdeenshire,next 10 years,low,01,Wine grapes,any,Unsuitable
+Aberdeenshire,next 10 years,low,04,Winter wheat,Clay loam,Suits
+Aberdeenshire,next 10 years,low,04,Winter wheat,Loamy sand,Suits
+Aberdeenshire,next 10 years,low,04,Potatoes,Clay loam,Suits
+Aberdeenshire,next 10 years,low,04,Potatoes,Loamy sand,Suits
+Aberdeenshire,next 10 years,low,04,Forage maize,any,Unsuitable
+Aberdeenshire,next 10 years,low,04,Soya,any,Unsuitable
+Aberdeenshire,next 10 years,low,04,Sunflower,any,Unsuitable
+Aberdeenshire,next 10 years,low,04,Wine grapes,any,Unsuitable
+Aberdeenshire,next 10 years,low,06,Winter wheat,Clay loam,Suits
+Aberdeenshire,next 10 years,low,06,Winter wheat,Loamy sand,Suits
+Aberdeenshire,next 10 years,low,06,Potatoes,Clay loam,Suits
+Aberdeenshire,next 10 years,low,06,Potatoes,Loamy sand,Suits
+Aberdeenshire,next 10 years,low,06,Forage maize,any,Unsuitable
+Aberdeenshire,next 10 years,low,06,Soya,any,Unsuitable
+Aberdeenshire,next 10 years,low,06,Sunflower,any,Unsuitable
+Aberdeenshire,next 10 years,low,06,Wine grapes,any,Unsuitable
+Aberdeenshire,next 10 years,low,15,Winter wheat,Clay loam,Suits
+Aberdeenshire,next 10 years,low,15,Winter wheat,Loamy sand,Suits
+Aberdeenshire,next 10 years,low,15,Potatoes,Clay loam,Suits
+Aberdeenshire,next 10 years,low,15,Potatoes,Loamy sand,Suits
+Aberdeenshire,next 10 years,low,15,Forage maize,any,Unsuitable
+Aberdeenshire,next 10 years,low,15,Soya,any,Unsuitable
+Aberdeenshire,next 10 years,low,15,Sunflower,any,Unsuitable
+Aberdeenshire,next 10 years,low,15,Wine grapes,any,Unsuitable
+Aberdeenshire,next 10 years,high,01,Winter wheat,Clay loam,Suits
+Aberdeenshire,next 10 years,high,01,Winter wheat,Loamy sand,Suits
+Aberdeenshire,next 10 years,high,01,Potatoes,Clay loam,Suits
+Aberdeenshire,next 10 years,high,01,Potatoes,Loamy sand,Suits
+Aberdeenshire,next 10 years,high,01,Forage maize,any,Unsuitable
+Aberdeenshire,next 10 years,high,01,Soya,any,Unsuitable
+Aberdeenshire,next 10 years,high,01,Sunflower,any,Unsuitable
+Aberdeenshire,next 10 years,high,01,Wine grapes,any,Unsuitable
+Aberdeenshire,next 10 years,high,04,Winter wheat,Clay loam,Suits
+Aberdeenshire,next 10 years,high,04,Winter wheat,Loamy sand,Suits
+Aberdeenshire,next 10 years,high,04,Potatoes,Clay loam,Suits
+Aberdeenshire,next 10 years,high,04,Potatoes,Loamy sand,Suits
+Aberdeenshire,next 10 years,high,04,Forage maize,any,Unsuitable
+Aberdeenshire,next 10 years,high,04,Soya,any,Unsuitable
+Aberdeenshire,next 10 years,high,04,Sunflower,any,Unsuitable
+Aberdeenshire,next 10 years,high,04,Wine grapes,any,Unsuitable
+Aberdeenshire,next 10 years,high,06,Winter wheat,Clay loam,Suits
+Aberdeenshire,next 10 years,high,06,Winter wheat,Loamy sand,Suits
+Aberdeenshire,next 10 years,high,06,Potatoes,Clay loam,Suits
+Aberdeenshire,next 10 years,high,06,Potatoes,Loamy sand,Suits
+Aberdeenshire,next 10 years,high,06,Forage maize,any,Unsuitable
+Aberdeenshire,next 10 years,high,06,Soya,any,Unsuitable
+Aberdeenshire,next 10 years,high,06,Sunflower,any,Unsuitable
+Aberdeenshire,next 10 years,high,06,Wine grapes,any,Unsuitable
+Aberdeenshire,next 10 years,high,15,Winter wheat,Clay loam,Suits
+Aberdeenshire,next 10 years,high,15,Winter wheat,Loamy sand,Suits
+Aberdeenshire,next 10 years,high,15,Potatoes,Clay loam,Suits
+Aberdeenshire,next 10 years,high,15,Potatoes,Loamy sand,Suits
+Aberdeenshire,next 10 years,high,15,Forage maize,any,Unsuitable
+Aberdeenshire,next 10 years,high,15,Soya,any,Unsuitable
+Aberdeenshire,next 10 years,high,15,Sunflower,any,Unsuitable
+Aberdeenshire,next 10 years,high,15,Wine grapes,any,Unsuitable
+Aberdeenshire,around 2046,low,01,Winter wheat,Clay loam,Suits
+Aberdeenshire,around 2046,low,01,Winter wheat,Loamy sand,Suits
+Aberdeenshire,around 2046,low,01,Potatoes,Clay loam,Suits
+Aberdeenshire,around 2046,low,01,Potatoes,Loamy sand,Suits
+Aberdeenshire,around 2046,low,01,Forage maize,any,Unsuitable
+Aberdeenshire,around 2046,low,01,Soya,any,Unsuitable
+Aberdeenshire,around 2046,low,01,Sunflower,any,Unsuitable
+Aberdeenshire,around 2046,low,01,Wine grapes,any,Unsuitable
+Aberdeenshire,around 2046,low,04,Winter wheat,Clay loam,Suits
+Aberdeenshire,around 2046,low,04,Winter wheat,Loamy sand,Suits
+Aberdeenshire,around 2046,low,04,Potatoes,Clay loam,Suits
+Aberdeenshire,around 2046,low,04,Potatoes,Loamy sand,Suits
+Aberdeenshire,around 2046,low,04,Forage maize,any,Unsuitable
+Aberdeenshire,around 2046,low,04,Soya,any,Unsuitable
+Aberdeenshire,around 2046,low,04,Sunflower,any,Unsuitable
+Aberdeenshire,around 2046,low,04,Wine grapes,any,Unsuitable
+Aberdeenshire,around 2046,low,06,Winter wheat,Clay loam,Suits
+Aberdeenshire,around 2046,low,06,Winter wheat,Loamy sand,Suits
+Aberdeenshire,around 2046,low,06,Potatoes,Clay loam,Suits
+Aberdeenshire,around 2046,low,06,Potatoes,Loamy sand,Suits
+Aberdeenshire,around 2046,low,06,Forage maize,any,Unsuitable
+Aberdeenshire,around 2046,low,06,Soya,any,Unsuitable
+Aberdeenshire,around 2046,low,06,Sunflower,any,Unsuitable
+Aberdeenshire,around 2046,low,06,Wine grapes,any,Unsuitable
+Aberdeenshire,around 2046,low,15,Winter wheat,Clay loam,Suits
+Aberdeenshire,around 2046,low,15,Winter wheat,Loamy sand,Suits
+Aberdeenshire,around 2046,low,15,Potatoes,Clay loam,Suits
+Aberdeenshire,around 2046,low,15,Potatoes,Loamy sand,Suits
+Aberdeenshire,around 2046,low,15,Forage maize,any,Unsuitable
+Aberdeenshire,around 2046,low,15,Soya,any,Unsuitable
+Aberdeenshire,around 2046,low,15,Sunflower,any,Unsuitable
+Aberdeenshire,around 2046,low,15,Wine grapes,any,Unsuitable
+Aberdeenshire,around 2046,high,01,Winter wheat,Clay loam,Suits
+Aberdeenshire,around 2046,high,01,Winter wheat,Loamy sand,Suits
+Aberdeenshire,around 2046,high,01,Potatoes,Clay loam,Suits
+Aberdeenshire,around 2046,high,01,Potatoes,Loamy sand,Suits
+Aberdeenshire,around 2046,high,01,Forage maize,any,Possible
+Aberdeenshire,around 2046,high,01,Soya,any,Unsuitable
+Aberdeenshire,around 2046,high,01,Sunflower,any,Unsuitable
+Aberdeenshire,around 2046,high,01,Wine grapes,any,Unsuitable
+Aberdeenshire,around 2046,high,04,Winter wheat,Clay loam,Suits
+Aberdeenshire,around 2046,high,04,Winter wheat,Loamy sand,Suits
+Aberdeenshire,around 2046,high,04,Potatoes,Clay loam,Suits
+Aberdeenshire,around 2046,high,04,Potatoes,Loamy sand,Suits
+Aberdeenshire,around 2046,high,04,Forage maize,any,Possible
+Aberdeenshire,around 2046,high,04,Soya,any,Unsuitable
+Aberdeenshire,around 2046,high,04,Sunflower,any,Unsuitable
+Aberdeenshire,around 2046,high,04,Wine grapes,any,Unsuitable
+Aberdeenshire,around 2046,high,06,Winter wheat,Clay loam,Suits
+Aberdeenshire,around 2046,high,06,Winter wheat,Loamy sand,Suits
+Aberdeenshire,around 2046,high,06,Potatoes,Clay loam,Suits
+Aberdeenshire,around 2046,high,06,Potatoes,Loamy sand,Suits
+Aberdeenshire,around 2046,high,06,Forage maize,any,Unsuitable
+Aberdeenshire,around 2046,high,06,Soya,any,Unsuitable
+Aberdeenshire,around 2046,high,06,Sunflower,any,Unsuitable
+Aberdeenshire,around 2046,high,06,Wine grapes,any,Unsuitable
+Aberdeenshire,around 2046,high,15,Winter wheat,Clay loam,Suits
+Aberdeenshire,around 2046,high,15,Winter wheat,Loamy sand,Suits
+Aberdeenshire,around 2046,high,15,Potatoes,Clay loam,Suits
+Aberdeenshire,around 2046,high,15,Potatoes,Loamy sand,Suits
+Aberdeenshire,around 2046,high,15,Forage maize,any,Unsuitable
+Aberdeenshire,around 2046,high,15,Soya,any,Unsuitable
+Aberdeenshire,around 2046,high,15,Sunflower,any,Unsuitable
+Aberdeenshire,around 2046,high,15,Wine grapes,any,Unsuitable

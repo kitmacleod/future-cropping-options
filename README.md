@@ -1,9 +1,90 @@
 # Future cropping options (DRAFT)
 
-Draft Quarto pages. Not advice, and not yet checked by specialists.
+Which crops could suit a place in the UK now, over the next 10 years, and around 2046?
 
-- Text for each page is in `_content/`. Results tables are in `_tables/`, written by `code/irrigation-and-sunflower.py`.
-- Comments and corrections are welcome as GitHub issues.
-- Build the site with `quarto render`. Build the single-page copy with `quarto render one-page.qmd`.
-- Run `code/crop-rules-check.py` first. It downloads the weather data and writes the original ratings. `code/irrigation-and-sunflower.py` then replaces the sunflower ratings and adds the water figures. Set the environment variable `CS_WORKDIR` to an empty folder and run both from inside it. Results are written to `crop-rules/` and `draft-pages/_tables/` there. The scripts need Python with numpy, pandas, h5py and pyproj, plus curl.
-- The built site is in `docs/`, which GitHub Pages serves.
+This is early work. It is not advice, and no specialist has checked it yet.
+
+- **Read the results:** https://kitmacleod.github.io/future-cropping-options/
+- **How it works, step by step:** [Methodology](https://kitmacleod.github.io/future-cropping-options/methodology.html)
+- **Comments and corrections:** please open a GitHub issue
+
+## Where things are
+
+| Folder | What it holds |
+| --- | --- |
+| `rules/` | The crop rules, soils and irrigation figures, with their sources. **Start here if you know about crops** |
+| `src/cropping_options/` | The code that applies the rules |
+| `data/` | Results and weather ([what each column means](data/README.md)) |
+| `checks/` | Scripts behind the checks quoted on the site |
+| `tests/` | Automated tests |
+| `_content/`, `_tables/`, `*.qmd` | Text and tables for the website |
+| `docs/` | The built website, which GitHub Pages serves |
+
+## How the code fits together
+
+```text
+data/weather/*.csv.gz        rules/*.toml
+        |                         |
+   weather.py                     |
+   recorded weather, and          |
+   the same shifted to            |
+   each future                    |
+        |                         |
+        +--> warmth.py  --> rules.py    one rating
+        |                         |
+        +--> water.py             |     dryness and irrigation need
+                 |                |
+                 +--> results.py <+     every place, period and future
+                          |
+                      pages.py          tables for the website
+```
+
+`settings.py` holds the locations and time periods. `download.py` fetches the weather from its source.
+
+## Run it
+
+You need Python 3.11 or later.
+
+```sh
+python -m venv .venv
+source .venv/bin/activate        # on Windows: .venv\Scripts\activate
+pip install -e ".[dev]"
+
+python -m cropping_options       # writes data/*.csv and _tables/*.md, in a few seconds
+pytest                           # runs the tests
+```
+
+To repeat the checks quoted on the site:
+
+```sh
+python checks/method_checks.py
+
+pip install -e ".[checks]"
+python checks/field_outlines.py  # downloads about 250 MB
+```
+
+### Fetch the weather again
+
+You do not need to do this, because the weather for the 12 points is in `data/weather/`. If you add a location in `settings.py`, you do:
+
+```sh
+pip install -e ".[download]"
+python -m cropping_options download   # downloads about 25 GB, keeps about 1 MB
+```
+
+The files come from the [CEDA archive](https://catalogue.ceda.ac.uk/), which may ask for a free account. If so, create an access token there and set it as `CEDA_TOKEN`. Each large file is deleted once the points have been read from it.
+
+## Change or add a rule
+
+1. Edit `rules/crop-rules.toml`. The notes at the top explain each field.
+2. Give the source, and set the status to `Draft`.
+3. Run `python -m cropping_options`, then look at what changed with `git diff _tables`.
+4. Run `pytest` and `quarto render`, then commit the lot together.
+
+## Build the website
+
+Install [Quarto](https://quarto.org), then run `quarto render`. For a single-page copy, run `quarto render one-page.qmd`.
+
+## Data credits
+
+HadUK-Grid (Met Office) and CHESS-SCAPE (UK Centre for Ecology & Hydrology), both under the [Open Government Licence](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). The files in `data/weather/` are extracts of these for 12 points, with units converted.

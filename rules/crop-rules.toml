@@ -1,0 +1,109 @@
+# The crop rules.
+#
+# This file is the only place the cut-offs are set. The code reads it to work out
+# the ratings, and the rules table on the Methodology page is written from it.
+# `in_words` is what readers see. Keep it in step with the figures below it: a
+# test checks that every cut-off is quoted there.
+#
+# To change a rule: edit it here, give the source, set `status` back to "Draft",
+# then run `python -m cropping_options`.
+#
+# There are two kinds of rule:
+#   kind = "warmth"  Is the growing season warm enough, in enough years?
+#   kind = "water"   Does the soil hold enough water for the crop's summer need?
+#
+# `share_of_years` is the share of the 20 years that must reach the cut-off
+# (0.8 means 8 years out of 10).
+#
+# status: "Draft", "First review done" or "Specialist approved".
+
+[[rule]]
+crop = "Winter wheat"
+kind = "water"
+status = "Draft"
+in_words = "Suits if the soil ends an average summer no more than 20 mm short of what the crop needs. Possible down to 50 mm short"
+evidence = "Official, but written to grade land, not to choose crops. May be too harsh on light land"
+sources = [
+  { name = "Land classification guidelines, 1988", url = "https://www.gov.wales/sites/default/files/publications/2026-09/atisn27336doc3_0.pdf" },
+]
+suits_if_shortfall_up_to_mm = 20
+possible_if_shortfall_up_to_mm = 50
+# Water the crop needs from the soil, in mm (1988 guidelines):
+#   constant - rain_factor * log10(April to September rain, mm)
+#            + warmth_factor * (April to September day degrees above 0 °C)
+need = { constant = 325.4, rain_factor = 162.3, warmth_factor = 0.08022 }
+
+[[rule]]
+crop = "Potatoes"
+kind = "water"
+status = "Draft"
+in_words = "Suits without irrigation if no more than 30 mm short. Possible with irrigation if drier. Unsuitable if January to June is too cold (under 1,125 day degrees above 0 °C)"
+evidence = "Good: two UK sources"
+sources = [
+  { name = "Land classification guidelines, 1988", url = "https://www.gov.wales/sites/default/files/publications/2026-09/atisn27336doc3_0.pdf" },
+  { name = "Cranfield study", url = "https://core.ac.uk/download/19542617.pdf" },
+]
+suits_if_shortfall_up_to_mm = 30
+# No lower limit: any larger shortfall is "possible", because it can be irrigated.
+possible_if_shortfall_up_to_mm = inf
+need = { constant = 326.4, rain_factor = 196.5, warmth_factor = 0.1127 }
+# Day degrees above 0 °C, January to June, averaged over the period.
+minimum_spring_warmth = 1125
+
+[[rule]]
+crop = "Forage maize"
+kind = "warmth"
+status = "Draft"
+in_words = "Suits if mid-April to mid-October gives 2,750 maize heat units in 8 years out of 10. Possible at 2,500"
+evidence = "Fair: trade guidance, not trials. Assumes no film"
+sources = [
+  { name = "Farmers Weekly", url = "https://www.fwi.co.uk/livestock/how-maize-ontario-heat-units-can-help-variety-selection" },
+  { name = "LG Seeds", url = "https://lgseeds.co.uk/heat-unit-map-aids-maize-variety-selection/" },
+]
+measure = "maize heat units"
+season = { first_day = "04-16", last_day = "10-15" }
+suits = { at_least = 2750, share_of_years = 0.8 }
+possible = { at_least = 2500, share_of_years = 0.8 }
+
+[[rule]]
+crop = "Soya"
+kind = "warmth"
+status = "Draft"
+in_words = "Suits if 16 May to 30 September gives 2,600 heat units in 8 years out of 10. Possible at 2,300"
+evidence = "Fair: based on the authors' experience"
+sources = [
+  { name = "Legume Hub", url = "https://legumehub.eu/is_article/growing-soybean-in-north-western-europe/" },
+]
+measure = "maize heat units"
+season = { first_day = "05-16", last_day = "09-30" } # our own choice
+suits = { at_least = 2600, share_of_years = 0.8 }
+possible = { at_least = 2300, share_of_years = 0.8 }
+
+[[rule]]
+crop = "Sunflower"
+kind = "warmth"
+status = "Draft"
+in_words = "Suits if mid-April to the end of September gives 1,400 day degrees above 6 °C in 8 years out of 10. Possible in 5 to 7"
+evidence = "Fair: trade guidance that growers use. Covers warmth only"
+sources = [
+  { name = "United Oilseeds, 2026", url = "https://www.unitedoilseeds.co.uk/images/uploads/documents/United_Oilseeds_Sunflower_Growing_Guide_2026.pdf" },
+  { name = "South East Farmer, 2026", url = "https://www.southeastfarmer.net/arable/why-not-try-growing-sunflowers-this-spring" },
+]
+measure = "day degrees above 6 °C"
+season = { first_day = "04-16", last_day = "09-30" }
+suits = { at_least = 1400, share_of_years = 0.8 }
+possible = { at_least = 1400, share_of_years = 0.5 }
+
+[[rule]]
+crop = "Wine grapes"
+kind = "warmth"
+status = "Draft"
+in_words = "Suits if April to October averages 14 °C in 8 years out of 10. Possible at 13 °C"
+evidence = "Good for warmth. Spring frost is not tested"
+sources = [
+  { name = "UK viticulture study", url = "https://eprints.lse.ac.uk/115706/1/ppp_57.pdf" },
+]
+measure = "average temperature"
+season = { first_day = "04-01", last_day = "10-31" }
+suits = { at_least = 14, share_of_years = 0.8 }
+possible = { at_least = 13, share_of_years = 0.8 }

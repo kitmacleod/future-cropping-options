@@ -1,0 +1,17 @@
+# Irrigation need in the driest year in five, in mm, by summer dryness, for a medium soil.
+#
+# Source: Table 1.8 of Environment Agency report W157 (about 2000).
+# https://assets.publishing.service.gov.uk/media/5a7c8056ed915d6969f45519/str-w157-e-e.pdf
+#
+# The table has 7 dryness bands. `band_edges_mm` are the 6 values between them:
+# the first need applies below 75 mm, the second from 75 to 100 mm, and the last
+# at 200 mm or more. Above 200 mm the report gives nothing further, so we show
+# the last value with a "+".
+
+band_edges_mm = [75, 100, 125, 150, 175, 200]
+
+[need_mm]
+"Maincrop potatoes" = [150, 165, 185, 200, 220, 235, 255]
+"Field vegetables" = [100, 115, 130, 145, 155, 170, 185]
+"Sugar beet" = [85, 100, 115, 130, 145, 160, 175]
+"Early potatoes" = [40, 45, 50, 50, 55, 60, 65]

@@ -74,47 +74,97 @@
     "href": "methodology.html",
     "title": "Methodology",
     "section": "",
-    "text": "This page is a draft. It is early work, open for comment. Please do not use it to make a cropping decision.\nEach crop has a written rule. We compare the rule with the weather and soil at a place, now and in the future. No artificial intelligence model decides the ratings.",
+    "text": "This page is a draft. It is early work, open for comment. Please do not use it to make a cropping decision.\nEach crop has a written rule. We compare the rule with the weather and soil at a place, now and in the future. No artificial intelligence model decides the ratings.\nThis page sets out every step, the sums behind it, and the choices we made ourselves. Each step links to the part of the code that does it.",
     "crumbs": [
       "Methodology"
     ]
   },
   {
-    "objectID": "methodology.html#the-rules",
-    "href": "methodology.html#the-rules",
+    "objectID": "methodology.html#the-method-in-brief",
+    "href": "methodology.html#the-method-in-brief",
     "title": "Methodology",
-    "section": "The rules",
-    "text": "The rules\nEvery rule is a draft. Each will be reviewed first by the project lead, then by a specialist, and those two stages are always shown separately.\n\n\n\nCrop\nRule\nSource\nHow good is the evidence?\n\n\n\n\nWinter wheat\nSuits if the soil ends an average summer no more than 20 mm short of what the crop needs. Possible down to 50 mm short\nLand classification guidelines, 1988\nOfficial, but written to grade land, not to choose crops. May be too harsh on light land\n\n\nPotatoes\nSuits without irrigation if no more than 30 mm short. Possible with irrigation if drier. Unsuitable if January to June is too cold (under 1,125 day degrees above 0 °C)\nSame guidelines and a Cranfield study\nGood: two UK sources\n\n\nForage maize\nSuits if mid-April to mid-October gives 2,750 maize heat units in 8 years out of 10. Possible at 2,500\nFarmers Weekly and LG Seeds\nFair: trade guidance, not trials. Assumes no film\n\n\nSoya\nSuits if 16 May to 30 September gives 2,600 heat units in 8 years out of 10. Possible at 2,300\nLegume Hub\nFair: based on the authors’ experience\n\n\nSunflower\nSuits if mid-April to the end of September gives 1,400 day degrees above 6 °C in 8 years out of 10. Possible in 5 to 7\nUnited Oilseeds, 2026 and South East Farmer, 2026\nFair: trade guidance that growers use. Covers warmth only\n\n\nWine grapes\nSuits if April to October averages 14 °C in 8 years out of 10. Possible at 13 °C\nUK viticulture study\nGood for warmth. Spring frost is not tested\n\n\n\nThe “8 years out of 10” and “5 years out of 10” cut-offs are our own choice. So are the soya season dates.",
+    "section": "The method in brief",
+    "text": "The method in brief\n\nTake 20 years of recorded weather at a place.\nShift it by the change that 8 climate futures expect.\nWork out how warm the season is, and how short of water the crop would be.\nCompare those figures with the crop’s rule to get “suits”, “possible” or “unsuitable”.\nCount how many of the 8 futures agree. If fewer than 6 do, say “too close to call”.\n\nSummer dryness and irrigation need are worked out separately, for the Water page. They do not change the ratings.",
     "crumbs": [
       "Methodology"
     ]
   },
   {
-    "objectID": "methodology.html#the-weather",
-    "href": "methodology.html#the-weather",
+    "objectID": "methodology.html#step-1-the-rules",
+    "href": "methodology.html#step-1-the-rules",
     "title": "Methodology",
-    "section": "The weather",
-    "text": "The weather\n\nNow is recorded monthly weather for 2006 to 2025 from HadUK-Grid, on a 1 km grid.\nThe future comes from CHESS-SCAPE, also on a 1 km grid. We use 8 futures: 4 versions of the climate model, each with lower (RCP2.6) and high (RCP8.5) emissions.\nThe next 10 years averages 2027 to 2046. Around 2046 averages 2037 to 2056. A 20-year average is needed because single years cannot be forecast.\nFor each month we take the change between the model’s own 2006 to 2025 and the later period. We add the temperature change to each recorded year, and multiply the rainfall by its change.",
+    "section": "Step 1: The rules",
+    "text": "Step 1: The rules\nEvery rule is a draft. Each will be reviewed first by the project lead, then by a specialist, and those two stages are always shown separately.\n\n\n\n\nCrop\nRule\nSource\nHow good is the evidence?\nReview\n\n\n\n\nWinter wheat\nSuits if the soil ends an average summer no more than 20 mm short of what the crop needs. Possible down to 50 mm short\nLand classification guidelines, 1988\nOfficial, but written to grade land, not to choose crops. May be too harsh on light land\nDraft\n\n\nPotatoes\nSuits without irrigation if no more than 30 mm short. Possible with irrigation if drier. Unsuitable if January to June is too cold (under 1,125 day degrees above 0 °C)\nLand classification guidelines, 1988 and Cranfield study\nGood: two UK sources\nDraft\n\n\nForage maize\nSuits if mid-April to mid-October gives 2,750 maize heat units in 8 years out of 10. Possible at 2,500\nFarmers Weekly and LG Seeds\nFair: trade guidance, not trials. Assumes no film\nDraft\n\n\nSoya\nSuits if 16 May to 30 September gives 2,600 heat units in 8 years out of 10. Possible at 2,300\nLegume Hub\nFair: based on the authors’ experience\nDraft\n\n\nSunflower\nSuits if mid-April to the end of September gives 1,400 day degrees above 6 °C in 8 years out of 10. Possible in 5 to 7\nUnited Oilseeds, 2026 and South East Farmer, 2026\nFair: trade guidance that growers use. Covers warmth only\nDraft\n\n\nWine grapes\nSuits if April to October averages 14 °C in 8 years out of 10. Possible at 13 °C\nUK viticulture study\nGood for warmth. Spring frost is not tested\nDraft\n\n\n\n\nThis table is written straight from the rules file that the code reads, so the page and the results use the same cut-offs. Past versions of each rule are kept on GitHub.",
     "crumbs": [
       "Methodology"
     ]
   },
   {
-    "objectID": "methodology.html#the-soil",
-    "href": "methodology.html#the-soil",
+    "objectID": "methodology.html#step-2-the-weather-now",
+    "href": "methodology.html#step-2-the-weather-now",
     "title": "Methodology",
-    "section": "The soil",
-    "text": "The soil\nThe results use two example soils, not mapped ones: a deep clay loam and a deep loamy sand, both without stones. The water they can supply to the crop is worked out from the 1988 guidelines.\n\n\n\nSoil\nWheat\nPotatoes\n\n\n\n\nClay loam\n155 mm\n117 mm\n\n\nLoamy sand\n97 mm\n73 mm\n\n\n\nThe crop’s need, in mm, comes from the same guidelines. Rain is April to September rainfall in mm. Warmth is April to September day degrees above 0 °C.\n\nWheat: 325.4 − 162.3 × log₁₀(rain) + 0.08022 × warmth\nPotatoes: 326.4 − 196.5 × log₁₀(rain) + 0.1127 × warmth",
+    "section": "Step 2: The weather now",
+    "text": "Step 2: The weather now\n“Now” is recorded monthly weather for 2006 to 2025 from HadUK-Grid, on a 1 km grid. We use the grid square nearest to each point. For each month we take the average daily high, the average daily low and the total rain.\nCode: download.py",
     "crumbs": [
       "Methodology"
     ]
   },
   {
-    "objectID": "methodology.html#summer-dryness-and-irrigation",
-    "href": "methodology.html#summer-dryness-and-irrigation",
+    "objectID": "methodology.html#step-3-the-weather-in-future",
+    "href": "methodology.html#step-3-the-weather-in-future",
     "title": "Methodology",
-    "section": "Summer dryness and irrigation",
-    "text": "Summer dryness and irrigation\n\nEstimate monthly evaporation from temperature (the Hargreaves method).\nScale it to the fuller Penman-Monteith method, which also uses sun, wind and humidity. The scaling is 0.88 to 1.02 depending on the place, and comes from one of the 8 futures.\nKeep a running balance of evaporation less rain through each year. Take the driest point, and average it over the 20 years.\nLook up the irrigation need for that dryness in Table 1.8 of Environment Agency report W157, for a medium soil.",
+    "section": "Step 3: The weather in future",
+    "text": "Step 3: The weather in future\nThe future comes from CHESS-SCAPE, also on a 1 km grid. We use 8 futures: 4 versions of the climate model (numbered 01, 04, 06 and 15), each with low (RCP2.6) and high (RCP8.5) emissions.\n\nThe next 10 years averages 2027 to 2046.\nAround 2046 averages 2037 to 2056.\n\nA 20-year average is needed because single years cannot be forecast. The two periods overlap, so expect them to look alike.\nWe do not use the climate model’s weather directly. For each month, we take the change it shows between 2006 to 2025 and the later period, and apply that change to every recorded year:\n\nFuture temperature = recorded temperature + change in average temperature\nFuture rain = recorded rain × (later average rain ÷ 2006 to 2025 average rain)\n\nThis keeps the real ups and downs between years. It also means new kinds of extreme year are not shown.\nCode: weather.py",
+    "crumbs": [
+      "Methodology"
+    ]
+  },
+  {
+    "objectID": "methodology.html#step-4-is-it-warm-enough",
+    "href": "methodology.html#step-4-is-it-warm-enough",
+    "title": "Methodology",
+    "section": "Step 4: Is it warm enough?",
+    "text": "Step 4: Is it warm enough?\nMaize, soya, sunflower and vines are judged on warmth. Each rule adds up, or averages, the warmth over its season for each of the 20 years. The crop suits if enough of those years reach the cut-off.\n\n\n\n\n\n\n\n\nMeasure\nUsed for\nHow it is worked out\n\n\n\n\nMaize heat units\nForage maize, soya\nSee the formula below\n\n\nDay degrees above 6 °C\nSunflower\nAverage temperature less 6 °C, for each day, added up. Colder days count as zero\n\n\nAverage temperature\nWine grapes\nAverage of the daily high and low\n\n\n\nMaize heat units for one day are the average of a day part and a night part. Neither can go below zero:\n\nDay part = 3.33 × (high − 10) − 0.084 × (high − 10)²\nNight part = 1.8 × (low − 4.4)\n\nThese are the same as Ontario heat units.\n\n\n\n\n\n\nNoteA small correction for using monthly averages\n\n\n\n\n\nThe heat unit formula is meant for daily temperatures, but we have monthly averages. We compared the two for three seasons of daily model weather (2010 to 2012) at all 12 points, and add the average gap back to every day of the month:\n\n\n\nMonth\nAdded (heat units a day)\n\n\n\n\nApril\n0.59\n\n\nMay\n-0.11\n\n\nJune\n-0.23\n\n\nJuly\n-0.19\n\n\nAugust\n-0.24\n\n\nSeptember\n-0.32\n\n\nOctober\n0.61\n\n\n\n\n\n\n\nWorked example: soya in Norfolk over the next 10 years\nThe rule needs 16 of the 20 years (8 in 10) to reach a cut-off: 2,600 heat units for “suits”, 2,300 for “possible”.\n\n\n\n\n\n\n\n\n\n\n\nWeather\nAverage heat units\nYears reaching 2,600\nYears reaching 2,300\nRating\n\n\n\n\nRecorded, 2006 to 2025\n2,541\n6 of 20\n20 of 20\nPossible\n\n\nLow emissions, version 01\n2,728\n16 of 20\n20 of 20\nSuits\n\n\nLow emissions, version 04\n2,638\n13 of 20\n20 of 20\nPossible\n\n\nLow emissions, version 06\n2,669\n13 of 20\n20 of 20\nPossible\n\n\nLow emissions, version 15\n2,539\n6 of 20\n20 of 20\nPossible\n\n\nHigh emissions, version 01\n2,845\n20 of 20\n20 of 20\nSuits\n\n\nHigh emissions, version 04\n2,759\n17 of 20\n20 of 20\nSuits\n\n\nHigh emissions, version 06\n2,757\n17 of 20\n20 of 20\nSuits\n\n\nHigh emissions, version 15\n2,634\n13 of 20\n20 of 20\nPossible\n\n\n\n\nThe futures split four and four. Fewer than 6 agree, so we show “too close to call”.\nCode: warmth.py and rules.py",
+    "crumbs": [
+      "Methodology"
+    ]
+  },
+  {
+    "objectID": "methodology.html#step-5-is-there-enough-water-in-the-soil",
+    "href": "methodology.html#step-5-is-there-enough-water-in-the-soil",
+    "title": "Methodology",
+    "section": "Step 5: Is there enough water in the soil?",
+    "text": "Step 5: Is there enough water in the soil?\nWheat and potatoes are judged on water. We compare what the crop needs from the soil in an average summer with what the soil can give.\nWhat the crop needs, in mm, comes from the 1988 land classification guidelines. Rain is April to September rainfall in mm. Warmth is April to September day degrees above 0 °C. Both are averaged over the 20 years first.\n\nWheat: 325.4 − 162.3 × log₁₀(rain) + 0.08022 × warmth\nPotatoes: 326.4 − 196.5 × log₁₀(rain) + 0.1127 × warmth\n\nWhat the soil gives also comes from the guidelines. The results use two example soils, not mapped ones, both without stones: a deep clay loam and a deep loamy sand. Wheat is taken to root to 1.2 m and potatoes to 0.7 m.\n\n\n\nSoil\nWinter wheat\nPotatoes\n\n\n\n\nClay loam\n155 mm\n117 mm\n\n\nLoamy sand\n97 mm\n73 mm\n\n\n\nThe figures for each soil layer are in the soils file.\n\nWorked example: winter wheat in Norfolk now\n\n\n\nStep\nClay loam\nLoamy sand\n\n\n\n\nApril to September rain\n333 mm\n333 mm\n\n\nApril to September warmth\n2,638 day degrees\n2,638 day degrees\n\n\nWater the crop needs\n128 mm\n128 mm\n\n\nWater the soil gives\n155 mm\n97 mm\n\n\nDifference\n27 mm to spare\n31 mm short\n\n\nRating\nSuits\nPossible\n\n\n\nThe rule allows up to 20 mm short for “suits” and up to 50 mm short for “possible”.\nCode: rules.py",
+    "crumbs": [
+      "Methodology"
+    ]
+  },
+  {
+    "objectID": "methodology.html#step-6-do-the-futures-agree",
+    "href": "methodology.html#step-6-do-the-futures-agree",
+    "title": "Methodology",
+    "section": "Step 6: Do the futures agree?",
+    "text": "Step 6: Do the futures agree?\nEach future gets its own rating. If at least 6 of the 8 agree, we show that rating and the count, such as “Suits, 7 of 8”. Otherwise we show “too close to call” and the split.\nThe count shows how far the futures agree. It is not the chance of a crop succeeding.\nCode: results.py",
+    "crumbs": [
+      "Methodology"
+    ]
+  },
+  {
+    "objectID": "methodology.html#step-7-summer-dryness-and-irrigation",
+    "href": "methodology.html#step-7-summer-dryness-and-irrigation",
+    "title": "Methodology",
+    "section": "Step 7: Summer dryness and irrigation",
+    "text": "Step 7: Summer dryness and irrigation\n\nEstimate monthly evaporation from grass, using temperature (the Hargreaves method).\nScale it to the fuller Penman-Monteith method, which also uses sun, wind and humidity. The scaling is 0.88 to 1.02 depending on the place, and comes from one of the 8 futures.\nStart each year with wet soil. Each month, add evaporation and take off rain. The shortage cannot go below zero.\nTake the driest point of each year, and average it over the 20 years.\nLook up the irrigation need for that dryness in Table 1.8 of Environment Agency report W157, for a medium soil. Our copy is in the irrigation file.\n\n\n\n\n\n\n\nNoteThe evaporation formulas\n\n\n\n\n\nHargreaves, in mm a day:\n0.0023 × sunlight × (average temperature + 17.8) × √(high − low)\nSunlight is what reaches the top of the atmosphere at that latitude and time of year, given as the mm of water it could evaporate.\nPenman-Monteith is longer. We follow the United Nations FAO guide, Paper 56, and the code gives the guide’s formula number beside each part.\nThe scaling is April to September evaporation by Penman-Monteith, divided by the same by Hargreaves. It uses model weather for 2006 to 2025 from the high emissions future, version 01.\n\n\n\n\nWorked example: Norfolk in 2025\n\n\n\nMonth\nEvaporation (mm)\nRain (mm)\nRunning shortage (mm)\n\n\n\n\nJanuary\n10\n51\n0\n\n\nFebruary\n18\n46\n0\n\n\nMarch\n49\n13\n36\n\n\nApril\n76\n14\n98\n\n\nMay\n106\n30\n174\n\n\nJune\n140\n30\n284\n\n\nJuly\n135\n71\n349\n\n\nAugust\n112\n31\n429\n\n\nSeptember\n70\n50\n449\n\n\nOctober\n31\n62\n418\n\n\nNovember\n15\n107\n326\n\n\nDecember\n9\n48\n288\n\n\n\nThe driest point is the largest figure in the last column. 2025 was much drier than the 20-year average shown on the Water page.\nCode: water.py",
+    "crumbs": [
+      "Methodology"
+    ]
+  },
+  {
+    "objectID": "methodology.html#choices-we-made-ourselves",
+    "href": "methodology.html#choices-we-made-ourselves",
+    "title": "Methodology",
+    "section": "Choices we made ourselves",
+    "text": "Choices we made ourselves\nThese are our own judgement. Different choices would change some ratings.\n\n\n\n\n\n\n\nChoice\nWhat we used\n\n\n\n\nShare of years that must be warm enough\n8 in 10. For sunflower, “possible” needs 5 in 10\n\n\nSoya season\n16 May to 30 September\n\n\nFutures that must agree\n6 of 8\n\n\nSoils\nOne deep clay loam and one deep loamy sand, without stones\n\n\nTurning land grades into ratings\nThe 1988 guidelines grade land. Reading their dryness limits as “suits” and “possible” is our choice\n\n\nSoil at the start of each year\nFully wet. A dry autumn does not carry over\n\n\nEvaporation scaling\nWorked out for 2006 to 2025 and kept the same in future\n\n\n\nThe limitations page says what these choices could hide.",
     "crumbs": [
       "Methodology"
     ]
@@ -124,17 +174,17 @@
     "href": "methodology.html#checks-we-made",
     "title": "Methodology",
     "section": "Checks we made",
-    "text": "Checks we made\n\nHeat units. Working from monthly averages came within 7% of daily figures over April to October, in every place and year tested.\nSoya. The pattern agrees with a separate Rothamsted study.\nDryness. For 1981 to 2000 the method gives 164 to 209 mm at our Norfolk point. The report puts a farm near Thetford at about 200 mm for its period. This used the climate model’s weather, not recorded weather, so it does not check the “now” figures.\nRecorded against modelled dryness. For 2006 to 2025, recorded weather gives 291 mm at the Norfolk point and the 8 model runs give 192 to 267 mm. In Cambridgeshire and Norfolk the recorded figure is above every run. Elsewhere in England it falls within or just below their range.\n5 years against 10. The projected difference was about 0.1 °C, too small to show separately.",
+    "text": "Checks we made\n\nHeat units. Working from monthly averages came within 7% of daily figures over April to October, in every place and year tested.\nSoya. The pattern agrees with a separate Rothamsted study.\nEvaporation formulas. Both match the worked examples in the FAO guide to within 2%.\nDryness. For 1981 to 2000 the method gives 164 to 209 mm at our Norfolk point. The report puts a farm near Thetford at about 200 mm for its period. This used the climate model’s weather, not recorded weather, so it does not check the “now” figures.\nRecorded against modelled dryness. For 2006 to 2025, recorded weather gives 291 mm at the Norfolk point and the 8 model runs give 192 to 267 mm. In Cambridgeshire and Norfolk the recorded figure is above every run. Elsewhere in England it falls within or just below their range.\n5 years against 10. The projected difference was about 0.1 °C, too small to show separately. Ordinary variation from year to year is about 0.8 °C.\n\nCode: method_checks.py. The soya comparison was made by reading the study, not by code.",
     "crumbs": [
       "Methodology"
     ]
   },
   {
-    "objectID": "methodology.html#code-and-data",
-    "href": "methodology.html#code-and-data",
+    "objectID": "methodology.html#run-it-yourself",
+    "href": "methodology.html#run-it-yourself",
     "title": "Methodology",
-    "section": "Code and data",
-    "text": "Code and data\nThe code and the full table of ratings are kept with these pages, in the code and data folders. Weather data: HadUK-Grid (Met Office) and CHESS-SCAPE (UK Centre for Ecology & Hydrology), both free to download under the Open Government Licence.",
+    "section": "Run it yourself",
+    "text": "Run it yourself\nEverything needed is in the project on GitHub, including the weather for the 12 points. The read-me page has the commands. A full run takes a few seconds.\nYou can change a cut-off in the rules file, run it again and see which ratings move. Automatic tests check that the published tables still match the rules.\nYou can also download every rating and the water figures as spreadsheets.\nWeather data: HadUK-Grid (Met Office) and CHESS-SCAPE (UK Centre for Ecology & Hydrology), both under the Open Government Licence.",
     "crumbs": [
       "Methodology"
     ]
@@ -184,7 +234,7 @@
     "href": "index.html#everything-is-open",
     "title": "Future cropping options for UK farms",
     "section": "Everything is open",
-    "text": "Everything is open\nThe methodology lists every rule, where it came from and how good the evidence is. The code is kept with these pages. If a rule looks wrong for your land, that is the most useful thing you can tell us.",
+    "text": "Everything is open\nThe methodology sets out every step, with worked examples, and lists every rule, where it came from and how good the evidence is. The code and data are on GitHub. If a rule looks wrong for your land, that is the most useful thing you can tell us.",
     "crumbs": [
       "Overview"
     ]

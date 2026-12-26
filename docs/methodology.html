@@ -46,9 +46,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-be6500e60e3fd4933b9c01038ad983d1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-3e8c566dcdd54db9a7e93a90f5589353.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-be6500e60e3fd4933b9c01038ad983d1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-fa7d756134cdaa3c4af345d4d6676d0c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-68279951c9b56098184b77b69e9a1c30.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-fa7d756134cdaa3c4af345d4d6676d0c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -327,12 +327,26 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#the-rules" id="toc-the-rules" class="nav-link active" data-scroll-target="#the-rules">The rules</a></li>
-  <li><a href="#the-weather" id="toc-the-weather" class="nav-link" data-scroll-target="#the-weather">The weather</a></li>
-  <li><a href="#the-soil" id="toc-the-soil" class="nav-link" data-scroll-target="#the-soil">The soil</a></li>
-  <li><a href="#summer-dryness-and-irrigation" id="toc-summer-dryness-and-irrigation" class="nav-link" data-scroll-target="#summer-dryness-and-irrigation">Summer dryness and irrigation</a></li>
+  <li><a href="#the-method-in-brief" id="toc-the-method-in-brief" class="nav-link active" data-scroll-target="#the-method-in-brief">The method in brief</a></li>
+  <li><a href="#step-1-the-rules" id="toc-step-1-the-rules" class="nav-link" data-scroll-target="#step-1-the-rules">Step 1: The rules</a></li>
+  <li><a href="#step-2-the-weather-now" id="toc-step-2-the-weather-now" class="nav-link" data-scroll-target="#step-2-the-weather-now">Step 2: The weather now</a></li>
+  <li><a href="#step-3-the-weather-in-future" id="toc-step-3-the-weather-in-future" class="nav-link" data-scroll-target="#step-3-the-weather-in-future">Step 3: The weather in future</a></li>
+  <li><a href="#step-4-is-it-warm-enough" id="toc-step-4-is-it-warm-enough" class="nav-link" data-scroll-target="#step-4-is-it-warm-enough">Step 4: Is it warm enough?</a>
+  <ul class="collapse">
+  <li><a href="#worked-example-soya-in-norfolk-over-the-next-10-years" id="toc-worked-example-soya-in-norfolk-over-the-next-10-years" class="nav-link" data-scroll-target="#worked-example-soya-in-norfolk-over-the-next-10-years">Worked example: soya in Norfolk over the next 10 years</a></li>
+  </ul></li>
+  <li><a href="#step-5-is-there-enough-water-in-the-soil" id="toc-step-5-is-there-enough-water-in-the-soil" class="nav-link" data-scroll-target="#step-5-is-there-enough-water-in-the-soil">Step 5: Is there enough water in the soil?</a>
+  <ul class="collapse">
+  <li><a href="#worked-example-winter-wheat-in-norfolk-now" id="toc-worked-example-winter-wheat-in-norfolk-now" class="nav-link" data-scroll-target="#worked-example-winter-wheat-in-norfolk-now">Worked example: winter wheat in Norfolk now</a></li>
+  </ul></li>
+  <li><a href="#step-6-do-the-futures-agree" id="toc-step-6-do-the-futures-agree" class="nav-link" data-scroll-target="#step-6-do-the-futures-agree">Step 6: Do the futures agree?</a></li>
+  <li><a href="#step-7-summer-dryness-and-irrigation" id="toc-step-7-summer-dryness-and-irrigation" class="nav-link" data-scroll-target="#step-7-summer-dryness-and-irrigation">Step 7: Summer dryness and irrigation</a>
+  <ul class="collapse">
+  <li><a href="#worked-example-norfolk-in-2025" id="toc-worked-example-norfolk-in-2025" class="nav-link" data-scroll-target="#worked-example-norfolk-in-2025">Worked example: Norfolk in 2025</a></li>
+  </ul></li>
+  <li><a href="#choices-we-made-ourselves" id="toc-choices-we-made-ourselves" class="nav-link" data-scroll-target="#choices-we-made-ourselves">Choices we made ourselves</a></li>
   <li><a href="#checks-we-made" id="toc-checks-we-made" class="nav-link" data-scroll-target="#checks-we-made">Checks we made</a></li>
-  <li><a href="#code-and-data" id="toc-code-and-data" class="nav-link" data-scroll-target="#code-and-data">Code and data</a></li>
+  <li><a href="#run-it-yourself" id="toc-run-it-yourself" class="nav-link" data-scroll-target="#run-it-yourself">Run it yourself</a></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/kitmacleod/future-cropping-options/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li></ul></div></nav>
     </div>
@@ -363,9 +377,22 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>This page is a draft.</strong> It is early work, open for comment. Please do not use it to make a cropping decision.</p>
 </div>
 <p>Each crop has a written rule. We compare the rule with the weather and soil at a place, now and in the future. No artificial intelligence model decides the ratings.</p>
-<section id="the-rules" class="level2">
-<h2 class="anchored" data-anchor-id="the-rules">The rules</h2>
+<p>This page sets out every step, the sums behind it, and the choices we made ourselves. Each step links to the part of the code that does it.</p>
+<section id="the-method-in-brief" class="level2">
+<h2 class="anchored" data-anchor-id="the-method-in-brief">The method in brief</h2>
+<ol type="1">
+<li>Take 20 years of recorded weather at a place.</li>
+<li>Shift it by the change that 8 climate futures expect.</li>
+<li>Work out how warm the season is, and how short of water the crop would be.</li>
+<li>Compare those figures with the crop’s rule to get “suits”, “possible” or “unsuitable”.</li>
+<li>Count how many of the 8 futures agree. If fewer than 6 do, say “too close to call”.</li>
+</ol>
+<p>Summer dryness and irrigation need are worked out separately, for the <a href="https://kitmacleod.github.io/future-cropping-options/water.html">Water</a> page. They do not change the ratings.</p>
+</section>
+<section id="step-1-the-rules" class="level2">
+<h2 class="anchored" data-anchor-id="step-1-the-rules">Step 1: The rules</h2>
 <p>Every rule is a <strong>draft</strong>. Each will be reviewed first by the project lead, then by a specialist, and those two stages are always shown separately.</p>
+<div class="wide-table">
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -373,6 +400,7 @@ ul.task-list li input[type="checkbox"] {
 <th>Rule</th>
 <th>Source</th>
 <th>How good is the evidence?</th>
+<th>Review</th>
 </tr>
 </thead>
 <tbody>
@@ -381,58 +409,269 @@ ul.task-list li input[type="checkbox"] {
 <td>Suits if the soil ends an average summer no more than 20 mm short of what the crop needs. Possible down to 50 mm short</td>
 <td><a href="https://www.gov.wales/sites/default/files/publications/2026-09/atisn27336doc3_0.pdf">Land classification guidelines, 1988</a></td>
 <td>Official, but written to grade land, not to choose crops. May be too harsh on light land</td>
+<td>Draft</td>
 </tr>
 <tr class="even">
 <td>Potatoes</td>
 <td>Suits without irrigation if no more than 30 mm short. Possible with irrigation if drier. Unsuitable if January to June is too cold (under 1,125 day degrees above 0 °C)</td>
-<td><a href="https://www.gov.wales/sites/default/files/publications/2026-09/atisn27336doc3_0.pdf">Same guidelines</a> and a <a href="https://core.ac.uk/download/19542617.pdf">Cranfield study</a></td>
+<td><a href="https://www.gov.wales/sites/default/files/publications/2026-09/atisn27336doc3_0.pdf">Land classification guidelines, 1988</a> and <a href="https://core.ac.uk/download/19542617.pdf">Cranfield study</a></td>
 <td>Good: two UK sources</td>
+<td>Draft</td>
 </tr>
 <tr class="odd">
 <td>Forage maize</td>
 <td>Suits if mid-April to mid-October gives 2,750 maize heat units in 8 years out of 10. Possible at 2,500</td>
 <td><a href="https://www.fwi.co.uk/livestock/how-maize-ontario-heat-units-can-help-variety-selection">Farmers Weekly</a> and <a href="https://lgseeds.co.uk/heat-unit-map-aids-maize-variety-selection/">LG Seeds</a></td>
 <td>Fair: trade guidance, not trials. Assumes no film</td>
+<td>Draft</td>
 </tr>
 <tr class="even">
 <td>Soya</td>
 <td>Suits if 16 May to 30 September gives 2,600 heat units in 8 years out of 10. Possible at 2,300</td>
 <td><a href="https://legumehub.eu/is_article/growing-soybean-in-north-western-europe/">Legume Hub</a></td>
 <td>Fair: based on the authors’ experience</td>
+<td>Draft</td>
 </tr>
 <tr class="odd">
 <td>Sunflower</td>
 <td>Suits if mid-April to the end of September gives 1,400 day degrees above 6 °C in 8 years out of 10. Possible in 5 to 7</td>
 <td><a href="https://www.unitedoilseeds.co.uk/images/uploads/documents/United_Oilseeds_Sunflower_Growing_Guide_2026.pdf">United Oilseeds, 2026</a> and <a href="https://www.southeastfarmer.net/arable/why-not-try-growing-sunflowers-this-spring">South East Farmer, 2026</a></td>
 <td>Fair: trade guidance that growers use. Covers warmth only</td>
+<td>Draft</td>
 </tr>
 <tr class="even">
 <td>Wine grapes</td>
 <td>Suits if April to October averages 14 °C in 8 years out of 10. Possible at 13 °C</td>
 <td><a href="https://eprints.lse.ac.uk/115706/1/ppp_57.pdf">UK viticulture study</a></td>
 <td>Good for warmth. Spring frost is not tested</td>
+<td>Draft</td>
 </tr>
 </tbody>
 </table>
-<p>The “8 years out of 10” and “5 years out of 10” cut-offs are our own choice. So are the soya season dates.</p>
+</div>
+<p>This table is written straight from <a href="https://github.com/kitmacleod/future-cropping-options/blob/main/rules/crop-rules.toml">the rules file</a> that the code reads, so the page and the results use the same cut-offs. Past versions of each rule are kept on GitHub.</p>
 </section>
-<section id="the-weather" class="level2">
-<h2 class="anchored" data-anchor-id="the-weather">The weather</h2>
+<section id="step-2-the-weather-now" class="level2">
+<h2 class="anchored" data-anchor-id="step-2-the-weather-now">Step 2: The weather now</h2>
+<p>“Now” is recorded monthly weather for 2006 to 2025 from HadUK-Grid, on a 1 km grid. We use the grid square nearest to each point. For each month we take the average daily high, the average daily low and the total rain.</p>
+<p>Code: <a href="https://github.com/kitmacleod/future-cropping-options/blob/main/src/cropping_options/download.py">download.py</a></p>
+</section>
+<section id="step-3-the-weather-in-future" class="level2">
+<h2 class="anchored" data-anchor-id="step-3-the-weather-in-future">Step 3: The weather in future</h2>
+<p>The future comes from CHESS-SCAPE, also on a 1 km grid. We use 8 futures: 4 versions of the climate model (numbered 01, 04, 06 and 15), each with low (RCP2.6) and high (RCP8.5) emissions.</p>
 <ul>
-<li><strong>Now</strong> is recorded monthly weather for 2006 to 2025 from HadUK-Grid, on a 1 km grid.</li>
-<li><strong>The future</strong> comes from CHESS-SCAPE, also on a 1 km grid. We use 8 futures: 4 versions of the climate model, each with lower (RCP2.6) and high (RCP8.5) emissions.</li>
-<li><strong>The next 10 years</strong> averages 2027 to 2046. <strong>Around 2046</strong> averages 2037 to 2056. A 20-year average is needed because single years cannot be forecast.</li>
-<li>For each month we take the change between the model’s own 2006 to 2025 and the later period. We add the temperature change to each recorded year, and multiply the rainfall by its change.</li>
+<li><strong>The next 10 years</strong> averages 2027 to 2046.</li>
+<li><strong>Around 2046</strong> averages 2037 to 2056.</li>
 </ul>
+<p>A 20-year average is needed because single years cannot be forecast. The two periods overlap, so expect them to look alike.</p>
+<p>We do not use the climate model’s weather directly. For each month, we take the change it shows between 2006 to 2025 and the later period, and apply that change to every recorded year:</p>
+<ul>
+<li>Future temperature = recorded temperature + change in average temperature</li>
+<li>Future rain = recorded rain × (later average rain ÷ 2006 to 2025 average rain)</li>
+</ul>
+<p>This keeps the real ups and downs between years. It also means new kinds of extreme year are not shown.</p>
+<p>Code: <a href="https://github.com/kitmacleod/future-cropping-options/blob/main/src/cropping_options/weather.py">weather.py</a></p>
 </section>
-<section id="the-soil" class="level2">
-<h2 class="anchored" data-anchor-id="the-soil">The soil</h2>
-<p>The results use two example soils, not mapped ones: a deep clay loam and a deep loamy sand, both without stones. The water they can supply to the crop is worked out from the 1988 guidelines.</p>
+<section id="step-4-is-it-warm-enough" class="level2">
+<h2 class="anchored" data-anchor-id="step-4-is-it-warm-enough">Step 4: Is it warm enough?</h2>
+<p>Maize, soya, sunflower and vines are judged on warmth. Each rule adds up, or averages, the warmth over its season for each of the 20 years. The crop suits if enough of those years reach the cut-off.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Measure</th>
+<th>Used for</th>
+<th>How it is worked out</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Maize heat units</td>
+<td>Forage maize, soya</td>
+<td>See the formula below</td>
+</tr>
+<tr class="even">
+<td>Day degrees above 6 °C</td>
+<td>Sunflower</td>
+<td>Average temperature less 6 °C, for each day, added up. Colder days count as zero</td>
+</tr>
+<tr class="odd">
+<td>Average temperature</td>
+<td>Wine grapes</td>
+<td>Average of the daily high and low</td>
+</tr>
+</tbody>
+</table>
+<p>Maize heat units for one day are the average of a day part and a night part. Neither can go below zero:</p>
+<ul>
+<li>Day part = 3.33 × (high − 10) − 0.084 × (high − 10)²</li>
+<li>Night part = 1.8 × (low − 4.4)</li>
+</ul>
+<p>These are the same as Ontario heat units.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>A small correction for using monthly averages
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>The heat unit formula is meant for daily temperatures, but we have monthly averages. We compared the two for three seasons of daily model weather (2010 to 2012) at all 12 points, and add the average gap back to every day of the month:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Month</th>
+<th>Added (heat units a day)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>April</td>
+<td>0.59</td>
+</tr>
+<tr class="even">
+<td>May</td>
+<td>-0.11</td>
+</tr>
+<tr class="odd">
+<td>June</td>
+<td>-0.23</td>
+</tr>
+<tr class="even">
+<td>July</td>
+<td>-0.19</td>
+</tr>
+<tr class="odd">
+<td>August</td>
+<td>-0.24</td>
+</tr>
+<tr class="even">
+<td>September</td>
+<td>-0.32</td>
+</tr>
+<tr class="odd">
+<td>October</td>
+<td>0.61</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<section id="worked-example-soya-in-norfolk-over-the-next-10-years" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-soya-in-norfolk-over-the-next-10-years">Worked example: soya in Norfolk over the next 10 years</h3>
+<p>The rule needs 16 of the 20 years (8 in 10) to reach a cut-off: 2,600 heat units for “suits”, 2,300 for “possible”.</p>
+<div class="wide-table">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Weather</th>
+<th>Average heat units</th>
+<th>Years reaching 2,600</th>
+<th>Years reaching 2,300</th>
+<th>Rating</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Recorded, 2006 to 2025</td>
+<td>2,541</td>
+<td>6 of 20</td>
+<td>20 of 20</td>
+<td><span class="r-possible">Possible</span></td>
+</tr>
+<tr class="even">
+<td>Low emissions, version 01</td>
+<td>2,728</td>
+<td>16 of 20</td>
+<td>20 of 20</td>
+<td><span class="r-suits">Suits</span></td>
+</tr>
+<tr class="odd">
+<td>Low emissions, version 04</td>
+<td>2,638</td>
+<td>13 of 20</td>
+<td>20 of 20</td>
+<td><span class="r-possible">Possible</span></td>
+</tr>
+<tr class="even">
+<td>Low emissions, version 06</td>
+<td>2,669</td>
+<td>13 of 20</td>
+<td>20 of 20</td>
+<td><span class="r-possible">Possible</span></td>
+</tr>
+<tr class="odd">
+<td>Low emissions, version 15</td>
+<td>2,539</td>
+<td>6 of 20</td>
+<td>20 of 20</td>
+<td><span class="r-possible">Possible</span></td>
+</tr>
+<tr class="even">
+<td>High emissions, version 01</td>
+<td>2,845</td>
+<td>20 of 20</td>
+<td>20 of 20</td>
+<td><span class="r-suits">Suits</span></td>
+</tr>
+<tr class="odd">
+<td>High emissions, version 04</td>
+<td>2,759</td>
+<td>17 of 20</td>
+<td>20 of 20</td>
+<td><span class="r-suits">Suits</span></td>
+</tr>
+<tr class="even">
+<td>High emissions, version 06</td>
+<td>2,757</td>
+<td>17 of 20</td>
+<td>20 of 20</td>
+<td><span class="r-suits">Suits</span></td>
+</tr>
+<tr class="odd">
+<td>High emissions, version 15</td>
+<td>2,634</td>
+<td>13 of 20</td>
+<td>20 of 20</td>
+<td><span class="r-possible">Possible</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The futures split four and four. Fewer than 6 agree, so we show “too close to call”.</p>
+<p>Code: <a href="https://github.com/kitmacleod/future-cropping-options/blob/main/src/cropping_options/warmth.py">warmth.py</a> and <a href="https://github.com/kitmacleod/future-cropping-options/blob/main/src/cropping_options/rules.py">rules.py</a></p>
+</section>
+</section>
+<section id="step-5-is-there-enough-water-in-the-soil" class="level2">
+<h2 class="anchored" data-anchor-id="step-5-is-there-enough-water-in-the-soil">Step 5: Is there enough water in the soil?</h2>
+<p>Wheat and potatoes are judged on water. We compare what the crop needs from the soil in an average summer with what the soil can give.</p>
+<p><strong>What the crop needs</strong>, in mm, comes from the 1988 land classification guidelines. <em>Rain</em> is April to September rainfall in mm. <em>Warmth</em> is April to September day degrees above 0 °C. Both are averaged over the 20 years first.</p>
+<ul>
+<li>Wheat: 325.4 − 162.3 × log₁₀(rain) + 0.08022 × warmth</li>
+<li>Potatoes: 326.4 − 196.5 × log₁₀(rain) + 0.1127 × warmth</li>
+</ul>
+<p><strong>What the soil gives</strong> also comes from the guidelines. The results use two example soils, not mapped ones, both without stones: a deep clay loam and a deep loamy sand. Wheat is taken to root to 1.2 m and potatoes to 0.7 m.</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
 <th>Soil</th>
-<th>Wheat</th>
+<th>Winter wheat</th>
 <th>Potatoes</th>
 </tr>
 </thead>
@@ -449,34 +688,244 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<p>The crop’s need, in mm, comes from the same guidelines. <em>Rain</em> is April to September rainfall in mm. <em>Warmth</em> is April to September day degrees above 0 °C.</p>
-<ul>
-<li>Wheat: 325.4 − 162.3 × log₁₀(rain) + 0.08022 × warmth</li>
-<li>Potatoes: 326.4 − 196.5 × log₁₀(rain) + 0.1127 × warmth</li>
-</ul>
+<p>The figures for each soil layer are in <a href="https://github.com/kitmacleod/future-cropping-options/blob/main/rules/soils.toml">the soils file</a>.</p>
+<section id="worked-example-winter-wheat-in-norfolk-now" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-winter-wheat-in-norfolk-now">Worked example: winter wheat in Norfolk now</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Step</th>
+<th>Clay loam</th>
+<th>Loamy sand</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>April to September rain</td>
+<td>333 mm</td>
+<td>333 mm</td>
+</tr>
+<tr class="even">
+<td>April to September warmth</td>
+<td>2,638 day degrees</td>
+<td>2,638 day degrees</td>
+</tr>
+<tr class="odd">
+<td>Water the crop needs</td>
+<td>128 mm</td>
+<td>128 mm</td>
+</tr>
+<tr class="even">
+<td>Water the soil gives</td>
+<td>155 mm</td>
+<td>97 mm</td>
+</tr>
+<tr class="odd">
+<td>Difference</td>
+<td>27 mm to spare</td>
+<td>31 mm short</td>
+</tr>
+<tr class="even">
+<td>Rating</td>
+<td><span class="r-suits">Suits</span></td>
+<td><span class="r-possible">Possible</span></td>
+</tr>
+</tbody>
+</table>
+<p>The rule allows up to 20 mm short for “suits” and up to 50 mm short for “possible”.</p>
+<p>Code: <a href="https://github.com/kitmacleod/future-cropping-options/blob/main/src/cropping_options/rules.py">rules.py</a></p>
 </section>
-<section id="summer-dryness-and-irrigation" class="level2">
-<h2 class="anchored" data-anchor-id="summer-dryness-and-irrigation">Summer dryness and irrigation</h2>
+</section>
+<section id="step-6-do-the-futures-agree" class="level2">
+<h2 class="anchored" data-anchor-id="step-6-do-the-futures-agree">Step 6: Do the futures agree?</h2>
+<p>Each future gets its own rating. If at least 6 of the 8 agree, we show that rating and the count, such as “Suits, 7 of 8”. Otherwise we show “too close to call” and the split.</p>
+<p>The count shows how far the futures agree. It is not the chance of a crop succeeding.</p>
+<p>Code: <a href="https://github.com/kitmacleod/future-cropping-options/blob/main/src/cropping_options/results.py">results.py</a></p>
+</section>
+<section id="step-7-summer-dryness-and-irrigation" class="level2">
+<h2 class="anchored" data-anchor-id="step-7-summer-dryness-and-irrigation">Step 7: Summer dryness and irrigation</h2>
 <ol type="1">
-<li>Estimate monthly evaporation from temperature (the Hargreaves method).</li>
+<li>Estimate monthly evaporation from grass, using temperature (the Hargreaves method).</li>
 <li>Scale it to the fuller Penman-Monteith method, which also uses sun, wind and humidity. The scaling is 0.88 to 1.02 depending on the place, and comes from one of the 8 futures.</li>
-<li>Keep a running balance of evaporation less rain through each year. Take the driest point, and average it over the 20 years.</li>
-<li>Look up the irrigation need for that dryness in Table 1.8 of <a href="https://assets.publishing.service.gov.uk/media/5a7c8056ed915d6969f45519/str-w157-e-e.pdf">Environment Agency report W157</a>, for a medium soil.</li>
+<li>Start each year with wet soil. Each month, add evaporation and take off rain. The shortage cannot go below zero.</li>
+<li>Take the driest point of each year, and average it over the 20 years.</li>
+<li>Look up the irrigation need for that dryness in Table 1.8 of <a href="https://assets.publishing.service.gov.uk/media/5a7c8056ed915d6969f45519/str-w157-e-e.pdf">Environment Agency report W157</a>, for a medium soil. Our copy is in <a href="https://github.com/kitmacleod/future-cropping-options/blob/main/rules/irrigation-need.toml">the irrigation file</a>.</li>
 </ol>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>The evaporation formulas
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Hargreaves, in mm a day:</p>
+<p>0.0023 × sunlight × (average temperature + 17.8) × √(high − low)</p>
+<p><em>Sunlight</em> is what reaches the top of the atmosphere at that latitude and time of year, given as the mm of water it could evaporate.</p>
+<p>Penman-Monteith is longer. We follow the <a href="https://www.fao.org/4/x0490e/x0490e00.htm">United Nations FAO guide, Paper 56</a>, and the code gives the guide’s formula number beside each part.</p>
+<p>The scaling is April to September evaporation by Penman-Monteith, divided by the same by Hargreaves. It uses model weather for 2006 to 2025 from the high emissions future, version 01.</p>
+</div>
+</div>
+</div>
+<section id="worked-example-norfolk-in-2025" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-norfolk-in-2025">Worked example: Norfolk in 2025</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Month</th>
+<th>Evaporation (mm)</th>
+<th>Rain (mm)</th>
+<th>Running shortage (mm)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>January</td>
+<td>10</td>
+<td>51</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>February</td>
+<td>18</td>
+<td>46</td>
+<td>0</td>
+</tr>
+<tr class="odd">
+<td>March</td>
+<td>49</td>
+<td>13</td>
+<td>36</td>
+</tr>
+<tr class="even">
+<td>April</td>
+<td>76</td>
+<td>14</td>
+<td>98</td>
+</tr>
+<tr class="odd">
+<td>May</td>
+<td>106</td>
+<td>30</td>
+<td>174</td>
+</tr>
+<tr class="even">
+<td>June</td>
+<td>140</td>
+<td>30</td>
+<td>284</td>
+</tr>
+<tr class="odd">
+<td>July</td>
+<td>135</td>
+<td>71</td>
+<td>349</td>
+</tr>
+<tr class="even">
+<td>August</td>
+<td>112</td>
+<td>31</td>
+<td>429</td>
+</tr>
+<tr class="odd">
+<td>September</td>
+<td>70</td>
+<td>50</td>
+<td>449</td>
+</tr>
+<tr class="even">
+<td>October</td>
+<td>31</td>
+<td>62</td>
+<td>418</td>
+</tr>
+<tr class="odd">
+<td>November</td>
+<td>15</td>
+<td>107</td>
+<td>326</td>
+</tr>
+<tr class="even">
+<td>December</td>
+<td>9</td>
+<td>48</td>
+<td>288</td>
+</tr>
+</tbody>
+</table>
+<p>The driest point is the largest figure in the last column. 2025 was much drier than the 20-year average shown on the <a href="https://kitmacleod.github.io/future-cropping-options/water.html">Water</a> page.</p>
+<p>Code: <a href="https://github.com/kitmacleod/future-cropping-options/blob/main/src/cropping_options/water.py">water.py</a></p>
+</section>
+</section>
+<section id="choices-we-made-ourselves" class="level2">
+<h2 class="anchored" data-anchor-id="choices-we-made-ourselves">Choices we made ourselves</h2>
+<p>These are our own judgement. Different choices would change some ratings.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Choice</th>
+<th>What we used</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Share of years that must be warm enough</td>
+<td>8 in 10. For sunflower, “possible” needs 5 in 10</td>
+</tr>
+<tr class="even">
+<td>Soya season</td>
+<td>16 May to 30 September</td>
+</tr>
+<tr class="odd">
+<td>Futures that must agree</td>
+<td>6 of 8</td>
+</tr>
+<tr class="even">
+<td>Soils</td>
+<td>One deep clay loam and one deep loamy sand, without stones</td>
+</tr>
+<tr class="odd">
+<td>Turning land grades into ratings</td>
+<td>The 1988 guidelines grade land. Reading their dryness limits as “suits” and “possible” is our choice</td>
+</tr>
+<tr class="even">
+<td>Soil at the start of each year</td>
+<td>Fully wet. A dry autumn does not carry over</td>
+</tr>
+<tr class="odd">
+<td>Evaporation scaling</td>
+<td>Worked out for 2006 to 2025 and kept the same in future</td>
+</tr>
+</tbody>
+</table>
+<p>The <a href="https://kitmacleod.github.io/future-cropping-options/limitations.html">limitations page</a> says what these choices could hide.</p>
 </section>
 <section id="checks-we-made" class="level2">
 <h2 class="anchored" data-anchor-id="checks-we-made">Checks we made</h2>
 <ul>
 <li><strong>Heat units.</strong> Working from monthly averages came within 7% of daily figures over April to October, in every place and year tested.</li>
 <li><strong>Soya.</strong> The pattern agrees with a separate Rothamsted study.</li>
+<li><strong>Evaporation formulas.</strong> Both match the worked examples in the FAO guide to within 2%.</li>
 <li><strong>Dryness.</strong> For 1981 to 2000 the method gives 164 to 209 mm at our Norfolk point. The report puts a farm near Thetford at about 200 mm for its period. This used the climate model’s weather, not recorded weather, so it does not check the “now” figures.</li>
 <li><strong>Recorded against modelled dryness.</strong> For 2006 to 2025, recorded weather gives 291 mm at the Norfolk point and the 8 model runs give 192 to 267 mm. In Cambridgeshire and Norfolk the recorded figure is above every run. Elsewhere in England it falls within or just below their range.</li>
-<li><strong>5 years against 10.</strong> The projected difference was about 0.1 °C, too small to show separately.</li>
+<li><strong>5 years against 10.</strong> The projected difference was about 0.1 °C, too small to show separately. Ordinary variation from year to year is about 0.8 °C.</li>
 </ul>
+<p>Code: <a href="https://github.com/kitmacleod/future-cropping-options/blob/main/checks/method_checks.py">method_checks.py</a>. The soya comparison was made by reading the study, not by code.</p>
 </section>
-<section id="code-and-data" class="level2">
-<h2 class="anchored" data-anchor-id="code-and-data">Code and data</h2>
-<p>The code and the full table of ratings are kept with these pages, in the <code>code</code> and <code>data</code> folders. Weather data: HadUK-Grid (Met Office) and CHESS-SCAPE (UK Centre for Ecology &amp; Hydrology), both free to download under the Open Government Licence.</p>
+<section id="run-it-yourself" class="level2">
+<h2 class="anchored" data-anchor-id="run-it-yourself">Run it yourself</h2>
+<p>Everything needed is in the <a href="https://github.com/kitmacleod/future-cropping-options">project on GitHub</a>, including the weather for the 12 points. The <a href="https://github.com/kitmacleod/future-cropping-options#readme">read-me page</a> has the commands. A full run takes a few seconds.</p>
+<p>You can change a cut-off in the rules file, run it again and see which ratings move. Automatic tests check that the published tables still match the rules.</p>
+<p>You can also download <a href="https://github.com/kitmacleod/future-cropping-options/blob/main/data/ratings.csv">every rating</a> and <a href="https://github.com/kitmacleod/future-cropping-options/blob/main/data/irrigation-need.csv">the water figures</a> as spreadsheets.</p>
+<p>Weather data: HadUK-Grid (Met Office) and CHESS-SCAPE (UK Centre for Ecology &amp; Hydrology), both under the Open Government Licence.</p>
 
 
 </section>
