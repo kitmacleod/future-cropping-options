@@ -1,0 +1,342 @@
+[
+  {
+    "objectID": "water.html",
+    "href": "water.html",
+    "title": "Water for irrigation",
+    "section": "",
+    "text": "This page is a draft. It is early work, open for comment. Please do not use it to make a cropping decision.\nHow much water a farm has, and how secure it is, can decide which crops are worth growing.",
+    "crumbs": [
+      "Water"
+    ]
+  },
+  {
+    "objectID": "water.html#what-we-would-ask-a-farmer",
+    "href": "water.html#what-we-would-ask-a-farmer",
+    "title": "Water for irrigation",
+    "section": "What we would ask a farmer",
+    "text": "What we would ask a farmer\n\nWhere the water comes from: your own reservoir, a river licence, a groundwater licence, or none.\nHow much you can take in a year, and the most you can take in a day.\nWhich months you can take it, and when the licence runs out.\nWhat other crops already need from it.\n\nThe app would then show how many hectares of each crop that water would cover in a dry year, and what is left if a river or groundwater supply is halved.",
+    "crumbs": [
+      "Water"
+    ]
+  },
+  {
+    "objectID": "water.html#how-secure-each-source-is",
+    "href": "water.html#how-secure-each-source-is",
+    "title": "Water for irrigation",
+    "section": "How secure each source is",
+    "text": "How secure each source is\n\n\n\nSource\nWhat to allow for\n\n\n\n\nOwn reservoir\nExempt from emergency summer bans on spray irrigation if filled in winter, but it may not refill after a dry one. Recent builds cost about £2 to £4 per m³ stored\n\n\nRiver licence\nCan be cut or stopped in a dry summer, just when crops need it\n\n\nGroundwater licence\nCan also be restricted, and many newer licences run out and must be renewed\n\n\n\nThis is a live issue. In late August 2026 1,412 licence restrictions were in force in England, and 288 spray irrigation licences in East Anglia were cut by half.",
+    "crumbs": [
+      "Water"
+    ]
+  },
+  {
+    "objectID": "water.html#who-needs-permission",
+    "href": "water.html#who-needs-permission",
+    "title": "Water for irrigation",
+    "section": "Who needs permission",
+    "text": "Who needs permission\n\n\n\nNation\nRule\n\n\n\n\nEngland and Wales\nA licence above 20 m³ a day\n\n\nScotland\nGeneral rules up to 10 m³ a day, registration from 10 to 50, a permit above 50\n\n\nNorthern Ireland\nNotify from 10 to 20 m³ a day, a licence above 20",
+    "crumbs": [
+      "Water"
+    ]
+  },
+  {
+    "objectID": "water.html#how-dry-each-place-gets",
+    "href": "water.html#how-dry-each-place-gets",
+    "title": "Water for irrigation",
+    "section": "How dry each place gets",
+    "text": "How dry each place gets\nThis is our estimate of how far short of water grass would be by the driest point of an average summer. The 2046 column shows the range across 8 climate futures.\n\n\n\nLocation\nNow (mm)\nAround 2046 (mm)\n\n\n\n\nKent\n299\n323 to 373\n\n\nNorfolk\n291\n300 to 364\n\n\nCambridgeshire\n342\n345 to 425\n\n\nHerefordshire\n249\n255 to 357\n\n\nDevon\n213\n228 to 324\n\n\nVale of Glamorgan\n149\n143 to 211\n\n\nPembrokeshire\n121\n113 to 167\n\n\nCheshire\n225\n230 to 317\n\n\nVale of York\n235\n243 to 325\n\n\nAyrshire\n102\n91 to 142\n\n\nEast Lothian\n173\n169 to 231\n\n\nAberdeenshire\n113\n112 to 156",
+    "crumbs": [
+      "Water"
+    ]
+  },
+  {
+    "objectID": "water.html#how-much-irrigation-crops-would-want",
+    "href": "water.html#how-much-irrigation-crops-would-want",
+    "title": "Water for irrigation",
+    "section": "How much irrigation crops would want",
+    "text": "How much irrigation crops would want\nThese are millimetres in the driest year in five, on a medium soil. One millimetre over a hectare is 10 m³, so 185 mm is 1,850 m³ per hectare.\n\n\n\n\n\n\n\n\n\n\n\n\nLocation\nMaincrop potatoes now\nMaincrop 2046\nField vegetables now\nVegetables 2046\nSugar beet now\nSugar beet 2046\n\n\n\n\nKent\n255+\n255+\n185+\n185+\n175+\n175+\n\n\nNorfolk\n255+\n255+\n185+\n185+\n175+\n175+\n\n\nCambridgeshire\n255+\n255+\n185+\n185+\n175+\n175+\n\n\nHerefordshire\n255+\n255+\n185+\n185+\n175+\n175+\n\n\nDevon\n255+\n255+\n185+\n185+\n175+\n175+\n\n\nVale of Glamorgan\n200\n200 to 255+\n145\n145 to 185+\n130\n130 to 175+\n\n\nPembrokeshire\n185\n185 to 220\n130\n130 to 155\n115\n115 to 145\n\n\nCheshire\n255+\n255+\n185+\n185+\n175+\n175+\n\n\nVale of York\n255+\n255+\n185+\n185+\n175+\n175+\n\n\nAyrshire\n185\n165 to 200\n130\n115 to 145\n115\n100 to 130\n\n\nEast Lothian\n220\n220 to 255+\n155\n155 to 185+\n145\n145 to 175+\n\n\nAberdeenshire\n185\n185 to 220\n130\n130 to 155\n115\n115 to 145\n\n\n\nA plus sign means the place is drier than the published table goes, so the real need is probably higher. On recorded weather that is already true at all seven English points. Kent, Norfolk, Cambridgeshire and Herefordshire are well past the table’s 200 mm limit. Devon (213 mm), Cheshire (225 mm) and the Vale of York (235 mm) are close enough that our estimate could be wrong. The figures come from an Environment Agency report from around 2000. It has no figures for maize, soya, sunflower or vines.\nWe looked for newer figures and found no full replacement. Cranfield University’s 2019 review says the table has not been revised since. For maincrop potatoes, it modelled the 2018 drought at 154 to 261 mm across nine sites, against 175 to 235 mm in the published figures. It also says the strawberry figures need a complete revision, so we leave soft fruit out.",
+    "crumbs": [
+      "Water"
+    ]
+  },
+  {
+    "objectID": "water.html#what-pays",
+    "href": "water.html#what-pays",
+    "title": "Water for irrigation",
+    "section": "What pays",
+    "text": "What pays\nThe same report found water worth most on potatoes, close to its cost on sugar beet, and less than its cost on cereals. Trust the order, not the old prices. We do not work out profit. The app would show volumes and areas and let farmers use their own costs.",
+    "crumbs": [
+      "Water"
+    ]
+  },
+  {
+    "objectID": "methodology.html",
+    "href": "methodology.html",
+    "title": "Methodology",
+    "section": "",
+    "text": "This page is a draft. It is early work, open for comment. Please do not use it to make a cropping decision.\nEach crop has a written rule. We compare the rule with the weather and soil at a place, now and in the future. No artificial intelligence model decides the ratings.",
+    "crumbs": [
+      "Methodology"
+    ]
+  },
+  {
+    "objectID": "methodology.html#the-rules",
+    "href": "methodology.html#the-rules",
+    "title": "Methodology",
+    "section": "The rules",
+    "text": "The rules\nEvery rule is a draft. Each will be reviewed first by the project lead, then by a specialist, and those two stages are always shown separately.\n\n\n\nCrop\nRule\nSource\nHow good is the evidence?\n\n\n\n\nWinter wheat\nSuits if the soil ends an average summer no more than 20 mm short of what the crop needs. Possible down to 50 mm short\nLand classification guidelines, 1988\nOfficial, but written to grade land, not to choose crops. May be too harsh on light land\n\n\nPotatoes\nSuits without irrigation if no more than 30 mm short. Possible with irrigation if drier. Unsuitable if January to June is too cold (under 1,125 day degrees above 0 °C)\nSame guidelines and a Cranfield study\nGood: two UK sources\n\n\nForage maize\nSuits if mid-April to mid-October gives 2,750 maize heat units in 8 years out of 10. Possible at 2,500\nFarmers Weekly and LG Seeds\nFair: trade guidance, not trials. Assumes no film\n\n\nSoya\nSuits if 16 May to 30 September gives 2,600 heat units in 8 years out of 10. Possible at 2,300\nLegume Hub\nFair: based on the authors’ experience\n\n\nSunflower\nSuits if mid-April to the end of September gives 1,400 day degrees above 6 °C in 8 years out of 10. Possible in 5 to 7\nUnited Oilseeds, 2026 and South East Farmer, 2026\nFair: trade guidance that growers use. Covers warmth only\n\n\nWine grapes\nSuits if April to October averages 14 °C in 8 years out of 10. Possible at 13 °C\nUK viticulture study\nGood for warmth. Spring frost is not tested\n\n\n\nThe “8 years out of 10” and “5 years out of 10” cut-offs are our own choice. So are the soya season dates.",
+    "crumbs": [
+      "Methodology"
+    ]
+  },
+  {
+    "objectID": "methodology.html#the-weather",
+    "href": "methodology.html#the-weather",
+    "title": "Methodology",
+    "section": "The weather",
+    "text": "The weather\n\nNow is recorded monthly weather for 2006 to 2025 from HadUK-Grid, on a 1 km grid.\nThe future comes from CHESS-SCAPE, also on a 1 km grid. We use 8 futures: 4 versions of the climate model, each with lower (RCP2.6) and high (RCP8.5) emissions.\nThe next 10 years averages 2027 to 2046. Around 2046 averages 2037 to 2056. A 20-year average is needed because single years cannot be forecast.\nFor each month we take the change between the model’s own 2006 to 2025 and the later period. We add the temperature change to each recorded year, and multiply the rainfall by its change.",
+    "crumbs": [
+      "Methodology"
+    ]
+  },
+  {
+    "objectID": "methodology.html#the-soil",
+    "href": "methodology.html#the-soil",
+    "title": "Methodology",
+    "section": "The soil",
+    "text": "The soil\nThe results use two example soils, not mapped ones: a deep clay loam and a deep loamy sand, both without stones. The water they can supply to the crop is worked out from the 1988 guidelines.\n\n\n\nSoil\nWheat\nPotatoes\n\n\n\n\nClay loam\n155 mm\n117 mm\n\n\nLoamy sand\n97 mm\n73 mm\n\n\n\nThe crop’s need, in mm, comes from the same guidelines. Rain is April to September rainfall in mm. Warmth is April to September day degrees above 0 °C.\n\nWheat: 325.4 − 162.3 × log₁₀(rain) + 0.08022 × warmth\nPotatoes: 326.4 − 196.5 × log₁₀(rain) + 0.1127 × warmth",
+    "crumbs": [
+      "Methodology"
+    ]
+  },
+  {
+    "objectID": "methodology.html#summer-dryness-and-irrigation",
+    "href": "methodology.html#summer-dryness-and-irrigation",
+    "title": "Methodology",
+    "section": "Summer dryness and irrigation",
+    "text": "Summer dryness and irrigation\n\nEstimate monthly evaporation from temperature (the Hargreaves method).\nScale it to the fuller Penman-Monteith method, which also uses sun, wind and humidity. The scaling is 0.88 to 1.02 depending on the place, and comes from one of the 8 futures.\nKeep a running balance of evaporation less rain through each year. Take the driest point, and average it over the 20 years.\nLook up the irrigation need for that dryness in Table 1.8 of Environment Agency report W157, for a medium soil.",
+    "crumbs": [
+      "Methodology"
+    ]
+  },
+  {
+    "objectID": "methodology.html#checks-we-made",
+    "href": "methodology.html#checks-we-made",
+    "title": "Methodology",
+    "section": "Checks we made",
+    "text": "Checks we made\n\nHeat units. Working from monthly averages came within 7% of daily figures over April to October, in every place and year tested.\nSoya. The pattern agrees with a separate Rothamsted study.\nDryness. For 1981 to 2000 the method gives 164 to 209 mm at our Norfolk point. The report puts a farm near Thetford at about 200 mm for its period. This used the climate model’s weather, not recorded weather, so it does not check the “now” figures.\nRecorded against modelled dryness. For 2006 to 2025, recorded weather gives 291 mm at the Norfolk point and the 8 model runs give 192 to 267 mm. In Cambridgeshire and Norfolk the recorded figure is above every run. Elsewhere in England it falls within or just below their range.\n5 years against 10. The projected difference was about 0.1 °C, too small to show separately.",
+    "crumbs": [
+      "Methodology"
+    ]
+  },
+  {
+    "objectID": "methodology.html#code-and-data",
+    "href": "methodology.html#code-and-data",
+    "title": "Methodology",
+    "section": "Code and data",
+    "text": "Code and data\nThe code and the full table of ratings are kept with these pages, in the code and data folders. The weather data is free to download under the Open Government Licence.",
+    "crumbs": [
+      "Methodology"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Future cropping options for UK farms",
+    "section": "",
+    "text": "This page is a draft. It is early work, open for comment. Please do not use it to make a cropping decision.\nWe are working out how a farmer or land manager could look at one field and see which crops would suit it now, over the next 10 years, and around 2046.\nThis draft tests the idea on six crops at 12 places in England, Wales and Scotland. It is not yet a tool you can use for your own field.",
+    "crumbs": [
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "index.html#what-the-draft-suggests",
+    "href": "index.html#what-the-draft-suggests",
+    "title": "Future cropping options for UK farms",
+    "section": "What the draft suggests",
+    "text": "What the draft suggests\n\nWarm-season crops gain ground. Forage maize, soya, sunflower and wine grapes suit more places by 2046, mostly in England and south Wales.\nWater may matter more than warmth. Potatoes on clay loam slip from “suits” to “possible with irrigation” in Kent within 10 years.\nSoil can outweigh climate. On light, sandy land wheat already looks marginal in several places. On clay loam it holds up almost everywhere.\nWet ground is not tested yet. Results for the wet west and north therefore look better than they should.",
+    "crumbs": [
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "index.html#how-to-read-the-ratings",
+    "href": "index.html#how-to-read-the-ratings",
+    "title": "Future cropping options for UK farms",
+    "section": "How to read the ratings",
+    "text": "How to read the ratings\n\n\n\n\n\n\n\nRating\nWhat it means\n\n\n\n\nSuits\nThe weather and soil meet the rule for that crop. For the heat-loving crops, in at least 8 years out of 10\n\n\nPossible\nIt could work with irrigation, a very early variety, or more risk of a poor year\n\n\nUnsuitable\nIt fails the rule too often to rely on\n\n\nToo close to call\nThe 8 climate futures we tested disagree",
+    "crumbs": [
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "index.html#why-it-stops-at-2046",
+    "href": "index.html#why-it-stops-at-2046",
+    "title": "Future cropping options for UK farms",
+    "section": "Why it stops at 2046",
+    "text": "Why it stops at 2046\nLater decades are too uncertain, and most cropping plans do not look that far ahead. Climate projections also cannot separate 5 years ahead from 10, so there is one “next 10 years” view.",
+    "crumbs": [
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "index.html#everything-is-open",
+    "href": "index.html#everything-is-open",
+    "title": "Future cropping options for UK farms",
+    "section": "Everything is open",
+    "text": "Everything is open\nThe methodology lists every rule, where it came from and how good the evidence is. The code is kept with these pages. If a rule looks wrong for your land, that is the most useful thing you can tell us.",
+    "crumbs": [
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "farming-press.html",
+    "href": "farming-press.html",
+    "title": "What the farming press reports",
+    "section": "",
+    "text": "This page is a draft. It is early work, open for comment. Please do not use it to make a cropping decision.\nWe searched farming magazines, trade bodies and growers’ own pages that anyone can read without paying. They show what is happening on real farms, so we use them to question the rules.\nOne farm in one year is not proof. No rule rests on a single report below, and good results are more likely to be written up than failures.",
+    "crumbs": [
+      "Farming press"
+    ]
+  },
+  {
+    "objectID": "farming-press.html#water",
+    "href": "farming-press.html#water",
+    "title": "What the farming press reports",
+    "section": "Water",
+    "text": "Water\n\n\n\nWhere\nWhat was reported\nSource\n\n\n\n\nEast Anglia, 2025\nAbout 240 growers were stopped from abstracting. About 150 then had limits eased on the Cam and Ely Ouse and the South Level\nFarmingUK\n\n\nAcross the UK, 2026\nAbout half of UK potatoes are irrigated. Drought restrictions tightened through August\nPotato News Today\n\n\nAcross the UK, 2025\nSome irrigated potatoes passed 80 t/ha. Some unirrigated crops fell as low as 30 t/ha\nPotato Business\n\n\nAcross the UK, 2026\nGrowers advised to plan two potato areas: one on dependable water, and extra only if the reservoir fills\nPotato News Today\n\n\nEastern Scotland, 2025\n13 areas reached significant water scarcity, including the Tyne in Lothian, the Ythan, the Deveron and the Don\nSEPA\n\n\nHolbeach, Lincolnshire, 2026\nA grower added a reservoir holding 80,000 m³\nFarmers Weekly\n\n\nNeatishead, Norfolk, 2025\nSix farms share a 270,000 m³ reservoir that cost about £1.1m\nNFU\n\n\nKirton, Suffolk, 2007\nA 250,000 m³ reservoir costing about £1m serves 500 ha\nFarmers Weekly",
+    "crumbs": [
+      "Farming press"
+    ]
+  },
+  {
+    "objectID": "farming-press.html#crops",
+    "href": "farming-press.html#crops",
+    "title": "What the farming press reports",
+    "section": "Crops",
+    "text": "Crops\n\n\n\nCrop\nWhere\nWhat was reported\nSource\n\n\n\n\nWheat\nFelthorpe, Norfolk, 2026\nJust under 8 t/ha on light loam, with two 25 mm irrigations\nFarmers Guide\n\n\nWheat\nNorth Norfolk, 2025\nThe Stody Estate irrigates wheat in a dry spring\nAnglia Farmer\n\n\nWheat\nDevon\nOne farm fell from 9.9 to 6.2 t/ha in a dry year\nCPM\n\n\nSunflower\nSouth of a line from the Wash to the Bristol Channel\nThe traditional area, now spreading north and west. Yields of 1 to 2.5 t/ha\nUnited Oilseeds, South East Farmer\n\n\nSoya\nAcross the UK, 2024\nThe area fell from 3,200 ha in 2019 to about 200 ha\nFarmers Weekly\n\n\nSoya\nLydd, Kent, 2018\n2 t/ha, cut on 18 and 19 September\nFarmers Weekly\n\n\nSoya\nMatching, Essex\n1.6 to 2.6 t/ha\nCPM\n\n\nGrain maize\nNear Colchester, Essex\nUp to 11 t/ha, harvested in early September\nCPM\n\n\nGrain maize\nNear Goole, Yorkshire\nOver 11 t/ha in 2025 and about 8 in 2026\nLG Seeds\n\n\nForage maize\nNear Dumfries, 2024\n12 t/ha of dry matter under film. The crop without film was stunted\nFarmers Weekly\n\n\nWine grapes\nCrouch Valley, Essex, 2026\nThe vineyard’s earliest harvest start. Only 74 mm of rain in the growing season, with no visible stress on London Clay\nDanbury Ridge",
+    "crumbs": [
+      "Farming press"
+    ]
+  },
+  {
+    "objectID": "farming-press.html#what-it-changed",
+    "href": "farming-press.html#what-it-changed",
+    "title": "What the farming press reports",
+    "section": "What it changed",
+    "text": "What it changed\n\nSunflower: the heat rule was replaced, because two 2026 sources agree on a better-defined figure.\nWheat on light land: nothing yet. The Norfolk crop was irrigated and on light loam, while the rule is for unirrigated loamy sand. The rule stays flagged until someone who knows the ground has reviewed it.\nMaize in Scotland: “unsuitable” fits a crop without film. Film is not covered yet.\nSoya: being warm enough has not made it popular. The rating says it could ripen, not that it will pay.\nGrain maize: farms are growing it, but we found no published heat figure to base a rule on, so it is still left out.",
+    "crumbs": [
+      "Farming press"
+    ]
+  },
+  {
+    "objectID": "limitations.html",
+    "href": "limitations.html",
+    "title": "Limitations and risks",
+    "section": "",
+    "text": "This page is a draft. It is early work, open for comment. Please do not use it to make a cropping decision.\nThis is a draft. No specialist has checked it. It should not be used to decide what to plant, what to buy or whether to build a reservoir.",
+    "crumbs": [
+      "Limitations and risks"
+    ]
+  },
+  {
+    "objectID": "limitations.html#what-is-missing",
+    "href": "limitations.html#what-is-missing",
+    "title": "Limitations and risks",
+    "section": "What is missing",
+    "text": "What is missing\n\n\n\n\n\n\n\nGap\nWhat it means for you\n\n\n\n\nWet ground. No rule looks at waterlogging or days fit for fieldwork\nWheat and potatoes look too good in the wet west and north. This is the biggest gap\n\n\nFrost. Late spring frost is not tested\nVines, and early potatoes when they are added, could look safer than they are\n\n\nHarvest weather, pests and disease\nA crop can be warm enough and still fail\n\n\nReal soils. Two example soils are used\nYour field may be shallower, stonier or heavier than either\n\n\nNorthern Ireland\nLeft out, because its projections have not been corrected against local weather records\n\n\nPrices, markets and buyers\n“Suits” does not mean “pays”\n\n\nMost crops\nOnly six are covered",
+    "crumbs": [
+      "Limitations and risks"
+    ]
+  },
+  {
+    "objectID": "limitations.html#where-the-method-is-weak",
+    "href": "limitations.html#where-the-method-is-weak",
+    "title": "Limitations and risks",
+    "section": "Where the method is weak",
+    "text": "Where the method is weak\n\nThe future is today’s weather, shifted. New kinds of extreme year, such as longer droughts or heavier storms, are not shown.\n8 futures are not every future. They all come from one climate model family. “8 of 8” means they agree, not that it is certain.\nDryness is judged on the average summer in the wheat and potato rules. Single bad years are hidden.\nIrrigation needs are probably too low for much of England. The published table stops short of how dry these places already are.\nToday’s dryness is an estimate. We have not been able to check it against measured soil dryness. At some places the climate model’s own weather for the same years gives a lower figure.\nThe evaporation scaling comes from one future. In that future the scaling rises by 2 to 4 percentage points by 2046, so later dryness may be slightly underestimated.\nExtra carbon dioxide is ignored. It can help some crops use water better.\nThe farming press leans towards success. Failures are written up less often.",
+    "crumbs": [
+      "Limitations and risks"
+    ]
+  },
+  {
+    "objectID": "limitations.html#risks-if-this-is-used-wrongly",
+    "href": "limitations.html#risks-if-this-is-used-wrongly",
+    "title": "Limitations and risks",
+    "section": "Risks if this is used wrongly",
+    "text": "Risks if this is used wrongly\n\n\n\n\n\n\n\nRisk\nWhat we do about it\n\n\n\n\nSomeone treats a rating as advice\nEvery page says draft. The app will show the reasons and the doubts beside each rating\n\n\nA wrong rule spreads\nEvery rule shows its source, its evidence and who has reviewed it. Rules can be corrected, and changes are recorded\n\n\nSomeone invests in irrigation on these figures\nWe show ranges and say where the published figures run out. A real scheme needs its own survey and licence advice\n\n\nA rating affects land value or lending\nRatings are not meant for valuation, and we will say so in the app\n\n\nFarm details leak\nThese pages use map points only, with no farm data. In the app, field locations and water licences are private to the farmer",
+    "crumbs": [
+      "Limitations and risks"
+    ]
+  },
+  {
+    "objectID": "limitations.html#how-to-help",
+    "href": "limitations.html#how-to-help",
+    "title": "Limitations and risks",
+    "section": "How to help",
+    "text": "How to help\nTell us where a rating does not match your own land, and why. Failed crops are as useful as good ones.",
+    "crumbs": [
+      "Limitations and risks"
+    ]
+  },
+  {
+    "objectID": "results.html",
+    "href": "results.html",
+    "title": "What we found at 12 sample locations",
+    "section": "",
+    "text": "This page is a draft. It is early work, open for comment. Please do not use it to make a cropping decision.\nThese are single points on a map, not real farms. Every table on this page assumes a deep clay loam with no stones. Potatoes rated “possible” would need irrigation.",
+    "crumbs": [
+      "What we found"
+    ]
+  },
+  {
+    "objectID": "results.html#now",
+    "href": "results.html#now",
+    "title": "What we found at 12 sample locations",
+    "section": "Now",
+    "text": "Now\nBased on recorded weather for 2006 to 2025.\n\n\n\n\n\n\n\n\n\n\n\n\nLocation\nWinter wheat\nPotatoes\nForage maize\nSoya\nSunflower\nWine grapes\n\n\n\n\nKent\nSuits\nSuits\nSuits\nPossible\nSuits\nPossible\n\n\nNorfolk\nSuits\nSuits\nSuits\nPossible\nSuits\nPossible\n\n\nCambridgeshire\nSuits\nPossible\nSuits\nPossible\nSuits\nPossible\n\n\nHerefordshire\nSuits\nSuits\nPossible\nPossible\nPossible\nPossible\n\n\nDevon\nSuits\nSuits\nSuits\nPossible\nSuits\nPossible\n\n\nVale of Glamorgan\nSuits\nSuits\nSuits\nPossible\nSuits\nPossible\n\n\nPembrokeshire\nSuits\nSuits\nPossible\nUnsuitable\nUnsuitable\nPossible\n\n\nCheshire\nSuits\nSuits\nPossible\nUnsuitable\nUnsuitable\nPossible\n\n\nVale of York\nSuits\nSuits\nSuits\nPossible\nPossible\nPossible\n\n\nAyrshire\nSuits\nSuits\nUnsuitable\nUnsuitable\nUnsuitable\nUnsuitable\n\n\nEast Lothian\nSuits\nSuits\nUnsuitable\nUnsuitable\nUnsuitable\nUnsuitable\n\n\nAberdeenshire\nSuits\nSuits\nUnsuitable\nUnsuitable\nUnsuitable\nUnsuitable",
+    "crumbs": [
+      "What we found"
+    ]
+  },
+  {
+    "objectID": "results.html#the-next-10-years",
+    "href": "results.html#the-next-10-years",
+    "title": "What we found at 12 sample locations",
+    "section": "The next 10 years",
+    "text": "The next 10 years\nThis view averages the 20 years from 2027 to 2046, because shorter periods are too noisy to trust. Conditions in the first few years will be closer to today’s.\nEach cell says how many of 8 climate futures agree. Four assume the world warms less, and four assume it warms a lot.\n\n\n\n\n\n\n\n\n\n\n\n\nLocation\nWinter wheat\nPotatoes\nForage maize\nSoya\nSunflower\nWine grapes\n\n\n\n\nKent\nSuits, 8 of 8\nPossible, 8 of 8\nSuits, 8 of 8\nSuits, 6 of 8\nSuits, 8 of 8\nSuits, 7 of 8\n\n\nNorfolk\nSuits, 8 of 8\nSuits, 6 of 8\nSuits, 8 of 8\nToo close to call: 4 suits, 4 possible\nSuits, 8 of 8\nToo close to call: 4 suits, 4 possible\n\n\nCambridgeshire\nSuits, 8 of 8\nPossible, 8 of 8\nSuits, 8 of 8\nSuits, 7 of 8\nSuits, 8 of 8\nSuits, 7 of 8\n\n\nHerefordshire\nSuits, 8 of 8\nSuits, 7 of 8\nSuits, 7 of 8\nPossible, 6 of 8\nSuits, 7 of 8\nToo close to call: 5 suits, 3 possible\n\n\nDevon\nSuits, 8 of 8\nToo close to call: 5 suits, 3 possible\nSuits, 8 of 8\nSuits, 6 of 8\nSuits, 8 of 8\nSuits, 7 of 8\n\n\nVale of Glamorgan\nSuits, 8 of 8\nSuits, 8 of 8\nSuits, 8 of 8\nToo close to call: 5 suits, 3 possible\nSuits, 8 of 8\nSuits, 7 of 8\n\n\nPembrokeshire\nSuits, 8 of 8\nSuits, 8 of 8\nSuits, 7 of 8\nPossible, 6 of 8\nToo close to call: 4 suits, 2 possible, 2 unsuitable\nPossible, 6 of 8\n\n\nCheshire\nSuits, 8 of 8\nSuits, 8 of 8\nSuits, 7 of 8\nPossible, 7 of 8\nToo close to call: 5 suits, 2 possible, 1 unsuitable\nPossible, 7 of 8\n\n\nVale of York\nSuits, 8 of 8\nSuits, 8 of 8\nSuits, 8 of 8\nPossible, 7 of 8\nSuits, 7 of 8\nToo close to call: 4 suits, 4 possible\n\n\nAyrshire\nSuits, 8 of 8\nSuits, 8 of 8\nUnsuitable, 7 of 8\nUnsuitable, 8 of 8\nUnsuitable, 8 of 8\nUnsuitable, 8 of 8\n\n\nEast Lothian\nSuits, 8 of 8\nSuits, 8 of 8\nUnsuitable, 7 of 8\nUnsuitable, 8 of 8\nUnsuitable, 8 of 8\nUnsuitable, 8 of 8\n\n\nAberdeenshire\nSuits, 8 of 8\nSuits, 8 of 8\nUnsuitable, 8 of 8\nUnsuitable, 8 of 8\nUnsuitable, 8 of 8\nUnsuitable, 8 of 8",
+    "crumbs": [
+      "What we found"
+    ]
+  },
+  {
+    "objectID": "results.html#around-2046",
+    "href": "results.html#around-2046",
+    "title": "What we found at 12 sample locations",
+    "section": "Around 2046",
+    "text": "Around 2046\nThis view averages 2037 to 2056, so it overlaps with the one above.\n\n\n\n\n\n\n\n\n\n\n\n\nLocation\nWinter wheat\nPotatoes\nForage maize\nSoya\nSunflower\nWine grapes\n\n\n\n\nKent\nSuits, 7 of 8\nPossible, 8 of 8\nSuits, 8 of 8\nSuits, 7 of 8\nSuits, 8 of 8\nSuits, 8 of 8\n\n\nNorfolk\nSuits, 8 of 8\nToo close to call: 3 suits, 5 possible\nSuits, 8 of 8\nSuits, 6 of 8\nSuits, 8 of 8\nSuits, 7 of 8\n\n\nCambridgeshire\nToo close to call: 5 suits, 3 possible\nPossible, 8 of 8\nSuits, 8 of 8\nSuits, 7 of 8\nSuits, 8 of 8\nSuits, 8 of 8\n\n\nHerefordshire\nSuits, 8 of 8\nToo close to call: 3 suits, 5 possible\nSuits, 8 of 8\nToo close to call: 4 suits, 4 possible\nSuits, 7 of 8\nSuits, 7 of 8\n\n\nDevon\nSuits, 8 of 8\nToo close to call: 3 suits, 5 possible\nSuits, 8 of 8\nSuits, 7 of 8\nSuits, 8 of 8\nSuits, 8 of 8\n\n\nVale of Glamorgan\nSuits, 8 of 8\nSuits, 8 of 8\nSuits, 8 of 8\nSuits, 7 of 8\nSuits, 8 of 8\nSuits, 8 of 8\n\n\nPembrokeshire\nSuits, 8 of 8\nSuits, 8 of 8\nSuits, 7 of 8\nToo close to call: 2 suits, 5 possible, 1 unsuitable\nSuits, 6 of 8\nToo close to call: 4 suits, 4 possible\n\n\nCheshire\nSuits, 8 of 8\nSuits, 8 of 8\nSuits, 8 of 8\nPossible, 6 of 8\nSuits, 7 of 8\nToo close to call: 4 suits, 4 possible\n\n\nVale of York\nSuits, 8 of 8\nToo close to call: 5 suits, 3 possible\nSuits, 8 of 8\nToo close to call: 4 suits, 4 possible\nSuits, 7 of 8\nSuits, 7 of 8\n\n\nAyrshire\nSuits, 8 of 8\nSuits, 8 of 8\nToo close to call: 2 suits, 2 possible, 4 unsuitable\nUnsuitable, 6 of 8\nUnsuitable, 6 of 8\nUnsuitable, 6 of 8\n\n\nEast Lothian\nSuits, 8 of 8\nSuits, 8 of 8\nToo close to call: 4 possible, 4 unsuitable\nUnsuitable, 6 of 8\nUnsuitable, 8 of 8\nUnsuitable, 6 of 8\n\n\nAberdeenshire\nSuits, 8 of 8\nSuits, 8 of 8\nUnsuitable, 6 of 8\nUnsuitable, 8 of 8\nUnsuitable, 8 of 8\nUnsuitable, 8 of 8",
+    "crumbs": [
+      "What we found"
+    ]
+  },
+  {
+    "objectID": "results.html#on-light-land",
+    "href": "results.html#on-light-land",
+    "title": "What we found at 12 sample locations",
+    "section": "On light land",
+    "text": "On light land\nSoil changes the wheat answer more than 20 years of warming does. On a deep loamy sand the rule rates wheat in Kent possible today and unsuitable in all 8 futures by 2046. Cambridgeshire is already unsuitable.\nThis rule may be too harsh, but we have no proof yet. It was written to grade land, not to choose crops, and it assumes no irrigation. A Norfolk site on light loam yielded just under 8 t/ha in 2026, but it was irrigated twice and light loam holds more water than loamy sand. The rule already rates light land in Norfolk “possible”, so that crop does not contradict it.",
+    "crumbs": [
+      "What we found"
+    ]
+  },
+  {
+    "objectID": "results.html#what-changed-in-this-version",
+    "href": "results.html#what-changed-in-this-version",
+    "title": "What we found at 12 sample locations",
+    "section": "What changed in this version",
+    "text": "What changed in this version\nThe sunflower rule now uses 1,400 day degrees from mid-April to the end of September, in place of 1,500 from May. Two farming sources published in 2026 give that figure. It moves sunflower from “unsuitable” to “suits” or “possible” today in six of the 12 places, and from “possible” to “suits” in Kent. The rule covers warmth only. It does not test for a wet harvest, disease or bird damage.",
+    "crumbs": [
+      "What we found"
+    ]
+  }
+]

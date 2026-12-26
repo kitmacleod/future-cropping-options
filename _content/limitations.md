@@ -18,6 +18,7 @@
 - **8 futures are not every future.** They all come from one climate model family. "8 of 8" means they agree, not that it is certain.
 - **Dryness is judged on the average summer** in the wheat and potato rules. Single bad years are hidden.
 - **Irrigation needs are probably too low for much of England.** The published table stops short of how dry these places already are.
+- **Today's dryness is an estimate.** We have not been able to check it against measured soil dryness. At some places the climate model's own weather for the same years gives a lower figure.
 - **The evaporation scaling comes from one future.** In that future the scaling rises by 2 to 4 percentage points by 2046, so later dryness may be slightly underestimated.
 - **Extra carbon dioxide is ignored.** It can help some crops use water better.
 - **The farming press leans towards success.** Failures are written up less often.

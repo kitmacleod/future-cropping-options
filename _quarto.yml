@@ -1,18 +1,25 @@
 project:
   type: website
-  output-dir: _site
+  output-dir: docs
   render: ["*.qmd", "!one-page.qmd"]
+  resources: [".nojekyll"]
 website:
   title: "Future cropping options"
   search: false
+  page-navigation: true
+  repo-url: https://github.com/kitmacleod/future-cropping-options
+  repo-actions: [issue]
   announcement:
     icon: exclamation-triangle
     dismissable: false
     type: warning
-    position: below-navbar
-    content: "**DRAFT.** Early work in progress. Not advice, and not yet checked by specialists."
-  navbar:
-    left:
+    content: "**DRAFT, work in progress.** Not advice, and not yet checked by specialists."
+  sidebar:
+    style: docked
+    collapse-level: 2
+    tools:
+      - {icon: github, href: "https://github.com/kitmacleod/future-cropping-options", text: Code and data}
+    contents:
       - {href: index.qmd, text: Overview}
       - {href: results.qmd, text: What we found}
       - {href: water.qmd, text: Water}

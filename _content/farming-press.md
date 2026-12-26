@@ -34,7 +34,7 @@ One farm in one year is not proof. No rule rests on a single report below, and g
 ## What it changed
 
 - **Sunflower:** the heat rule was replaced, because two 2026 sources agree on a better-defined figure.
-- **Wheat on light land:** the rule looks too harsh. It stays as it is, flagged, until someone who knows the ground has reviewed it.
+- **Wheat on light land:** nothing yet. The Norfolk crop was irrigated and on light loam, while the rule is for unirrigated loamy sand. The rule stays flagged until someone who knows the ground has reviewed it.
 - **Maize in Scotland:** "unsuitable" fits a crop without film. Film is not covered yet.
 - **Soya:** being warm enough has not made it popular. The rating says it could ripen, not that it will pay.
 - **Grain maize:** farms are growing it, but we found no published heat figure to base a rule on, so it is still left out.

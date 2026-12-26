@@ -6,7 +6,7 @@ Every rule is a **draft**. Each will be reviewed first by the project lead, then
 
 | Crop | Rule | Source | How good is the evidence? |
 | --- | --- | --- | --- |
-| Winter wheat | Suits if the soil ends an average summer no more than 20 mm short of what the crop needs. Possible down to 50 mm short | [Land classification guidelines, 1988](https://www.gov.wales/sites/default/files/publications/2026-09/atisn27336doc3_0.pdf) | Official, but written to grade land, not to choose crops. Probably too harsh on light land |
+| Winter wheat | Suits if the soil ends an average summer no more than 20 mm short of what the crop needs. Possible down to 50 mm short | [Land classification guidelines, 1988](https://www.gov.wales/sites/default/files/publications/2026-09/atisn27336doc3_0.pdf) | Official, but written to grade land, not to choose crops. May be too harsh on light land |
 | Potatoes | Suits without irrigation if no more than 30 mm short. Possible with irrigation if drier. Unsuitable if January to June is too cold (under 1,125 day degrees above 0 °C) | [Same guidelines](https://www.gov.wales/sites/default/files/publications/2026-09/atisn27336doc3_0.pdf) and a [Cranfield study](https://core.ac.uk/download/19542617.pdf) | Good: two UK sources |
 | Forage maize | Suits if mid-April to mid-October gives 2,750 maize heat units in 8 years out of 10. Possible at 2,500 | [Farmers Weekly](https://www.fwi.co.uk/livestock/how-maize-ontario-heat-units-can-help-variety-selection) and [LG Seeds](https://lgseeds.co.uk/heat-unit-map-aids-maize-variety-selection/) | Fair: trade guidance, not trials. Assumes no film |
 | Soya | Suits if 16 May to 30 September gives 2,600 heat units in 8 years out of 10. Possible at 2,300 | [Legume Hub](https://legumehub.eu/is_article/growing-soybean-in-north-western-europe/) | Fair: based on the authors' experience |
@@ -47,7 +47,8 @@ The crop's need, in mm, comes from the same guidelines. *Rain* is April to Septe
 
 - **Heat units.** Working from monthly averages came within 7% of daily figures over April to October, in every place and year tested.
 - **Soya.** The pattern agrees with a separate Rothamsted study.
-- **Dryness.** For 1981 to 2000 the method gives 164 to 209 mm at our Norfolk point. The report puts a farm near Thetford at about 200 mm for its period. That is one check at one place, so treat it as reassuring, not proof.
+- **Dryness.** For 1981 to 2000 the method gives 164 to 209 mm at our Norfolk point. The report puts a farm near Thetford at about 200 mm for its period. This used the climate model's weather, not recorded weather, so it does not check the "now" figures.
+- **Recorded against modelled dryness.** For 2006 to 2025, recorded weather gives 291 mm at the Norfolk point and the 8 model runs give 192 to 267 mm. In Cambridgeshire and Norfolk the recorded figure is above every run. Elsewhere in England it falls within or just below their range.
 - **5 years against 10.** The projected difference was about 0.1 °C, too small to show separately.
 
 ## Code and data

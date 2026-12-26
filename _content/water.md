@@ -39,7 +39,7 @@ These are millimetres in the driest year in five, on a medium soil. One millimet
 
 {{< include _tables/need.md >}}
 
-A plus sign means the place is drier than the published table goes, so the real need is probably higher. **That is already true today at all seven English points.** The figures come from an [Environment Agency report](https://assets.publishing.service.gov.uk/media/5a7c8056ed915d6969f45519/str-w157-e-e.pdf) from around 2000. It has no figures for maize, soya, sunflower or vines.
+A plus sign means the place is drier than the published table goes, so the real need is probably higher. On recorded weather that is already true at all seven English points. Kent, Norfolk, Cambridgeshire and Herefordshire are well past the table's 200 mm limit. Devon (213 mm), Cheshire (225 mm) and the Vale of York (235 mm) are close enough that our estimate could be wrong. The figures come from an [Environment Agency report](https://assets.publishing.service.gov.uk/media/5a7c8056ed915d6969f45519/str-w157-e-e.pdf) from around 2000. It has no figures for maize, soya, sunflower or vines.
 
 We looked for newer figures and found no full replacement. [Cranfield University's 2019 review](https://core.ac.uk/download/199199415.pdf) says the table has not been revised since. For maincrop potatoes, it modelled the 2018 drought at 154 to 261 mm across nine sites, against 175 to 235 mm in the published figures. It also says the strawberry figures need a complete revision, so we leave soft fruit out.
 
