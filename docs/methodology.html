@@ -913,7 +913,9 @@ ul.task-list li input[type="checkbox"] {
 <ul>
 <li><strong>Heat units.</strong> Working from monthly averages came within 7% of daily figures over April to October, in every place and year tested.</li>
 <li><strong>Soya.</strong> The pattern agrees with a separate Rothamsted study.</li>
-<li><strong>Evaporation formulas.</strong> Both match the worked examples in the FAO guide to within 2%.</li>
+<li><strong>Evaporation formulas.</strong> Both match worked examples in the FAO guide to within 2%. Those are for Lyon, Brussels and Bangkok, because the guide publishes both the weather and the right answer for them. The physics is the same in the UK.</li>
+<li><strong>Evaporation in the UK.</strong> For RAF Marham in Norfolk, a <a href="https://dspace.lib.cranfield.ac.uk/bitstream/1826/10661/1/Scale_impacts_on_spatial_variability_in_reference_evapotranspiration-2015.pdf">Cranfield study</a> gives 535 mm for April to September, averaged over 1981 to 2010. At our Norfolk point, about 35 km away, the 8 model runs give 487 to 529 mm for the same years.</li>
+<li><strong>Evaporation from recorded weather.</strong> For 2006 to 2025, recorded weather gives 600 mm at the Norfolk point and the model runs give 514 to 551 mm. So “now” dryness there may be a little too high.</li>
 <li><strong>Dryness.</strong> For 1981 to 2000 the method gives 164 to 209 mm at our Norfolk point. The report puts a farm near Thetford at about 200 mm for its period. This used the climate model’s weather, not recorded weather, so it does not check the “now” figures.</li>
 <li><strong>Recorded against modelled dryness.</strong> For 2006 to 2025, recorded weather gives 291 mm at the Norfolk point and the 8 model runs give 192 to 267 mm. In Cambridgeshire and Norfolk the recorded figure is above every run. Elsewhere in England it falls within or just below their range.</li>
 <li><strong>5 years against 10.</strong> The projected difference was about 0.1 °C, too small to show separately. Ordinary variation from year to year is about 0.8 °C.</li>
@@ -923,7 +925,7 @@ ul.task-list li input[type="checkbox"] {
 <section id="run-it-yourself" class="level2">
 <h2 class="anchored" data-anchor-id="run-it-yourself">Run it yourself</h2>
 <p>Everything needed is in the <a href="https://github.com/kitmacleod/future-cropping-options">project on GitHub</a>, including the weather for the 12 points. The <a href="https://github.com/kitmacleod/future-cropping-options#readme">read-me page</a> has the commands. A full run takes a few seconds.</p>
-<p>You can change a cut-off in the rules file, run it again and see which ratings move. Automatic tests check that the published tables still match the rules.</p>
+<p>You can change a cut-off in the rules file, run it again and see which ratings move. Automatic tests check that the published tables still match the rules. Others work out sample results a second way, to catch mistakes in the code itself.</p>
 <p>You can also download <a href="https://github.com/kitmacleod/future-cropping-options/blob/main/data/ratings.csv">every rating</a> and <a href="https://github.com/kitmacleod/future-cropping-options/blob/main/data/irrigation-need.csv">the water figures</a> as spreadsheets.</p>
 <p>Weather data: HadUK-Grid (Met Office) and CHESS-SCAPE (UK Centre for Ecology &amp; Hydrology), both under the Open Government Licence. The code is under the <a href="https://github.com/kitmacleod/future-cropping-options/blob/main/LICENSE">MIT licence</a>, which does not cover the weather data.</p>
 

@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
 
-from cropping_options.rules import CutOff, WarmthRule, load_rules, load_soils
+from cropping_options.rules import CutOff, WarmthRule, WaterRule, load_rules, load_soils
 from cropping_options.weather import Weather
 
 RULES = {rule.crop: rule for rule in load_rules()}
@@ -86,3 +86,37 @@ def test_the_words_readers_see_quote_the_real_cut_offs(rule):
     for cut_off in cut_offs:
         if cut_off is not None and np.isfinite(cut_off):
             assert f"{cut_off:,}" in rule.about.in_words
+
+
+def water_rule(**changes) -> WaterRule:
+    """A made-up rule whose crop always needs exactly 175 mm, whatever the weather."""
+    settings = {
+        "crop": "Winter wheat",
+        "about": RULES["Winter wheat"].about,
+        "need": {"constant": 175.0, "rain_factor": 0.0, "warmth_factor": 0.0},
+        "suits_if_shortfall_up_to_mm": 20,
+        "possible_if_shortfall_up_to_mm": 50,
+    }
+    return WaterRule(**(settings | changes))
+
+
+@pytest.mark.parametrize(
+    ("need", "rating"),
+    [(175, "Suits"), (175.5, "Possible"), (205, "Possible"), (205.5, "Unsuitable")],
+)
+def test_a_shortfall_exactly_on_the_limit_still_passes(need, rating):
+    # The clay loam gives wheat 155 mm, so these are 20, 20.5, 50 and 50.5 mm short.
+    rule = water_rule(need={"constant": need, "rain_factor": 0.0, "warmth_factor": 0.0})
+    assert rule.shortfall(summer(50), SOILS["medium"]) == need - 155
+    assert rule.rate(summer(50), SOILS["medium"]) == rating
+
+
+def test_a_very_wet_summer_leaves_no_need_for_soil_water():
+    assert RULES["Winter wheat"].water_needed(summer(400, temperature=5)) == 0
+
+
+def test_spring_exactly_warm_enough_passes():
+    # January to June is 181.25 days, so 8 °C throughout is 1,450 day degrees.
+    spring = summer(100, temperature=8)
+    assert not water_rule(minimum_spring_warmth=1450).is_too_cold(spring)
+    assert water_rule(minimum_spring_warmth=1450.5).is_too_cold(spring)

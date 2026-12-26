@@ -2,13 +2,16 @@
 
 If one of these fails after you change a rule on purpose, run
 `python -m cropping_options` to refresh the published files.
+
+These tests notice that a result has changed. They cannot tell whether it was
+right in the first place: that is the job of the other test files.
 """
 
 import pandas as pd
 import pytest
 
 from cropping_options.pages import write_tables
-from cropping_options.results import agreement, dryness_and_irrigation, rate_everything
+from cropping_options.results import dryness_and_irrigation, rate_everything
 from cropping_options.settings import DATA_FOLDER, TABLES_FOLDER
 
 
@@ -37,9 +40,3 @@ def test_page_tables_are_up_to_date(ratings, water, tmp_path):
     rebuilt = {path.name: path.read_text() for path in tmp_path.iterdir()}
     published = {path.name: path.read_text() for path in TABLES_FOLDER.glob("*.md")}
     assert rebuilt == published
-
-
-def test_agreement_needs_six_of_eight_futures():
-    assert agreement(pd.Series(["Suits"] * 6 + ["Possible"] * 2)) == "Suits, 6 of 8"
-    split = agreement(pd.Series(["Possible"] * 3 + ["Suits"] * 5))
-    assert split == "Too close to call: 5 suits, 3 possible"

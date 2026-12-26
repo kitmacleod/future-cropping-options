@@ -54,6 +54,12 @@ python -m cropping_options       # writes data/*.csv and _tables/*.md, in a few 
 pytest                           # runs the tests
 ```
 
+The tests do three jobs:
+
+- **Check the sums.** `test_worked_by_hand.py` works out sample results a second way. `test_water.py` compares the evaporation formulas with published answers.
+- **Check the logic**, such as what happens exactly on a cut-off. These are the files named after each part of the code.
+- **Notice changes.** `test_published_results.py` fails if the published files no longer match the code and rules.
+
 To repeat the checks quoted on the site:
 
 ```sh

@@ -164,7 +164,9 @@ The [limitations page](https://kitmacleod.github.io/future-cropping-options/limi
 
 - **Heat units.** Working from monthly averages came within 7% of daily figures over April to October, in every place and year tested.
 - **Soya.** The pattern agrees with a separate Rothamsted study.
-- **Evaporation formulas.** Both match the worked examples in the FAO guide to within 2%.
+- **Evaporation formulas.** Both match worked examples in the FAO guide to within 2%. Those are for Lyon, Brussels and Bangkok, because the guide publishes both the weather and the right answer for them. The physics is the same in the UK.
+- **Evaporation in the UK.** For RAF Marham in Norfolk, a [Cranfield study](https://dspace.lib.cranfield.ac.uk/bitstream/1826/10661/1/Scale_impacts_on_spatial_variability_in_reference_evapotranspiration-2015.pdf) gives 535 mm for April to September, averaged over 1981 to 2010. At our Norfolk point, about 35 km away, the 8 model runs give 487 to 529 mm for the same years.
+- **Evaporation from recorded weather.** For 2006 to 2025, recorded weather gives 600 mm at the Norfolk point and the model runs give 514 to 551 mm. So "now" dryness there may be a little too high.
 - **Dryness.** For 1981 to 2000 the method gives 164 to 209 mm at our Norfolk point. The report puts a farm near Thetford at about 200 mm for its period. This used the climate model's weather, not recorded weather, so it does not check the "now" figures.
 - **Recorded against modelled dryness.** For 2006 to 2025, recorded weather gives 291 mm at the Norfolk point and the 8 model runs give 192 to 267 mm. In Cambridgeshire and Norfolk the recorded figure is above every run. Elsewhere in England it falls within or just below their range.
 - **5 years against 10.** The projected difference was about 0.1 °C, too small to show separately. Ordinary variation from year to year is about 0.8 °C.
@@ -175,7 +177,7 @@ Code: [method_checks.py](https://github.com/kitmacleod/future-cropping-options/b
 
 Everything needed is in the [project on GitHub](https://github.com/kitmacleod/future-cropping-options), including the weather for the 12 points. The [read-me page](https://github.com/kitmacleod/future-cropping-options#readme) has the commands. A full run takes a few seconds.
 
-You can change a cut-off in the rules file, run it again and see which ratings move. Automatic tests check that the published tables still match the rules.
+You can change a cut-off in the rules file, run it again and see which ratings move. Automatic tests check that the published tables still match the rules. Others work out sample results a second way, to catch mistakes in the code itself.
 
 You can also download [every rating](https://github.com/kitmacleod/future-cropping-options/blob/main/data/ratings.csv) and [the water figures](https://github.com/kitmacleod/future-cropping-options/blob/main/data/irrigation-need.csv) as spreadsheets.
 

@@ -11,7 +11,7 @@ dependencies = ["numpy>=2.0", "pandas>=2.2"]
 [project.optional-dependencies]
 download = ["h5py>=3.11", "pyproj>=3.6"]
 checks = ["pyarrow>=17", "pyproj>=3.6", "shapely>=2.0"]
-dev = ["pytest>=8", "ruff>=0.8"]
+dev = ["h5py>=3.11", "pyproj>=3.6", "pytest>=8", "ruff>=0.8"]
 
 [build-system]
 requires = ["setuptools>=77"]

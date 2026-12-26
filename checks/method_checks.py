@@ -7,13 +7,14 @@ import numpy as np
 import pandas as pd
 
 from cropping_options.settings import (
+    APRIL_TO_SEPTEMBER,
     DAYS_IN_MONTH,
     FUTURES,
     LOCATIONS,
     RECORDED_YEARS,
 )
 from cropping_options.warmth import maize_heat_units_per_day, monthly_average_correction
-from cropping_options.water import average_dryness, evaporation_scaling
+from cropping_options.water import average_dryness, evaporation_scaling, hargreaves_evaporation
 from cropping_options.weather import daily_sample, projected, recorded
 
 DAYS_IN_MODEL_MONTH = 30
@@ -41,6 +42,22 @@ def heat_units_from_monthly_averages() -> None:
     for name, table in [("before correction", monthly), ("after correction", corrected)]:
         share = season(table) / season(daily)
         print(f"  {name}: {share.min().min():.1%} to {share.max().max():.1%}")
+
+
+def evaporation_against_published_station() -> None:
+    """April to September evaporation in Norfolk, against RAF Marham (tests/test_water.py)."""
+    latitude, _ = LOCATIONS["Norfolk"]
+    scaling = evaporation_scaling("Norfolk")
+
+    def season_total(weather) -> float:
+        monthly = hargreaves_evaporation(weather, latitude) * scaling
+        return monthly[:, APRIL_TO_SEPTEMBER].sum(axis=1).mean()
+
+    print("Norfolk evaporation, April to September (published at Marham, 1981 to 2010: 535 mm)")
+    for years in [(1981, 2010), RECORDED_YEARS]:
+        totals = [season_total(projected("Norfolk", future, years)) for future in FUTURES]
+        print(f"  modelled, {years[0]} to {years[1]}: {min(totals):.0f} to {max(totals):.0f} mm")
+    print(f"  recorded, 2006 to 2025: {season_total(recorded('Norfolk')):.0f} mm")
 
 
 def dryness_against_published_farm() -> None:
@@ -116,6 +133,7 @@ def five_years_against_ten() -> None:
 
 if __name__ == "__main__":
     heat_units_from_monthly_averages()
+    evaporation_against_published_station()
     dryness_against_published_farm()
     recorded_against_modelled_dryness()
     evaporation_scaling_over_time()
