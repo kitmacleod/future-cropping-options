@@ -39,4 +39,4 @@ One column for each location. Temperatures are in °C and rain is in mm a month.
 | `projected-daily-sample.csv.gz` | Daily highs and lows, April to October, 2010 to 2012, one future | CHESS-SCAPE |
 | `projected-sun-humidity-wind.csv.gz` | Monthly sunshine (W/m²), humidity (%) and wind at 10 m (m/s), one future | CHESS-SCAPE |
 
-Contains Met Office and UK Centre for Ecology & Hydrology data under the Open Government Licence v3.0.
+Contains Met Office and UK Centre for Ecology & Hydrology data under the Open Government Licence v3.0. The MIT licence on the rest of the project does not cover the files in `weather/`.

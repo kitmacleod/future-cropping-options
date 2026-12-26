@@ -179,4 +179,4 @@ You can change a cut-off in the rules file, run it again and see which ratings m
 
 You can also download [every rating](https://github.com/kitmacleod/future-cropping-options/blob/main/data/ratings.csv) and [the water figures](https://github.com/kitmacleod/future-cropping-options/blob/main/data/irrigation-need.csv) as spreadsheets.
 
-Weather data: HadUK-Grid (Met Office) and CHESS-SCAPE (UK Centre for Ecology & Hydrology), both under the Open Government Licence.
+Weather data: HadUK-Grid (Met Office) and CHESS-SCAPE (UK Centre for Ecology & Hydrology), both under the Open Government Licence. The code is under the [MIT licence](https://github.com/kitmacleod/future-cropping-options/blob/main/LICENSE), which does not cover the weather data.

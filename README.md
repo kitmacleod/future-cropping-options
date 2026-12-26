@@ -85,6 +85,11 @@ The files come from the [CEDA archive](https://catalogue.ceda.ac.uk/), which may
 
 Install [Quarto](https://quarto.org), then run `quarto render`. For a single-page copy, run `quarto render one-page.qmd`.
 
-## Data credits
+## Licence
 
-HadUK-Grid (Met Office) and CHESS-SCAPE (UK Centre for Ecology & Hydrology), both under the [Open Government Licence](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). The files in `data/weather/` are extracts of these for 12 points, with units converted.
+The code, rules files and text are under the [MIT licence](LICENSE). You can use, change and share them if you keep the licence notice.
+
+**The MIT licence does not cover other people's material:**
+
+- **Weather data in `data/weather/`** stays under the [Open Government Licence](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). It is an extract for 12 points, with units converted, from HadUK-Grid (Met Office) and CHESS-SCAPE (UK Centre for Ecology & Hydrology). Credit them if you reuse it.
+- **Published figures quoted in `rules/`**, such as the Environment Agency irrigation table, belong to the sources named beside them.

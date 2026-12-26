@@ -184,7 +184,7 @@
     "href": "methodology.html#run-it-yourself",
     "title": "Methodology",
     "section": "Run it yourself",
-    "text": "Run it yourself\nEverything needed is in the project on GitHub, including the weather for the 12 points. The read-me page has the commands. A full run takes a few seconds.\nYou can change a cut-off in the rules file, run it again and see which ratings move. Automatic tests check that the published tables still match the rules.\nYou can also download every rating and the water figures as spreadsheets.\nWeather data: HadUK-Grid (Met Office) and CHESS-SCAPE (UK Centre for Ecology & Hydrology), both under the Open Government Licence.",
+    "text": "Run it yourself\nEverything needed is in the project on GitHub, including the weather for the 12 points. The read-me page has the commands. A full run takes a few seconds.\nYou can change a cut-off in the rules file, run it again and see which ratings move. Automatic tests check that the published tables still match the rules.\nYou can also download every rating and the water figures as spreadsheets.\nWeather data: HadUK-Grid (Met Office) and CHESS-SCAPE (UK Centre for Ecology & Hydrology), both under the Open Government Licence. The code is under the MIT licence, which does not cover the weather data.",
     "crumbs": [
       "Methodology"
     ]
