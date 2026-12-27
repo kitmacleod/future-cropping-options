@@ -19,7 +19,6 @@ This is early work. It is not advice, and it has not been checked by land manage
 | `checks/` | Scripts behind the checks quoted on the site |
 | `tests/` | Automated tests |
 | `_content/`, `_tables/`, `*.qmd` | Text and tables for the website |
-| `docs/` | The built website, which GitHub Pages serves |
 
 ## How the code fits together
 
@@ -89,11 +88,20 @@ The files come from the [CEDA archive](https://catalogue.ceda.ac.uk/), which may
 1. Edit `rules/crop-rules.toml`. The notes at the top explain each field.
 2. Give the source, and set the status to `Not yet reviewed`.
 3. Run `python -m cropping_options`, then look at what changed with `git diff _tables`.
-4. Run `pytest` and `quarto render`, then commit the lot together.
+4. Run `pytest`, then commit the lot together.
 
-## Build the website
+## Change the words
 
-Install [Quarto](https://quarto.org), then run `quarto render`.
+Edit the text and push to `main`, or edit it on GitHub and commit. The site rebuilds and publishes itself in a few minutes.
+
+- **Page titles and subtitles** are in the `.qmd` files.
+- **Everything else on a page** is in the file of the same name in `_content/`.
+
+Every push to `main` runs the tests and then publishes. If a test fails, the live site stays as it was. The [Actions page](https://github.com/kitmacleod/future-cropping-options/actions) shows how each one went.
+
+## Preview the website
+
+Install [Quarto](https://quarto.org), then run `quarto preview`. The page in your browser updates each time you save a file. To build the site once, into `_site/`, run `quarto render`.
 
 ## Release a new version
 
@@ -101,7 +109,7 @@ Versions follow [Semantic Versioning](https://semver.org/). The [changelog](CHAN
 
 1. Add the changes to the top of `CHANGELOG.md`.
 2. Set the same number in `pyproject.toml`, and its first two parts in the banner in `_quarto.yml`, the title of this file and `_content/limitations.md`. A test checks that they agree.
-3. Build the website, commit, and tag the commit, such as `git tag v0.2.0`.
+3. Commit, push to `main`, and tag the commit, such as `git tag v0.2.0`.
 
 ## Licence
 

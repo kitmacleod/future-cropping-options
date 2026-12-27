@@ -3,6 +3,7 @@
 /.quarto/
 **/*.quarto_ipynb
 
+_site/
 .cache/
 __pycache__/
 *.egg-info/

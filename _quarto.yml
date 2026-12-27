@@ -1,8 +1,8 @@
 project:
   type: website
-  output-dir: docs
+  output-dir: _site
   render: ["*.qmd"]
-  resources: [".nojekyll", "your-land.js"]
+  resources: ["your-land.js"]
 website:
   title: "Future cropping options"
   site-url: https://kitmacleod.github.io/future-cropping-options/
