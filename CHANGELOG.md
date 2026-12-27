@@ -9,6 +9,11 @@ What has changed in the site, the crop rules and the code. The layout follows [K
 - **The last number** goes up for corrections and wording that leave the ratings alone.
 - **1.0.0** will be the first version whose crop rules have been checked by land managers.
 
+## 0.2.1 - 2026-12-27
+
+- New title and subtitle on the first page, and a link to the code in the footer.
+- The site now rebuilds and publishes itself whenever a change reaches `main`.
+
 ## 0.2.0 - 2026-12-27
 
 Soil and irrigation now change the ratings.

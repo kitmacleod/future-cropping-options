@@ -109,7 +109,7 @@ Versions follow [Semantic Versioning](https://semver.org/). The [changelog](CHAN
 
 1. Add the changes to the top of `CHANGELOG.md`.
 2. Set the same number in `pyproject.toml`, and its first two parts in the banner in `_quarto.yml`, the title of this file and `_content/limitations.md`. A test checks that they agree.
-3. Commit, push to `main`, and tag the commit, such as `git tag v0.2.0`.
+3. Commit, push to `main`, and tag the commit, such as `git tag v0.2.1`.
 
 ## Licence
 
