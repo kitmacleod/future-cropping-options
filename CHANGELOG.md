@@ -35,26 +35,43 @@ Soil and irrigation now change the ratings.
 
 ## 0.1.0 - 2026-12-27
 
-The first numbered version.
-
-### Crop rules
-
-- Six crops: winter wheat, potatoes, forage maize, soya, sunflower and wine grapes. None of the rules has been reviewed yet.
-- The sunflower rule uses 1,400 day degrees above 6 °C from mid-April to the end of September. A trial rule of 1,500 from May was replaced on 26 December 2026, before this version, because two farming sources published in 2026 agree on the new figure.
+The first numbered version. The ratings are the same as in the draft of the day before.
 
 ### Site
 
 - Choose a county, soil and current crop on the first page to see the answer straight away, with the reasons behind it.
+- "What we found" is now "Results".
+- "Farming press" is now "Evidence", and is part of the methodology. It shows the sources and farm reports crop by crop.
+- Every page leads on to the next.
+- Version numbers and this changelog replace the "draft" label. The banner says the work is not yet checked by land managers.
+- The methodology says who produced it.
+
+## Before version numbers - 2026-12-26
+
+The first day's work, published as a draft.
+
+### Crop rules
+
+- First rules for six crops: winter wheat, potatoes, forage maize, soya, sunflower and wine grapes. None had been reviewed.
+- The sunflower rule changed the same day, from 1,500 day degrees from May to 1,400 day degrees above 6 °C from mid-April to the end of September. Two farming sources published in 2026 agree on the new figure.
+- An irrigated crop on light loam is no longer used as evidence against the wheat rule, because the rule is for unirrigated loamy sand.
+
+### Site
+
+- First pages: overview, results, water, farming press, methodology, and limitations and risks.
 - Results for 12 counties now, over the next 10 years and around 2046.
-- Water page with summer dryness and irrigation need.
-- Evidence page with the sources and farm reports for each crop. It replaces the "Farming press" page.
-- Methodology page with every step, formulas and worked examples.
-- Every page now leads on to the next.
+- Summer dryness, irrigation need, and how secure each source of water is.
+- Site made public, with navigation down the left-hand side.
 - Dark mode, and a visitor count without cookies.
+- Footer simplified. The weather data credit moved to the methodology.
+- Methodology rewritten to explain every step on the page, with formulas and worked examples, rather than pointing to the code.
 
 ### Code and data
 
-- Documented Python package, with the crop rules in plain text files.
+- Code rewritten as a documented Python package, with the crop rules in plain text files. Every rating and water figure stayed the same.
+- A step missing from one of the first scripts was restored, so the published tables could be rebuilt from the code.
 - Weather for the 12 points included, so the results can be rebuilt in seconds.
-- Automatic tests.
+- Automatic tests, then stronger ones after planting errors in the code to see which were caught. Some now work out results a second way.
+- Evaporation compared with published figures for RAF Marham in Norfolk.
+- Two sources of field outlines tested against official land parcels in England, for a future version.
 - MIT licence for the code and text. The weather data stays under the Open Government Licence.
