@@ -1,4 +1,4 @@
-- **Our rule:** Suits if mid-April to mid-October gives 2,750 maize heat units in 8 years out of 10. Possible at 2,500.
-- **Where it comes from:** [Farmers Weekly](https://www.fwi.co.uk/livestock/how-maize-ontario-heat-units-can-help-variety-selection) and [LG Seeds](https://lgseeds.co.uk/heat-unit-map-aids-maize-variety-selection/)
-- **How good is the evidence?** Fair: trade guidance, not trials. Assumes no film.
+- **Our rule:** Suits if mid-April to mid-October gives 2,750 maize heat units in 8 years out of 10. Possible at 2,500. Possible at best on clay, or if soil and irrigation leave the crop more than 20 mm short of water.
+- **Where it comes from:** [Farmers Weekly](https://www.fwi.co.uk/livestock/how-maize-ontario-heat-units-can-help-variety-selection) and [LG Seeds](https://lgseeds.co.uk/heat-unit-map-aids-maize-variety-selection/) and [Welsh Government crop requirements, part 1](https://www.gov.wales/sites/default/files/publications/2021-04/crop-requirements-report-part-1.pdf) and [AHDB](https://ahdb.org.uk/knowledge-library/where-to-grow-maize)
+- **How good is the evidence?** Fair for warmth: trade guidance, not trials. Weaker for soil and water: general figures, not maize trials. Assumes no film.
 - **Review:** Not yet reviewed

@@ -19,7 +19,9 @@ One farm in one year is not proof. No rule rests on a single farm report, and go
 | North Norfolk, 2025 | The Stody Estate irrigates wheat in a dry spring | [Anglia Farmer](https://www.angliafarmer.co.uk/2025/05/01/irrigating-cereals-helps-to-protect-wheat-potential-amid-dry-spell/) |
 | Devon | One farm fell from 9.9 to 6.2 t/ha in a dry year | [CPM](https://www.cpm-magazine.co.uk/wp-content/uploads/sites/9/2026/09/027-31-Varieties-Sept-26.pdf) |
 
-**What we did about it:** Nothing yet. On light land the rule may be too harsh. The Felthorpe crop was irrigated and on light loam, while the rule is for unirrigated loamy sand. The rule stays flagged until someone who knows the ground has reviewed it.
+**What we did about it:** Nothing yet. On light land the rule may be too harsh. The Felthorpe crop was irrigated and on light loam, while the rule is for unirrigated loamy sand. The rule stays flagged until someone who knows the ground has reviewed it. Its two 25 mm passes are what we use for "some" irrigation on the [first page](index.qmd).
+
+On clay, wheat is now held back by the [wet ground check](methodology.qmd#step-6-is-the-ground-too-wet) nearly everywhere except Cambridgeshire. Plenty of good wheat is grown on drained clay, so this may be too harsh.
 
 ## Potatoes {#potatoes}
 
@@ -33,7 +35,7 @@ One farm in one year is not proof. No rule rests on a single farm report, and go
 | Across the UK, 2025 | Some irrigated potatoes passed 80 t/ha. Some unirrigated crops fell as low as 30 t/ha | [Potato Business](https://www.potatobusiness.com/agro-news/uk-potato-sector-calls-for-water-to-be-treated-as-strategic-infrastructure/) |
 | Across the UK, 2026 | Growers advised to plan two potato areas: one on dependable water, and extra only if the reservoir fills | [Potato News Today](https://www.potatonewstoday.com/2026/11/09/who-will-grow-our-potatoes-how-much-can-you-plant-when-irrigation-water-is-uncertain/) |
 
-**What we did about it:** The reports fit the rule. Drier land is rated "possible" because it can be irrigated, and the [Water](water.qmd) page shows how much that could take.
+**What we did about it:** The reports fit the rule. From v0.2 you can choose irrigation, so dry land without it is now marked down in full. Light land in Kent and Cambridgeshire is "unsuitable" without water and "suits" with some. The [Water](water.qmd) page shows how much that could take.
 
 ## Forage maize {#forage-maize}
 
@@ -45,7 +47,7 @@ One farm in one year is not proof. No rule rests on a single farm report, and go
 | --- | --- | --- |
 | Near Dumfries, 2024 | 12 t/ha of dry matter under film. The crop without film was stunted | [Farmers Weekly](https://www.fwi.co.uk/livestock/livestock-feed-nutrition/maize-watch-marked-difference-under-film-near-dumfries) |
 
-**What we did about it:** Nothing. "Unsuitable" in Scotland fits a crop without film. Film is not covered yet.
+**What we did about it:** Nothing. "Unsuitable" in Scotland fits a crop without film. Film is not covered yet. We found no farm reports to test the new soil and water checks.
 
 ## Soya {#soya}
 
@@ -59,7 +61,7 @@ One farm in one year is not proof. No rule rests on a single farm report, and go
 | Lydd, Kent, 2018 | 2 t/ha, cut on 18 and 19 September | [Farmers Weekly](https://www.fwi.co.uk/arable/other-crops/kent-growers-soya-crop-delivers-cost-and-blackgrass-benefits) |
 | Matching, Essex | 1.6 to 2.6 t/ha | [CPM](https://www.cpm-magazine.co.uk/technical/soya-beans-soya-crop-helps-fill-void/) |
 
-**What we did about it:** Nothing. Being warm enough has not made soya popular. The rating says it could ripen, not that it will pay.
+**What we did about it:** Nothing. Being warm enough has not made soya popular. The rating says it could grow and ripen, not that it will pay.
 
 ## Sunflower {#sunflower}
 
@@ -83,7 +85,7 @@ One farm in one year is not proof. No rule rests on a single farm report, and go
 | --- | --- | --- |
 | Crouch Valley, Essex, 2026 | The vineyard's earliest harvest start. Only 74 mm of rain in the growing season, with no visible stress on London Clay | [Danbury Ridge](https://www.danburyridge.com/journal/from-burgundy-to-essex-harvest-2026) |
 
-**What we did about it:** Nothing. One good year in a dry season does not test the rule.
+**What we did about it:** Nothing. One good year in a dry season does not test the rule. It is a reminder that vines can do well on clay, so our wet ground check may be too harsh for them.
 
 ## Crops without a rule yet {#other-crops}
 

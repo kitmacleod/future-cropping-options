@@ -1,13 +1,15 @@
 """Rate every crop at every location, period and climate future."""
 
-from collections.abc import Iterator
+from functools import cache
+from typing import NamedTuple
 
 import pandas as pd
 
-from cropping_options.rules import RATINGS, load_rules, load_soils
+from cropping_options.rules import RATINGS, Field, load_irrigation_choices, load_rules, load_soils
 from cropping_options.settings import FUTURE_PERIODS, FUTURES, LOCATIONS, Future
 from cropping_options.water import average_dryness, load_irrigation_table
 from cropping_options.weather import Weather, future_weather, recorded
+from cropping_options.wet_ground import typical_wet_days
 
 NOW = "now"
 PERIODS = (NOW, *FUTURE_PERIODS)
@@ -16,34 +18,47 @@ PERIODS = (NOW, *FUTURE_PERIODS)
 FUTURES_THAT_MUST_AGREE = 6
 
 
-def weather_cases(location: str) -> Iterator[tuple[str, Future | None, Weather]]:
+class Case(NamedTuple):
+    """The weather at one place, for one period and one climate future."""
+
+    period: str
+    future: Future | None  # None for recorded weather
+    weather: Weather
+    wet_days: float
+
+
+@cache
+def weather_cases(location: str) -> list[Case]:
     """Every period and future to rate: recorded weather once, then 8 futures each."""
-    yield NOW, None, recorded(location)
+    cases = [(NOW, None, recorded(location))]
     for period in FUTURE_PERIODS:
         for future in FUTURES:
-            yield period, future, future_weather(location, future, period)
+            cases.append((period, future, future_weather(location, future, period)))
+    return [Case(*case, typical_wet_days(location, case[-1])) for case in cases]
 
 
 def rate_everything() -> pd.DataFrame:
-    """One row per location, period, future, crop and (where it matters) soil."""
+    """One row per location, period, future, crop, soil and irrigation choice."""
     rows = []
     for location in LOCATIONS:
-        for period, future, weather in weather_cases(location):
+        for case in weather_cases(location):
             for rule in load_rules():
                 for soil in load_soils().values():
-                    rows.append(
-                        {
-                            "location": location,
-                            "period": period,
-                            "emissions": future.emissions if future else "recorded",
-                            "run": future.run if future else "recorded",
-                            "crop": rule.crop,
-                            "soil": soil.name if rule.uses_soil else "any",
-                            "rating": rule.rate(weather, soil),
-                        }
-                    )
-    # Warmth rules give the same answer on every soil, so keep one copy.
-    return pd.DataFrame(rows).drop_duplicates(ignore_index=True)
+                    for irrigation in load_irrigation_choices().values():
+                        field = Field(case.weather, case.wet_days, soil, irrigation)
+                        rows.append(
+                            {
+                                "location": location,
+                                "period": case.period,
+                                "emissions": case.future.emissions if case.future else "recorded",
+                                "run": case.future.run if case.future else "recorded",
+                                "crop": rule.crop,
+                                "soil": soil.name,
+                                "irrigation": irrigation.name.lower(),
+                                "rating": rule.rate(field),
+                            }
+                        )
+    return pd.DataFrame(rows)
 
 
 def agreement(ratings: pd.Series) -> str:
@@ -67,8 +82,8 @@ def dryness_and_irrigation() -> pd.DataFrame:
     rows = []
     for location in LOCATIONS:
         by_period: dict[str, list[float]] = {period: [] for period in PERIODS}
-        for period, _, weather in weather_cases(location):
-            by_period[period].append(average_dryness(location, weather))
+        for case in weather_cases(location):
+            by_period[case.period].append(average_dryness(location, case.weather))
         now = by_period[NOW][0]
         next_10, by_2046 = by_period["next 10 years"], by_period["around 2046"]
         row = {

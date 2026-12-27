@@ -12,12 +12,12 @@ Produced by Kit Macleod, assisted by Claude Opus.
 
 1. Take 20 years of recorded weather at a place.
 2. Shift it by the change that 8 climate futures expect.
-3. Work out how warm the season is, and how short of water the crop would be.
-4. Compare those figures with the crop's rule to get "suits", "possible" or "unsuitable".
+3. Work out how warm the season is, how short of water the crop would be after any irrigation, and how long the ground stays wet.
+4. Put each crop through its checks. Its rating is the worst of them: "suits", "possible" or "unsuitable".
 5. Count how many of the 8 futures agree. If fewer than 6 do, say "too close to call".
 6. Test the rules against [what farms report](evidence.qmd).
 
-Summer dryness and irrigation need are worked out separately, for the [Water](water.qmd) page. They do not change the ratings.
+The summer dryness and irrigation need on the [Water](water.qmd) page are worked out separately. They do not change the ratings.
 
 ## Step 1: The rules
 
@@ -26,6 +26,8 @@ No rule has been reviewed yet. Each will be reviewed first by the project lead, 
 ::: {.wide-table}
 {{< include _tables/method-rules.md >}}
 :::
+
+Every crop also goes through the [wet ground check](#step-6-is-the-ground-too-wet).
 
 This table is written straight from [the rules file](https://github.com/kitmacleod/future-cropping-options/blob/main/rules/crop-rules.toml) that the code reads, so the page and the results use the same cut-offs. The [Evidence](evidence.qmd) page sets out the case for each rule, crop by crop. The [changelog](changelog.qmd) lists changes to the rules.
 
@@ -55,7 +57,7 @@ Code: [weather.py](https://github.com/kitmacleod/future-cropping-options/blob/ma
 
 ## Step 4: Is it warm enough?
 
-Maize, soya, sunflower and vines are judged on warmth. Each rule adds up, or averages, the warmth over its season for each of the 20 years. The crop suits if enough of those years reach the cut-off.
+Maize, soya, sunflower and vines have a warmth check. Each one adds up, or averages, the warmth over its season for each of the 20 years. The crop suits if enough of those years reach the cut-off.
 
 | Measure | Used for | How it is worked out |
 | --- | --- | --- |
@@ -86,26 +88,32 @@ The rule needs 16 of the 20 years (8 in 10) to reach a cut-off: 2,600 heat units
 {{< include _tables/method-example-warmth.md >}}
 :::
 
-The futures split four and four. Fewer than 6 agree, so we show "too close to call".
+On warmth alone the futures split four and four. The other checks can only lower a rating. On clay loam without irrigation, soya here is also short of water in summer, so the final rating is "possible".
 
 Code: [warmth.py](https://github.com/kitmacleod/future-cropping-options/blob/main/src/cropping_options/warmth.py) and [rules.py](https://github.com/kitmacleod/future-cropping-options/blob/main/src/cropping_options/rules.py)
 
-## Step 5: Is there enough water in the soil?
+## Step 5: Is there enough water in summer?
 
-Wheat and potatoes are judged on water. We compare what the crop needs from the soil in an average summer with what the soil can give.
+Wheat, potatoes, maize and soya have a summer water check. We compare what the crop needs from the soil in an average summer with what the soil and any irrigation can give.
 
 **What the crop needs**, in mm, comes from the 1988 land classification guidelines. *Rain* is April to September rainfall in mm. *Warmth* is April to September day degrees above 0 °C. Both are averaged over the 20 years first.
 
 - Wheat: 325.4 − 162.3 × log₁₀(rain) + 0.08022 × warmth
 - Potatoes: 326.4 − 196.5 × log₁₀(rain) + 0.1127 × warmth
 
-**What the soil gives** also comes from the guidelines. The results use two example soils, not mapped ones, both without stones: a deep clay loam and a deep loamy sand. Wheat is taken to root to 1.2 m and potatoes to 0.7 m.
+There are no such sums for maize or soya. A [Welsh Government report](https://www.gov.wales/sites/default/files/publications/2021-04/crop-requirements-report-part-1.pdf) gives both the same water limits as wheat and potatoes ([part 2](https://www.gov.wales/sites/default/files/publications/2021-04/crop-requirements-report-part-2.pdf) covers soya), so we borrow the wheat sum for maize, which also roots deeply, and the potato sum for soya. Because that is a rough fit, dry soil can lower these two crops to "possible" but never to "unsuitable".
+
+Sunflower and vines have no summer water check. Our sources call sunflower fairly drought tolerant, and say lack of rain has not limited UK vines so far.
+
+**What the soil gives** also comes from the guidelines. The results use three example soils, not mapped ones, all without stones: a deep loamy sand, a deep clay loam and a deep clay. Wheat is taken to root to 1.2 m and potatoes to 0.7 m.
 
 {{< include _tables/method-soils.md >}}
 
 The figures for each soil layer are in [the soils file](https://github.com/kitmacleod/future-cropping-options/blob/main/rules/soils.toml).
 
-### Worked example: winter wheat in Norfolk now
+**What irrigation gives.** "None" gives nothing. "Some" makes up 50 mm of the shortage, about two passes of 25 mm. "Plenty" makes up all of it. We assume every drop reaches the roots, which no real system manages. Irrigation cannot raise a rating held back by cold, wet ground or soil type.
+
+### Worked example: winter wheat in Norfolk now, without irrigation
 
 {{< include _tables/method-example-water.md >}}
 
@@ -113,7 +121,36 @@ The rule allows up to 20 mm short for "suits" and up to 50 mm short for "possibl
 
 Code: [rules.py](https://github.com/kitmacleod/future-cropping-options/blob/main/src/cropping_options/rules.py)
 
-## Step 6: Do the futures agree?
+## Step 6: Is the ground too wet?
+
+Every crop has this check. It follows the [1988 land classification guidelines](https://www.gov.wales/sites/default/files/publications/2026-09/atisn27336doc3_0.pdf), which cover England and Wales. We use them in Scotland too.
+
+1. **Count the wet days.** These are the days a year when the soil is full of water, so more rain leaves it soft. We follow the soil under grass day by day, spreading each month's rain and evaporation evenly. The soil can hold 125 mm. Grass uses water freely until half is gone, then more slowly. We take the middle value of 19 winters.
+2. **Find the wetness class** from Table 13 of the guidelines: 1 drains well, 3 stays wet for long spells.
+3. **Find the land grade** from Table 6, using the soil type, wetness class and wet days.
+4. **Turn the grade into a rating.** Grades 1 to 3a give "suits", 3b gives "possible" and 4 gives "unsuitable".
+
+### Worked example: Ayrshire now
+
+::: {.wide-table}
+{{< include _tables/method-example-wet-ground.md >}}
+:::
+
+### Wet days at each place
+
+{{< include _tables/wet-days.md >}}
+
+The tables are in [the wet ground file](https://github.com/kitmacleod/future-cropping-options/blob/main/rules/wet-ground.toml).
+
+Code: [wet_ground.py](https://github.com/kitmacleod/future-cropping-options/blob/main/src/cropping_options/wet_ground.py)
+
+## Step 7: Does the soil type suit the crop?
+
+The Welsh Government report lists the soils advised for each crop. If the example soil is outside that range, the crop is "possible" at best. This affects potatoes and maize on clay, and soya on loamy sand. For maize, [AHDB](https://ahdb.org.uk/knowledge-library/where-to-grow-maize) also warns against heavy, wet soils.
+
+We found no such list for sunflower or vines that we could read, so they have no soil type check.
+
+## Step 8: Do the futures agree?
 
 Each future gets its own rating. If at least 6 of the 8 agree, we show that rating and the count, such as "Suits, 7 of 8". Otherwise we show "too close to call" and the split.
 
@@ -121,7 +158,7 @@ The count shows how far the futures agree. It is not the chance of a crop succee
 
 Code: [results.py](https://github.com/kitmacleod/future-cropping-options/blob/main/src/cropping_options/results.py)
 
-## Step 7: Summer dryness and irrigation
+## Step 9: Summer dryness and irrigation need
 
 1. Estimate monthly evaporation from grass, using temperature (the Hargreaves method).
 2. Scale it to the fuller Penman-Monteith method, which also uses sun, wind and humidity. The scaling is 0.88 to 1.02 depending on the place, and comes from one of the 8 futures.
@@ -151,7 +188,7 @@ The driest point is the largest figure in the last column. 2025 was much drier t
 
 Code: [water.py](https://github.com/kitmacleod/future-cropping-options/blob/main/src/cropping_options/water.py)
 
-## Step 8: Test the rules against real farms
+## Step 10: Test the rules against real farms
 
 We compare each rule with what farms report, using farming magazines, trade bodies and growers' own pages that anyone can read without paying. Farm reports never set a rule. They show where one may be wrong, as happened with sunflower.
 
@@ -166,8 +203,12 @@ These are our own judgement. Different choices would change some ratings.
 | Share of years that must be warm enough | 8 in 10. For sunflower, "possible" needs 5 in 10 |
 | Soya season | 16 May to 30 September |
 | Futures that must agree | 6 of 8 |
-| Soils | One deep clay loam and one deep loamy sand, without stones |
-| Turning land grades into ratings | The 1988 guidelines grade land. Reading their dryness limits as "suits" and "possible" is our choice |
+| Soils | A deep loamy sand, clay loam and clay, without stones |
+| Drainage | Working drains, and no layer in the soil that blocks water. Heavy land without them is wetter than we show |
+| Wet days | Soil under grass holding 125 mm. Using 100 or 150 mm changes the count by 3 to 16 days |
+| Irrigation | "Some" is 50 mm and "plenty" is the whole shortage, with nothing lost |
+| Water for maize and soya | The wheat and potato sums, and never worse than "possible" |
+| Turning land grades into ratings | The 1988 guidelines grade land. Reading their dryness and wetness limits as "suits" and "possible" is our choice |
 | Soil at the start of each year | Fully wet. A dry autumn does not carry over |
 | Evaporation scaling | Worked out for 2006 to 2025 and kept the same in future |
 
@@ -180,6 +221,8 @@ The [limitations page](limitations.qmd) says what these choices could hide.
 - **Evaporation formulas.** Both match worked examples in the FAO guide to within 2%. Those are for Lyon, Brussels and Bangkok, because the guide publishes both the weather and the right answer for them. The physics is the same in the UK.
 - **Evaporation in the UK.** For RAF Marham in Norfolk, a [Cranfield study](https://dspace.lib.cranfield.ac.uk/bitstream/1826/10661/1/Scale_impacts_on_spatial_variability_in_reference_evapotranspiration-2015.pdf) gives 535 mm for April to September, averaged over 1981 to 2010. At our Norfolk point, about 35 km away, the 8 model runs give 487 to 529 mm for the same years.
 - **Evaporation from recorded weather.** For 2006 to 2025, recorded weather gives 600 mm at the Norfolk point and the model runs give 514 to 551 mm. So "now" dryness there may be a little too high.
+- **Wet days in the east.** These match land surveys nearby. In Norfolk we get 127 days, and a survey at [Spixworth](https://nepubprod.appspot.com/file/4893929267265536) gives 125. In Kent we get 132, and [Meopham](https://nepubprod.appspot.com/file/6546557738942464) gives 136. In Cambridgeshire we get 89, and [Oakington](https://www.scambs.gov.uk/media/4317/18i_ns-phase-1-es-tech_appx_i_part_1.pdf) gives 88.
+- **Wet days in the west.** Ours look too low. In Cheshire we get 129, but surveys [around Stafford](https://assets.publishing.service.gov.uk/media/5a81cd7940f0b62305b90e3e/E101_AG-001-002_WEB.pdf) give 178 to 182. In the Vale of Glamorgan we get 184, but a [site in south-east Wales](https://craigyperthisolarfarm.co.uk/wp-content/uploads/sites/10/2023/07/Appendix-3.4-Statement-Regarding-ALC.pdf) with less rain has 201. Wet ground there is probably a bigger problem than we show. The surveys use 1941 to 1970 weather, so an exact match is not expected. We found no figures to check Scotland.
 - **Dryness.** For 1981 to 2000 the method gives 164 to 209 mm at our Norfolk point. The report puts a farm near Thetford at about 200 mm for its period. This used the climate model's weather, not recorded weather, so it does not check the "now" figures.
 - **Recorded against modelled dryness.** For 2006 to 2025, recorded weather gives 291 mm at the Norfolk point and the 8 model runs give 192 to 267 mm. In Cambridgeshire and Norfolk the recorded figure is above every run. Elsewhere in England it falls within or just below their range.
 - **5 years against 10.** The projected difference was about 0.1 °C, too small to show separately. Ordinary variation from year to year is about 0.8 °C.

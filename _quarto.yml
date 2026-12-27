@@ -15,7 +15,7 @@ website:
     icon: exclamation-triangle
     dismissable: false
     type: warning
-    content: "**[v0.1](changelog.qmd), work in progress.** Not advice, and not yet checked by land managers."
+    content: "**[v0.2](changelog.qmd), work in progress.** Not advice, and not yet checked by land managers."
   sidebar:
     style: docked
     collapse-level: 2

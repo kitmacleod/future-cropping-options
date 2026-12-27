@@ -1,4 +1,4 @@
-- **Our rule:** Suits without irrigation if no more than 30 mm short. Possible with irrigation if drier. Unsuitable if January to June is too cold (under 1,125 day degrees above 0 °C).
-- **Where it comes from:** [Land classification guidelines, 1988](https://www.gov.wales/sites/default/files/publications/2026-09/atisn27336doc3_0.pdf) and [Cranfield study](https://core.ac.uk/download/19542617.pdf)
-- **How good is the evidence?** Good: two UK sources.
+- **Our rule:** Suits if the soil and any irrigation end an average summer no more than 30 mm short of what the crop needs. Possible down to 55 mm short. Possible at best on clay. Unsuitable if January to June is too cold (under 1,125 day degrees above 0 °C).
+- **Where it comes from:** [Land classification guidelines, 1988](https://www.gov.wales/sites/default/files/publications/2026-09/atisn27336doc3_0.pdf) and [Cranfield study](https://core.ac.uk/download/19542617.pdf) and [Welsh Government crop requirements, part 1](https://www.gov.wales/sites/default/files/publications/2021-04/crop-requirements-report-part-1.pdf)
+- **How good is the evidence?** Good for water and spring warmth: two UK sources. The clay limit rests on one.
 - **Review:** Not yet reviewed

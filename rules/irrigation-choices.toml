@@ -1,0 +1,23 @@
+# The irrigation choices on the "Your land" page.
+#
+# `covers_mm` is how much of a crop's summer water shortage the irrigation makes
+# up. It assumes all the water reaches the roots, which no real system manages.
+
+[[choice]]
+name = "None"
+short_name = "none"
+covers_mm = 0
+
+# Two passes of 25 mm, as used on wheat at Felthorpe, Norfolk, in 2026:
+# https://www.farmersguide.co.uk/arable/cereals/hextons-light-land-performance-shines-in-difficult-season/
+[[choice]]
+name = "Some"
+short_name = "some"
+covers_mm = 50
+
+# Enough to meet the whole shortage. The Cranfield potato study treats irrigated
+# land the same way: https://core.ac.uk/download/19542617.pdf
+[[choice]]
+name = "Plenty"
+short_name = "plenty"
+covers_mm = inf

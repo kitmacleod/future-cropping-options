@@ -1,31 +1,47 @@
-# The two example soils, both without stones.
+# The three example soils, all without stones.
 #
 # Each layer gives its thickness and the share of its volume that is water the
 # crop can use, from the 1988 land classification guidelines. Wheat roots to
 # 1.2 m but takes only the easily available water below 0.5 m. Potatoes root to
 # 0.7 m. Water supplied = sum of thickness * share.
+#
+# `texture_group` and `coarse_subsoil` say which rows of rules/wet-ground.toml apply.
+
+[[soil]]
+name = "Loamy sand"
+short_name = "light"
+texture_group = "sandy"
+coarse_subsoil = true
+topsoil_share = 0.13
+subsoil_share = 0.09
+deep_easily_available_share = 0.06
 
 [[soil]]
 name = "Clay loam"
 short_name = "medium"
+texture_group = "medium clay loam"
+coarse_subsoil = false
 topsoil_share = 0.18
 subsoil_share = 0.16
 deep_easily_available_share = 0.10
 
 [[soil]]
-name = "Loamy sand"
-short_name = "light"
-topsoil_share = 0.13
-subsoil_share = 0.09
-deep_easily_available_share = 0.06
+name = "Clay"
+short_name = "heavy"
+texture_group = "clay"
+coarse_subsoil = false
+topsoil_share = 0.17
+subsoil_share = 0.16
+deep_easily_available_share = 0.08
 
-# Thickness in mm of each layer that the crop's roots reach.
-[rooting."Winter wheat"]
+# Thickness in mm of each layer that the crop's roots reach. The names match
+# the two water sums in rules/crop-rules.toml.
+[rooting.wheat]
 topsoil_mm = 250
 subsoil_mm = 250
 deep_mm = 700
 
-[rooting."Potatoes"]
+[rooting.potatoes]
 topsoil_mm = 250
 subsoil_mm = 450
 deep_mm = 0

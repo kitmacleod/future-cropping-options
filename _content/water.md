@@ -51,6 +51,6 @@ The app would then show how many hectares of each crop that water would cover in
 
 ::: {.next-steps}
 - [**See what farms report**<br>Droughts, restrictions and new reservoirs](evidence.qmd#water-on-farms)
-- [**How we work out dryness**<br>The steps, with a worked example](methodology.qmd#step-7-summer-dryness-and-irrigation)
-- [**Back to your land**<br>Choose a county, soil and crop](index.qmd)
+- [**How we work out dryness**<br>The steps, with a worked example](methodology.qmd#step-9-summer-dryness-and-irrigation-need)
+- [**Back to your land**<br>Choose a county, soil and irrigation](index.qmd)
 :::

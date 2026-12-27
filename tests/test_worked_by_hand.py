@@ -12,11 +12,23 @@ import math
 import pytest
 
 from cropping_options.results import weather_cases
-from cropping_options.rules import load_rules, load_soils
+from cropping_options.rules import (
+    DrySummerCheck,
+    Field,
+    WarmthCheck,
+    load_irrigation_choices,
+    load_rules,
+    load_soils,
+)
 from cropping_options.settings import LOCATIONS, WEATHER_FOLDER
 from cropping_options.warmth import monthly_average_correction
-from cropping_options.water import average_dryness, evaporation_scaling
+from cropping_options.water import (
+    average_dryness,
+    evaporation_scaling,
+    sunlight_above_atmosphere,
+)
 from cropping_options.weather import future_weather, recorded
+from cropping_options.wet_ground import typical_wet_days
 
 RULES = {rule.crop: rule for rule in load_rules()}
 DAYS = {1: 31, 2: 28.25, 3: 31, 4: 30, 5: 31, 6: 30, 7: 31, 8: 31, 9: 30, 10: 31, 11: 30, 12: 31}
@@ -43,7 +55,8 @@ def test_wheat_water_shortfall_in_norfolk(norfolk):
     needed = 325.4 - 162.3 * math.log10(rain) + 0.08022 * warmth
     clay_loam_gives = 250 * 0.18 + 250 * 0.16 + 700 * 0.10
 
-    by_code = RULES["Winter wheat"].shortfall(recorded("Norfolk"), load_soils()["medium"])
+    field = Field(recorded("Norfolk"), 0, load_soils()["medium"], load_irrigation_choices()["none"])
+    by_code = RULES["Winter wheat"].find(DrySummerCheck).shortfall(field)
     assert by_code == pytest.approx(needed - clay_loam_gives)
 
 
@@ -53,7 +66,9 @@ def test_sunflower_warmth_in_norfolk(norfolk):
         sum(max(average_temperature(norfolk, y, m) - 6, 0) * days for m, days in season.items())
         for y in range(2006, 2026)
     ]
-    assert RULES["Sunflower"].warmth(recorded("Norfolk")) == pytest.approx(by_hand)
+    assert RULES["Sunflower"].find(WarmthCheck).warmth(recorded("Norfolk")) == pytest.approx(
+        by_hand
+    )
 
 
 def test_future_july_rain_and_warmth_in_norfolk(norfolk):
@@ -72,7 +87,7 @@ def test_future_july_rain_and_warmth_in_norfolk(norfolk):
 
     future = next(
         future
-        for period, future, _ in weather_cases("Norfolk")
+        for period, future, *_ in weather_cases("Norfolk")
         if period == "around 2046" and future.emissions == "high" and future.run == "04"
     )
     by_code = future_weather("Norfolk", future, "around 2046")
@@ -153,4 +168,28 @@ def test_maize_heat_units_in_norfolk(norfolk):
             night = 1.8 * max(low - 4.4, 0)
             total += ((day + night) / 2 + correction[month - 1]) * days
         by_hand.append(total)
-    assert RULES["Forage maize"].warmth(recorded("Norfolk")) == pytest.approx(by_hand)
+    assert RULES["Forage maize"].find(WarmthCheck).warmth(recorded("Norfolk")) == pytest.approx(
+        by_hand
+    )
+
+
+def test_wet_days_in_norfolk(norfolk):
+    """Day by day: grass dries the soil, rain refills it, and full days are counted."""
+    latitude, holds = 52.70, 125
+    sunlight = sunlight_above_atmosphere(latitude)
+    used, wet = 0.0, {}
+    for year in range(2006, 2026):
+        for month in range(1, 13):
+            high, low = norfolk["tmax_c", year, month], norfolk["tmin_c", year, month]
+            thirst = 0.0023 * 0.408 * sunlight[month - 1]
+            thirst *= ((high + low) / 2 + 17.8) * math.sqrt(high - low)
+            thirst *= evaporation_scaling("Norfolk")
+            rain = norfolk["rain_mm", year, month] / DAYS[month]
+            winter = year if month >= 7 else year - 1  # years run from July to June
+            for _ in range(int(DAYS[month])):
+                left = holds - used
+                drying = thirst if left >= holds / 2 else thirst * left / (holds / 2)
+                used = max(used + drying - rain, 0)
+                wet[winter] = wet.get(winter, 0) + (used == 0)
+    full_winters = sorted(wet[winter] for winter in range(2006, 2025))
+    assert typical_wet_days("Norfolk", recorded("Norfolk")) == full_winters[9]

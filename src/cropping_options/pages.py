@@ -9,11 +9,14 @@ from pathlib import Path
 
 import pandas as pd
 
-from cropping_options.results import NOW, agreement
+from cropping_options.results import NOW, agreement, weather_cases
 from cropping_options.rules import (
+    CropRule,
+    DrySummerCheck,
+    Field,
     Soil,
-    WarmthRule,
-    WaterRule,
+    WarmthCheck,
+    load_irrigation_choices,
     load_rules,
     load_soils,
 )
@@ -27,8 +30,7 @@ from cropping_options.settings import (
 from cropping_options.warmth import day_degrees_above_zero, monthly_average_correction
 from cropping_options.water import evaporation_scaling, hargreaves_evaporation
 from cropping_options.weather import future_weather, recorded
-
-Rule = WarmthRule | WaterRule
+from cropping_options.wet_ground import load_wet_ground_table
 
 MONTHS = "January February March April May June July August September October November December"
 
@@ -40,14 +42,18 @@ RATING_STYLES = {
     "Too close": "r-close",
 }
 
-# The results tables on the web pages use this soil for wheat and potatoes.
+# The main results tables on the web pages use this soil, without irrigation.
 SOIL_SHOWN = "medium"
+
+# The tables of soils and irrigation show these crops.
+CROPS_COMPARED = ("Winter wheat", "Potatoes")
 
 # The worked examples on the Methodology page.
 EXAMPLE_LOCATION = "Norfolk"
 EXAMPLE_WARMTH_CROP = "Soya"
 EXAMPLE_PERIOD = "next 10 years"
 EXAMPLE_WATER_CROP = "Winter wheat"
+WET_EXAMPLE_LOCATION = "Ayrshire"
 
 
 def markdown_table(headings: Sequence[str], rows: Iterable[Sequence[object]]) -> str:
@@ -63,9 +69,11 @@ def coloured(rating: str) -> str:
 
 
 def ratings_table(ratings: pd.DataFrame, period: str) -> str:
-    """Location by crop, for one period, on the soil the pages show."""
+    """Location by crop, for one period, on the soil the pages show, without irrigation."""
     shown = ratings[
-        (ratings.period == period) & ratings.soil.isin(["any", load_soils()[SOIL_SHOWN].name])
+        (ratings.period == period)
+        & (ratings.soil == load_soils()[SOIL_SHOWN].name)
+        & (ratings.irrigation == "none")
     ]
     summary = shown.groupby(["location", "crop"]).rating.apply(agreement)
     crops = [rule.crop for rule in load_rules()]
@@ -73,6 +81,32 @@ def ratings_table(ratings: pd.DataFrame, period: str) -> str:
         [location, *(coloured(summary[location, crop]) for crop in crops)] for location in LOCATIONS
     ]
     return markdown_table(["Location", *crops], rows)
+
+
+def comparison_table(ratings: pd.DataFrame, by: str, keep: str, value: str) -> str:
+    """Today's ratings side by side, by soil or by irrigation choice, for wheat and potatoes.
+
+    `by` is the column to compare. `keep` and `value` hold the other one still.
+    """
+    shown = ratings[(ratings.period == NOW) & (ratings[keep] == value)]
+    rating = shown.set_index(["location", "crop", by]).rating
+    columns = [(crop, option) for crop in CROPS_COMPARED for option in ratings[by].unique()]
+    headings = [f"{crop}: {option.lower()}" for crop, option in columns]
+    rows = [
+        [location, *(coloured(rating[location, crop, option]) for crop, option in columns)]
+        for location in LOCATIONS
+    ]
+    return markdown_table(["Location", *headings], rows)
+
+
+def wet_days_table() -> str:
+    """Days a year when the soil is full of water, now and around 2046."""
+    rows = []
+    for location in LOCATIONS:
+        cases = weather_cases(location)
+        later = [round(case.wet_days) for case in cases if case.period == "around 2046"]
+        rows.append([location, round(cases[0].wet_days), f"{min(later)} to {max(later)}"])
+    return markdown_table(["Location", "Now (days a year)", "Around 2046 (days a year)"], rows)
 
 
 def dryness_table(water: pd.DataFrame) -> str:
@@ -117,7 +151,7 @@ def rules_table() -> str:
     return markdown_table(headings, rows)
 
 
-def rule_summary(rule: Rule) -> str:
+def rule_summary(rule: CropRule) -> str:
     """One crop's rule and sources, for that crop's section of the Evidence page."""
     sources = " and ".join(f"[{s['name']}]({s['url']})" for s in rule.about.sources)
     return (
@@ -129,12 +163,12 @@ def rule_summary(rule: Rule) -> str:
 
 
 def soils_table() -> str:
-    crops = [rule.crop for rule in load_rules() if rule.uses_soil]
+    """Water each soil gives crops that root like wheat, and like potatoes."""
     rows = [
-        [soil.name, *(f"{soil.water_supplied(crop):.0f} mm" for crop in crops)]
+        [soil.name, *(f"{soil.water_supplied(roots):.0f} mm" for roots in ("wheat", "potatoes"))]
         for soil in load_soils().values()
     ]
-    return markdown_table(["Soil", *crops], rows)
+    return markdown_table(["Soil", "Roots like wheat", "Roots like potatoes"], rows)
 
 
 def heat_correction_table() -> str:
@@ -144,15 +178,15 @@ def heat_correction_table() -> str:
     return markdown_table(["Month", "Added (heat units a day)"], rows)
 
 
-def _find_rule(crop: str) -> Rule:
+def _find_rule(crop: str) -> CropRule:
     return next(rule for rule in load_rules() if rule.crop == crop)
 
 
 def warmth_example() -> str:
-    """One warmth rule at one place: years that reach each cut-off, then the rating."""
+    """One warmth check at one place: years that reach each cut-off, then its rating."""
     rule = _find_rule(EXAMPLE_WARMTH_CROP)
-    assert isinstance(rule, WarmthRule)
-    any_soil = load_soils()[SOIL_SHOWN]
+    check = rule.find(WarmthCheck)
+    soil, irrigation = load_soils()[SOIL_SHOWN], load_irrigation_choices()["none"]
     first, last = RECORDED_YEARS
     cases = [(f"Recorded, {first} to {last}", recorded(EXAMPLE_LOCATION))]
     for future in FUTURES:
@@ -161,52 +195,77 @@ def warmth_example() -> str:
 
     rows = []
     for name, weather in cases:
-        warmth = rule.warmth(weather)
+        warmth = check.warmth(weather)
         years = len(warmth)
         rows.append(
             [
                 name,
                 f"{warmth.mean():,.0f}",
-                f"{(warmth >= rule.suits.at_least).sum()} of {years}",
-                f"{(warmth >= rule.possible.at_least).sum()} of {years}",
-                coloured(rule.rate(weather, any_soil)),
+                f"{(warmth >= check.suits.at_least).sum()} of {years}",
+                f"{(warmth >= check.possible.at_least).sum()} of {years}",
+                coloured(check.rate(Field(weather, 0, soil, irrigation))),
             ]
         )
     headings = [
         "Weather",
         "Average heat units",
-        f"Years reaching {rule.suits.at_least:,}",
-        f"Years reaching {rule.possible.at_least:,}",
-        "Rating",
+        f"Years reaching {check.suits.at_least:,}",
+        f"Years reaching {check.possible.at_least:,}",
+        "Rating on warmth",
     ]
     return markdown_table(headings, rows)
 
 
 def water_example() -> str:
-    """One water rule at one place on recorded weather, step by step, on both soils."""
+    """One crop at one place on recorded weather, check by check, on every soil."""
     rule = _find_rule(EXAMPLE_WATER_CROP)
-    assert isinstance(rule, WaterRule)
-    weather = recorded(EXAMPLE_LOCATION)
+    check = rule.find(DrySummerCheck)
+    now = weather_cases(EXAMPLE_LOCATION)[0]
+    weather = now.weather
+    irrigation = load_irrigation_choices()["none"]
     soils: list[Soil] = list(load_soils().values())
     rain = weather.rain[:, APRIL_TO_SEPTEMBER].sum(axis=1).mean()
     warmth = day_degrees_above_zero(weather, APRIL_TO_SEPTEMBER).mean()
 
     def for_each_soil(value) -> list[str]:
-        return [value(soil) for soil in soils]
+        return [value(Field(weather, now.wet_days, soil, irrigation)) for soil in soils]
 
-    def balance(soil: Soil) -> str:
-        shortfall = rule.shortfall(weather, soil)
+    def balance(field: Field) -> str:
+        shortfall = check.shortfall(field)
         return f"{abs(shortfall):.0f} mm {'short' if shortfall > 0 else 'to spare'}"
+
+    def supplied(field: Field) -> str:
+        return f"{field.soil.water_supplied(check.sum):.0f} mm"
 
     rows = [
         ["April to September rain", *[f"{rain:.0f} mm"] * len(soils)],
         ["April to September warmth", *[f"{warmth:,.0f} day degrees"] * len(soils)],
-        ["Water the crop needs", *[f"{rule.water_needed(weather):.0f} mm"] * len(soils)],
-        ["Water the soil gives", *for_each_soil(lambda s: f"{s.water_supplied(rule.crop):.0f} mm")],
+        ["Water the crop needs", *[f"{check.water_needed(weather):.0f} mm"] * len(soils)],
+        ["Water the soil gives", *for_each_soil(supplied)],
         ["Difference", *for_each_soil(balance)],
-        ["Rating", *for_each_soil(lambda s: coloured(rule.rate(weather, s)))],
+        ["Rating on summer water", *for_each_soil(lambda f: coloured(check.rate(f)))],
     ]
     return markdown_table(["Step", *(soil.name for soil in soils)], rows)
+
+
+def wet_ground_example() -> str:
+    """The wet ground check at one place, step by step, on every soil."""
+    wet_days = weather_cases(WET_EXAMPLE_LOCATION)[0].wet_days
+    table = load_wet_ground_table()
+    rows = []
+    for soil in load_soils().values():
+        land = (soil.texture_group, soil.coarse_subsoil, wet_days)
+        rows.append(
+            [
+                soil.name,
+                round(wet_days),
+                table.class_for(soil.coarse_subsoil, wet_days),
+                table.grade_for(*land),
+                coloured(table.rating(*land)),
+            ]
+        )
+    headings = ["Soil", "Wet days a year", "Wetness class", "Land grade", "Rating on wet ground"]
+    return markdown_table(headings, rows)
 
 
 def dryness_example() -> str:
@@ -228,6 +287,11 @@ def write_tables(ratings: pd.DataFrame, water: pd.DataFrame, folder: Path = TABL
     """Write every table the pages include."""
     tables = {file: ratings_table(ratings, period) for period, file in RATING_TABLES.items()}
     tables |= {
+        "soils-compared": comparison_table(ratings, "soil", keep="irrigation", value="none"),
+        "irrigation-compared": comparison_table(
+            ratings, "irrigation", keep="soil", value=load_soils()["light"].name
+        ),
+        "wet-days": wet_days_table(),
         "dryness": dryness_table(water),
         "need": irrigation_table(water),
         "method-rules": rules_table(),
@@ -235,6 +299,7 @@ def write_tables(ratings: pd.DataFrame, water: pd.DataFrame, folder: Path = TABL
         "method-heat-correction": heat_correction_table(),
         "method-example-warmth": warmth_example(),
         "method-example-water": water_example(),
+        "method-example-wet-ground": wet_ground_example(),
         "method-example-dryness": dryness_example(),
     }
     tables |= {

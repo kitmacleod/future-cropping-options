@@ -9,6 +9,30 @@ What has changed in the site, the crop rules and the code. The layout follows [K
 - **The last number** goes up for corrections and wording that leave the ratings alone.
 - **1.0.0** will be the first version whose crop rules have been checked by land managers.
 
+## 0.2.0 - 2026-12-27
+
+Soil and irrigation now change the ratings.
+
+### Crop rules
+
+- **Wet ground is tested for every crop**, using the 1988 land classification guidelines. It lowers most ratings on clay, above all in the wet west.
+- **Soil type is tested** for potatoes and maize on clay, and soya on loamy sand. These are "possible" at best.
+- **Summer water is tested for maize and soya** as well as wheat and potatoes.
+- **Potatoes without irrigation** are now "unsuitable" when more than 55 mm short of water. Before, any shortage was "possible" because it could be irrigated.
+- Warmth cut-offs have not changed.
+
+### Site
+
+- Choose irrigation on the first page: none, some or plenty. This replaces the choice of current crop.
+- A third soil, clay. "Heavier" is now "medium".
+- Each rating says what holds the crop back.
+- Results page compares soils, and irrigation choices, side by side.
+- Limits page says which effects of soil are still missing.
+
+### Data
+
+- `ratings.csv` has a new `irrigation` column, and a row for every soil and irrigation choice.
+
 ## 0.1.0 - 2026-12-27
 
 The first numbered version.

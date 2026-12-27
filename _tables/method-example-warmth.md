@@ -1,4 +1,4 @@
-| Weather | Average heat units | Years reaching 2,600 | Years reaching 2,300 | Rating |
+| Weather | Average heat units | Years reaching 2,600 | Years reaching 2,300 | Rating on warmth |
 | --- | --- | --- | --- | --- |
 | Recorded, 2006 to 2025 | 2,541 | 6 of 20 | 20 of 20 | [Possible]{.r-possible} |
 | Low emissions, version 01 | 2,728 | 16 of 20 | 20 of 20 | [Suits]{.r-suits} |

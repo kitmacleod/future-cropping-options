@@ -46,9 +46,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-89b845955bf883ee5db5abee4f450dd4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-fe00ec29781eb8bd30557c64fbcc6b57.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-89b845955bf883ee5db5abee4f450dd4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-d6a12471104adf93cef1b5daff12ff40.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-27cb1d74a36281ece413152a112da1e6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-d6a12471104adf93cef1b5daff12ff40.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -252,8 +252,8 @@ ul.task-list li input[type="checkbox"] {
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <div id="quarto-announcement" data-announcement-id="62d94d246167f0672f321e21b7d9b22a" class="alert alert-warning hidden"><i class="bi bi-exclamation-triangle quarto-announcement-icon"></i><div class="quarto-announcement-content">
-<p><strong><a href="./changelog.html">v0.1</a>, work in progress.</strong> Not advice, and not yet checked by land managers.</p>
+    <div id="quarto-announcement" data-announcement-id="0adfeddfe29a5bd698bdcefc329a0be8" class="alert alert-warning hidden"><i class="bi bi-exclamation-triangle quarto-announcement-icon"></i><div class="quarto-announcement-content">
+<p><strong><a href="./changelog.html">v0.2</a>, work in progress.</strong> Not advice, and not yet checked by land managers.</p>
 </div></div>
   <nav class="quarto-secondary-nav" aria-label="Toolbar">
     <div class="container-fluid d-flex">
@@ -380,7 +380,7 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p><strong>This is an early version (v0.1).</strong> No land manager or specialist has checked it yet. It should not be used to decide what to plant, what to buy or whether to build a reservoir.</p>
+<p><strong>This is an early version (v0.2).</strong> No land manager or specialist has checked it yet. It should not be used to decide what to plant, what to buy or whether to build a reservoir.</p>
 <section id="what-is-missing" class="level2">
 <h2 class="anchored" data-anchor-id="what-is-missing">What is missing</h2>
 <table class="caption-top table">
@@ -396,8 +396,16 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td><strong>Wet ground.</strong> No rule looks at waterlogging or days fit for fieldwork</td>
-<td>Wheat and potatoes look too good in the wet west and north. This is the biggest gap</td>
+<td><strong>Drains and days fit for work.</strong> Wet ground is now tested, but only roughly. We assume working drains and count wet days, not the days you could get on the land</td>
+<td>Poorly drained land is worse than shown. The wet days also look too low in the west</td>
+</tr>
+<tr class="even">
+<td><strong>Much of what soil does.</strong> We test water held, wetness and texture. We miss stones, slope, depth, acidity, fertility, compaction and erosion</td>
+<td>Two soils with the same rating can still farm very differently</td>
+</tr>
+<tr class="odd">
+<td><strong>Yield</strong></td>
+<td>“Suits” on light land and “suits” on clay loam can mean different yields. This matters most in Scotland, where both get the same rating</td>
 </tr>
 <tr class="even">
 <td><strong>Frost.</strong> Late spring frost is not tested</td>
@@ -408,8 +416,8 @@ ul.task-list li input[type="checkbox"] {
 <td>A crop can be warm enough and still fail</td>
 </tr>
 <tr class="even">
-<td><strong>Real soils.</strong> Two example soils are used</td>
-<td>Your field may be shallower, stonier or heavier than either</td>
+<td><strong>Real soils.</strong> Three example soils are used</td>
+<td>Your field may be shallower, stonier or more mixed than any of them</td>
 </tr>
 <tr class="odd">
 <td><strong>Northern Ireland</strong></td>
@@ -431,7 +439,11 @@ ul.task-list li input[type="checkbox"] {
 <ul>
 <li><strong>The future is today’s weather, shifted.</strong> New kinds of extreme year, such as longer droughts or heavier storms, are not shown.</li>
 <li><strong>8 futures are not every future.</strong> They all come from one climate model family. “8 of 8” means they agree, not that it is certain.</li>
-<li><strong>Dryness is judged on the average summer</strong> in the wheat and potato rules. Single bad years are hidden.</li>
+<li><strong>Dryness is judged on the average summer.</strong> Single bad years are hidden.</li>
+<li><strong>Soil and water rules for maize and soya are borrowed.</strong> They rest on general figures, not trials of those crops.</li>
+<li><strong>The wet ground check grades land, not crops.</strong> It treats autumn wheat and spring potatoes alike, and was not written for vines. It may be too harsh on chalky clays and on well-run clay land that grows good wheat.</li>
+<li><strong>England and Wales guidelines are used in Scotland.</strong> Scotland has its own land capability system, which we have not used yet.</li>
+<li><strong>Irrigation is simplified.</strong> We assume no water is lost, and do not test whether you could get a licence.</li>
 <li><strong>Irrigation needs are probably too low for much of England.</strong> The published table stops short of how dry these places already are.</li>
 <li><strong>Today’s dryness is an estimate.</strong> We have not been able to check it against measured soil dryness. At some places the climate model’s own weather for the same years gives a lower figure, so ours may be too high.</li>
 <li><strong>The evaporation scaling comes from one future.</strong> In that future the scaling rises by 2 to 4 percentage points by 2046, so later dryness may be slightly underestimated.</li>
@@ -486,7 +498,7 @@ ul.task-list li input[type="checkbox"] {
 <ul>
 <li><a href="./evidence.html"><strong>See the evidence</strong><br>Sources and farm reports for each crop</a></li>
 <li><a href="./methodology.html"><strong>Check our working</strong><br>Every step, rule and source</a></li>
-<li><a href="./index.html"><strong>Back to your land</strong><br>Choose a county, soil and crop</a></li>
+<li><a href="./index.html"><strong>Back to your land</strong><br>Choose a county, soil and irrigation</a></li>
 </ul>
 </div>
 

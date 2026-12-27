@@ -1,0 +1,53 @@
+# How wet ground limits farming, by soil and by how long the soil stays full of water.
+#
+# Source: the 1988 land classification guidelines, Tables 6 and 13.
+# https://www.gov.wales/sites/default/files/publications/2026-09/atisn27336doc3_0.pdf
+#
+# "Wet days" are the days a year when the soil holds all the water it can (the
+# guidelines call them field capacity days). Too many leave the ground too soft
+# to work, and easily damaged by machines and stock.
+
+# Step 1. Wetness class, 1 (well drained) to 3 (wet for long spells), from Table 13:
+# mineral soil with signs of wetness near the surface but no layer that blocks
+# drainage. Using this table is our choice. It stands for land with working
+# drains. Undrained heavy land is wetter than this.
+[wetness_class]
+up_to_wet_days = [100, 200, 250, inf]
+coarse_subsoil = [1, 1, 2, 3]
+other_subsoil = [1, 2, 3, 3]
+
+# Step 2. Land grade from Table 6, by wetness class and wet days. Each list runs
+# from the driest band to the wettest. Chalky clays can be one grade better where
+# there are 150 wet days or fewer; we use the figures for clays without chalk.
+[grade]
+up_to_wet_days = [125, 150, 175, 225, inf]
+
+[grade.sandy]
+1 = ["1", "1", "1", "1", "2"]
+2 = ["1", "1", "1", "2", "3a"]
+3 = ["2", "2", "2", "3a", "3b"]
+
+[grade."medium clay loam"]
+1 = ["1", "1", "1", "2", "3a"]
+2 = ["2", "2", "2", "3a", "3b"]
+3 = ["3a", "3a", "3a", "3a", "3b"]
+
+[grade.clay]
+1 = ["3a", "3a", "3a", "3b", "3b"]
+2 = ["3b", "3b", "3b", "3b", "3b"]
+3 = ["3b", "3b", "3b", "4", "4"]
+
+# Step 3. What each grade means for a crop. Our choice, and the same one the
+# dryness rules make: 3a still suits arable crops, 3b is possible, and 4 is
+# "mainly suited to grass".
+[rating]
+"1" = "Suits"
+"2" = "Suits"
+"3a" = "Suits"
+"3b" = "Possible"
+"4" = "Unsuitable"
+
+# The soil under grass, used to count wet days. Our own choice.
+[grass]
+holds_mm = 125               # water the roots can reach when the soil is full
+grows_freely_until_used = 0.5  # past this share, grass uses water more slowly

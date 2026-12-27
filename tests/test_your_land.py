@@ -1,13 +1,14 @@
 """The answers on the first page must match the published ratings."""
 
 import re
+from itertools import product
 
 import pandas as pd
 import pytest
 
 from cropping_options import your_land
-from cropping_options.results import PERIODS, agreement
-from cropping_options.rules import load_rules, load_soils
+from cropping_options.results import PERIODS, agreement, weather_cases
+from cropping_options.rules import Field, load_irrigation_choices, load_rules, load_soils
 from cropping_options.settings import DATA_FOLDER, LOCATIONS, PROJECT_FOLDER, TABLES_FOLDER
 
 
@@ -23,26 +24,60 @@ def test_every_location_can_be_chosen(data):
 
 def test_answers_match_the_published_ratings(data):
     ratings = pd.read_csv(DATA_FOLDER / "ratings.csv", dtype=str)
-    published = ratings.groupby(["location", "soil", "crop", "period"]).rating.apply(agreement)
+    published = ratings.groupby(["location", "soil", "irrigation", "crop", "period"]).rating.apply(
+        agreement
+    )
     checked = 0
-    for location in LOCATIONS:
-        for soil in load_soils().values():
-            for rule in load_rules():
-                cells = data["answers"][location]["ratings"][soil.short_name][
-                    your_land.slug(rule.crop)
-                ]
-                for period, cell in zip(PERIODS, cells, strict=True):
-                    soil_name = soil.name if rule.uses_soil else "any"
-                    expected = published[location, soil_name, rule.crop, period]
-                    if cell["rating"] == "Too close to call":
-                        shown = f"{cell['rating']}: {cell['vote']}"
-                    elif cell["vote"]:
-                        shown = f"{cell['rating']}, {cell['vote'].removesuffix(' futures')}"
-                    else:
-                        shown = cell["rating"]
-                    assert shown == expected
-                    checked += 1
-    assert checked == 12 * 2 * 6 * 3
+    for location, soil, irrigation, rule in product(
+        LOCATIONS, load_soils().values(), load_irrigation_choices().values(), load_rules()
+    ):
+        by_crop = data["answers"][location]["ratings"][soil.short_name][irrigation.short_name]
+        for period, cell in zip(PERIODS, by_crop[your_land.slug(rule.crop)], strict=True):
+            if cell["rating"] == "Too close to call":
+                shown = f"{cell['rating']}: {cell['vote']}"
+            elif cell["vote"]:
+                shown = f"{cell['rating']}, {cell['vote'].removesuffix(' futures')}"
+            else:
+                shown = cell["rating"]
+            assert shown == published[location, soil.name, irrigation.short_name, rule.crop, period]
+            assert bool(cell["heldBackBy"]) == (cell["rating"] != "Suits") or cell["vote"]
+            checked += 1
+    assert checked == 12 * 3 * 3 * 6 * 3
+
+
+def test_soil_changes_the_answer_in_every_scottish_county(data):
+    for county in data["counties"]["Scotland"]:
+        ratings = data["answers"][county]["ratings"]
+        for crop in ("winter-wheat", "potatoes"):
+            now = {soil: ratings[soil]["none"][crop][0]["rating"] for soil in ratings}
+            assert now["heavy"] != now["medium"]
+
+
+def test_every_choice_on_the_form_has_answers(data):
+    form = (PROJECT_FOLDER / "_content" / "index.md").read_text()
+    offered = re.findall(r'<option value="(\w+)">', form)
+    assert offered == [*load_soils(), *load_irrigation_choices()]
+    script = (PROJECT_FOLDER / "your-land.js").read_text()
+    for name in offered:
+        assert re.search(rf'\b{name}: "', script)
+
+
+def field_at(location: str, soil: str, irrigation: str) -> Field:
+    now = weather_cases(location)[0]
+    return Field(
+        now.weather, now.wet_days, load_soils()[soil], load_irrigation_choices()[irrigation]
+    )
+
+
+def test_figures_say_what_irrigation_leaves():
+    wheat, potatoes = load_rules()[:2]
+    before = "soil water is 73 mm short"
+    assert your_land.key_figure(potatoes, [field_at("Kent", "light", "none")]) == before
+    some = your_land.key_figure(potatoes, [field_at("Kent", "light", "some")])
+    assert some == f"{before}, or 23 mm after irrigation"
+    plenty = your_land.key_figure(potatoes, [field_at("Kent", "light", "plenty")])
+    assert plenty == f"{before}, and irrigation makes that up"
+    assert "irrigation" not in your_land.key_figure(wheat, [field_at("Ayrshire", "light", "some")])
 
 
 def test_dryness_matches_the_published_figures(data):

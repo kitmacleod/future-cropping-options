@@ -11,7 +11,9 @@
   "use strict";
 
   const PERIODS = ["Now", "Next 10 years", "Around 2046"];
-  const SOILS = { medium: "heavier land", light: "light land" };
+  const SOILS = { light: "light land", medium: "medium land", heavy: "heavy land" };
+  const IRRIGATION = { none: "no irrigation", some: "some irrigation", plenty: "plenty of irrigation" };
+  const CHOICES = ["county", "soil", "irrigation"];
   const STYLES = {
     "Suits": "r-suits",
     "Possible": "r-possible",
@@ -22,12 +24,12 @@
 
   // What a rating leaves out, in the words a farmer would want to hear.
   const CAUTIONS = {
-    "winter-wheat": "Waterlogging is not tested, so wet ground looks better than it should.",
-    "potatoes": "“Possible” means it would need irrigation. Waterlogging is not tested.",
-    "forage-maize": "Judged on warmth only, without film. Soil is not checked.",
-    "soya": "Judged on warmth only. Soil, wet harvests and markets are not checked.",
-    "sunflower": "Judged on warmth only. Soil, wet harvests, disease and birds are not checked.",
-    "wine-grapes": "Judged on warmth only. Soil, slope and spring frost are not checked.",
+    "winter-wheat": "Assumes working drains. Published figures put the value of water on cereals below its cost.",
+    "potatoes": "Stones, slope, blight and wet harvests are not checked. Assumes working drains.",
+    "forage-maize": "Assumes no film. A wet harvest can still damage the soil, and that is not checked.",
+    "soya": "Wet harvests and markets are not checked.",
+    "sunflower": "Dry summers, wet harvests, disease and birds are not checked.",
+    "wine-grapes": "Dry summers, slope and spring frost are not checked. The wet ground test was not written for vines.",
   };
 
   const form = document.getElementById("your-land");
@@ -54,10 +56,6 @@
       }
       form.elements.county.append(group);
     }
-    const otherCrop = form.elements.crop.querySelector("[value=other]");
-    for (const crop of data.crops) {
-      otherCrop.before(make("option", { value: crop.slug, text: crop.name }));
-    }
   }
 
   function countyLabel(value) {
@@ -69,13 +67,34 @@
     return `${names.slice(0, -1).join(", ")} and ${names.at(-1)}`;
   }
 
-  /** The visitor's own crop in one sentence. */
-  function ownCropSentence(crop, cells) {
-    const [now, soon, later] = cells.map((cell) => cell.rating.toLowerCase());
-    if (now === soon && soon === later) return `${crop.name}: ${now} now, with no change by 2046.`;
-    if (soon === later) return `${crop.name}: ${now} now, then ${later} from the next 10 years on.`;
-    if (now === soon) return `${crop.name}: ${now} now and over the next 10 years, then ${later} around 2046.`;
-    return `${crop.name}: ${now} now, ${soon} over the next 10 years, ${later} around 2046.`;
+  function cropNames(test) {
+    return data.crops.filter((crop) => test(crop.slug)).map((crop) => crop.name.toLowerCase());
+  }
+
+  /** What suits today, in one sentence. */
+  function headline(ratings) {
+    const suits = cropNames((slug) => ratings[slug][0].rating === "Suits");
+    return suits.length ? `Suits now: ${listInWords(suits)}.` : "None of our six crops fully suits this land now.";
+  }
+
+  /** What water changes today: the gain from irrigating, or the loss without it. */
+  function irrigationSentence(byIrrigation, irrigation) {
+    const scoreNow = (choice, slug) => byIrrigation[choice][slug][0].score;
+    const compare = irrigation === "none" ? "plenty" : irrigation;
+    const helped = cropNames((slug) => scoreNow(compare, slug) > scoreNow("none", slug));
+    if (!helped.length) return "Irrigation does not change any of today’s ratings on this land.";
+    return irrigation === "none"
+      ? `Irrigation would raise today’s rating for ${listInWords(helped)}.`
+      : `Without irrigation, today’s rating would be lower for ${listInWords(helped)}.`;
+  }
+
+  /** Warn when another soil rates the same, so nobody reads it as "soil makes no difference". */
+  function sameRatingSentence(bySoil, soil, irrigation) {
+    const today = (name) => data.crops.map((crop) => bySoil[name][irrigation][crop.slug][0].rating).join();
+    const same = Object.keys(SOILS).filter((other) => other !== soil && today(other) === today(soil));
+    if (!same.length) return "";
+    return `Today’s ratings here are the same on ${listInWords(same.map((name) => SOILS[name]))}. `
+      + "Our checks found no difference, but soil still affects yield, workability and cost, which we do not test.";
   }
 
   /** Crops that move up or down between now and around 2046. */
@@ -97,19 +116,23 @@
     ]);
   }
 
+  /** What holds the crop back, then the figures behind it. */
+  function reasonInWords(cell) {
+    const problem = cell.heldBackBy ? `held back by ${cell.heldBackBy}. ` : "";
+    return `${problem}${cell.figure[0].toUpperCase()}${cell.figure.slice(1)}.`;
+  }
+
   /** One crop: ratings in view, the reasons one tap away. */
-  function cropRow(crop, cells, isOwnCrop) {
-    const name = make("span", { class: "yl-crop", text: crop.name });
-    if (isOwnCrop) name.append(make("span", { class: "yl-own", text: "your crop" }));
+  function cropRow(crop, cells) {
     const summary = make("summary", {}, [
-      name,
+      make("span", { class: "yl-crop", text: crop.name }),
       ...cells.map((cell, i) => ratingCell(cell, PERIODS[i])),
       make("span", { class: "yl-why", text: "Why?" }),
     ]);
     const figures = make("ul", {}, cells.map((cell, i) =>
-      make("li", { text: `${PERIODS[i]}: ${cell.figure}` })));
+      make("li", { text: `${PERIODS[i]}: ${reasonInWords(cell)}` })));
     const reasons = make("div", { class: "yl-reasons" }, [
-      make("p", {}, [make("strong", { text: "The rule: " }), `${crop.rule}.`]),
+      make("p", {}, [make("strong", { text: "The rule: " }), `${crop.rule}. Every crop is also marked down where the ground stays too wet.`]),
       make("p", {}, [make("strong", { text: "What we found here" })]),
       figures,
       make("p", {}, [make("strong", { text: "Watch out: " }), CAUTIONS[crop.slug]]),
@@ -119,19 +142,22 @@
     return make("details", { class: "yl-row" }, [summary, reasons]);
   }
 
-  function drynessLine(ranges) {
-    const [now, , later] = ranges;
-    return make("p", { class: "yl-water" }, [
-      make("strong", { text: "Summer dryness: " }),
-      `${now[0]} mm short of water now, ${later[0]} to ${later[1]} mm around 2046. `,
-      make("a", { href: "water.html", text: "What that means for irrigation" }),
-    ]);
+  function waterLines({ dryness, wetDays }) {
+    return [
+      make("p", { class: "yl-water" }, [
+        make("strong", { text: "Summer dryness: " }),
+        `by its driest point, grass would be ${dryness[0][0]} mm short of water now, and ${dryness[2][0]} to ${dryness[2][1]} mm around 2046. `,
+        make("a", { href: "water.html", text: "What that means for irrigation" }),
+      ]),
+      make("p", { class: "yl-water" }, [
+        make("strong", { text: "Wet ground: " }),
+        `the soil is full of water about ${wetDays[0][0]} days a year now, ${wetDays[2][0]} to ${wetDays[2][1]} around 2046.`,
+      ]),
+    ];
   }
 
   function show() {
-    const county = form.elements.county.value;
-    const soil = form.elements.soil.value;
-    const cropChoice = form.elements.crop.value;
+    const [county, soil, irrigation] = CHOICES.map((name) => form.elements[name].value);
     answer.replaceChildren();
     if (!county || !soil) {
       const missing = [!county && "county", !soil && "soil"].filter(Boolean).join(" and ");
@@ -139,34 +165,34 @@
       return;
     }
 
-    const { ratings: bySoil, dryness } = data.answers[county];
-    const ratings = bySoil[soil];
-    const own = data.crops.find((crop) => crop.slug === cropChoice);
+    const place = data.answers[county];
+    const ratings = place.ratings[soil][irrigation];
     const rank = (crop) =>
       ORDER.indexOf(ratings[crop.slug][0].rating) * 10 + ORDER.indexOf(ratings[crop.slug][2].rating);
-    const others = data.crops.filter((crop) => crop !== own).sort((a, b) => rank(a) - rank(b));
+    const crops = [...data.crops].sort((a, b) => rank(a) - rank(b));
 
-    answer.append(make("h2", { class: "yl-title", text: `${countyLabel(county)}, ${SOILS[soil]}` }));
-    if (own) {
-      answer.append(make("p", { class: "yl-headline", text: ownCropSentence(own, ratings[own.slug]) }));
-    } else if (cropChoice === "other") {
-      answer.append(make("p", { text: "We cover six crops so far, and yours is not one of them yet. Here is how those six compare." }));
-    }
+    answer.append(
+      make("h2", { class: "yl-title", text: `${countyLabel(county)}, ${SOILS[soil]}, ${IRRIGATION[irrigation]}` }),
+      make("p", { class: "yl-headline", text: headline(ratings) }),
+      make("p", { text: irrigationSentence(place.ratings[soil], irrigation) }),
+    );
     const { up, down } = changes(ratings);
     if (up.length) answer.append(make("p", { text: `Better by 2046: ${listInWords(up)}.` }));
     if (down.length) answer.append(make("p", { text: `Harder or less certain by 2046: ${listInWords(down)}.` }));
 
-    const rows = [...(own ? [own] : []), ...others];
+    const sameRating = sameRatingSentence(place.ratings, soil, irrigation);
+    if (sameRating) answer.append(make("p", { text: sameRating }));
+
     answer.append(
-      make("div", { class: "yl-rows" }, rows.map((crop) => cropRow(crop, ratings[crop.slug], crop === own))),
-      drynessLine(dryness),
+      make("div", { class: "yl-rows" }, crops.map((crop) => cropRow(crop, ratings[crop.slug]))),
+      ...waterLines(place),
       make("p", { class: "yl-note", text: "Based on one point in the county and an example soil, so it is a guide to the area, not to your field." }),
     );
   }
 
   function readAddress() {
     const saved = new URLSearchParams(location.hash.slice(1));
-    for (const name of ["county", "soil", "crop"]) {
+    for (const name of CHOICES) {
       const value = saved.get(name);
       if (value === null) continue;
       form.elements[name].value = value;
@@ -177,7 +203,7 @@
 
   function saveAddress() {
     const chosen = new URLSearchParams();
-    for (const name of ["county", "soil", "crop"]) {
+    for (const name of CHOICES) {
       if (form.elements[name].value) chosen.set(name, form.elements[name].value);
     }
     history.replaceState(null, "", `#${chosen}`);

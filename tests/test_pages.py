@@ -37,11 +37,14 @@ def test_each_rating_gets_its_own_colour(rating, style):
     assert pages.coloured(rating) == f"[{rating}]{{.{style}}}"
 
 
-def test_ratings_table_shows_the_clay_loam_results():
+def test_ratings_table_shows_clay_loam_without_irrigation():
     ratings = rate_everything()
     kent = cells(pages.ratings_table(ratings, "now"))[0]
     expected = ratings[
-        (ratings.location == "Kent") & (ratings.period == "now") & (ratings.soil != "Loamy sand")
+        (ratings.location == "Kent")
+        & (ratings.period == "now")
+        & (ratings.soil == "Clay loam")
+        & (ratings.irrigation == "none")
     ].set_index("crop")
     assert kent[0] == "Kent"
     assert kent[1:] == [pages.coloured(expected.rating[rule.crop]) for rule in load_rules()]
@@ -73,12 +76,31 @@ def test_soya_example_ratings_follow_from_the_years_shown():
 
 def test_wheat_example_adds_up():
     rain, warmth, needs, gives, difference, _ = cells(pages.water_example())
-    for soil in (1, 2):
+    for soil in (1, 2, 3):
         amount = first_number(difference[soil])
         spare = amount if "to spare" in difference[soil] else -amount
         assert first_number(gives[soil]) - first_number(needs[soil]) == pytest.approx(spare, abs=1)
     assert 200 < first_number(rain[1]) < 500
     assert 2000 < first_number(warmth[1]) < 3500
+
+
+@pytest.mark.parametrize(
+    ("by", "keep", "value"), [("soil", "irrigation", "none"), ("irrigation", "soil", "Loamy sand")]
+)
+def test_comparison_tables_match_the_ratings(by, keep, value):
+    ratings = rate_everything()
+    table = pages.comparison_table(ratings, by, keep, value)
+    headings = [cell.strip() for cell in table.splitlines()[0].split("|")[2:-1]]
+    shown = ratings[(ratings.period == "now") & (ratings[keep] == value)]
+    for location, *row in cells(table):
+        for heading, cell in zip(headings, row, strict=True):
+            crop, option = heading.split(": ")
+            match = shown[
+                (shown.location == location)
+                & (shown.crop == crop)
+                & (shown[by].str.lower() == option)
+            ]
+            assert cell == pages.coloured(match.rating.item())
 
 
 def test_dryness_example_adds_up():

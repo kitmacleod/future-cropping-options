@@ -1,4 +1,4 @@
 - **Our rule:** Suits if April to October averages 14 °C in 8 years out of 10. Possible at 13 °C.
 - **Where it comes from:** [UK viticulture study](https://eprints.lse.ac.uk/115706/1/ppp_57.pdf)
-- **How good is the evidence?** Good for warmth. Spring frost is not tested.
+- **How good is the evidence?** Good for warmth. The study says lack of rain has not limited UK vines so far, so dry summers are not tested. Nor is spring frost.
 - **Review:** Not yet reviewed

@@ -6,7 +6,7 @@ All files are plain CSV. Those ending in `.gz` are compressed, and pandas, R and
 
 ## ratings.csv
 
-One row for each location, period, climate future, crop and soil.
+One row for each location, period, climate future, crop, soil and irrigation choice.
 
 | Column | Meaning |
 | --- | --- |
@@ -15,7 +15,8 @@ One row for each location, period, climate future, crop and soil.
 | `emissions` | `recorded`, `low` (RCP2.6) or `high` (RCP8.5) |
 | `run` | Version of the climate model: `01`, `04`, `06` or `15`, or `recorded` |
 | `crop` | Crop name |
-| `soil` | `Clay loam`, `Loamy sand`, or `any` where the rule does not use soil |
+| `soil` | `Loamy sand`, `Clay loam` or `Clay` |
+| `irrigation` | `none`, `some` (makes up 50 mm of a summer shortage) or `plenty` (makes up all of it) |
 | `rating` | `Suits`, `Possible` or `Unsuitable` |
 
 ## irrigation-need.csv

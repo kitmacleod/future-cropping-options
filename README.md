@@ -1,10 +1,10 @@
-# Future cropping options (v0.1)
+# Future cropping options (v0.2)
 
 Which crops could suit a place in the UK now, over the next 10 years, and around 2046?
 
 This is early work. It is not advice, and it has not been checked by land managers yet.
 
-- **Choose a county, soil and crop:** https://kitmacleod.github.io/future-cropping-options/
+- **Choose a county, soil and irrigation:** https://kitmacleod.github.io/future-cropping-options/
 - **How it works, step by step:** [Methodology](https://kitmacleod.github.io/future-cropping-options/methodology.html)
 - **What has changed:** [Changelog](CHANGELOG.md)
 - **Comments and corrections:** please open a GitHub issue
@@ -13,7 +13,7 @@ This is early work. It is not advice, and it has not been checked by land manage
 
 | Folder | What it holds |
 | --- | --- |
-| `rules/` | The crop rules, soils and irrigation figures, with their sources. **Start here if you know about crops** |
+| `rules/` | The crop rules, soils, wet ground tables and irrigation figures, with their sources. **Start here if you know about crops** |
 | `src/cropping_options/` | The code that applies the rules |
 | `data/` | Results and weather ([what each column means](data/README.md)) |
 | `checks/` | Scripts behind the checks quoted on the site |
@@ -32,6 +32,8 @@ data/weather/*.csv.gz        rules/*.toml
    each future                    |
         |                         |
         +--> warmth.py  --> rules.py    one rating
+        |                         |
+        +--> wet_ground.py ------>+     days when the soil is full of water
         |                         |
         +--> water.py             |     dryness and irrigation need
                  |                |
@@ -99,7 +101,7 @@ Versions follow [Semantic Versioning](https://semver.org/). The [changelog](CHAN
 
 1. Add the changes to the top of `CHANGELOG.md`.
 2. Set the same number in `pyproject.toml`, and its first two parts in the banner in `_quarto.yml`, the title of this file and `_content/limitations.md`. A test checks that they agree.
-3. Build the website, commit, and tag the commit, such as `git tag v0.1.0`.
+3. Build the website, commit, and tag the commit, such as `git tag v0.2.0`.
 
 ## Licence
 

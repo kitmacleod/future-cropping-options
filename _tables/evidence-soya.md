@@ -1,4 +1,4 @@
-- **Our rule:** Suits if 16 May to 30 September gives 2,600 heat units in 8 years out of 10. Possible at 2,300.
-- **Where it comes from:** [Legume Hub](https://legumehub.eu/is_article/growing-soybean-in-north-western-europe/)
-- **How good is the evidence?** Fair: based on the authors' experience.
+- **Our rule:** Suits if 16 May to 30 September gives 2,600 heat units in 8 years out of 10. Possible at 2,300. Possible at best on loamy sand, or if soil and irrigation leave the crop more than 20 mm short of water.
+- **Where it comes from:** [Legume Hub](https://legumehub.eu/is_article/growing-soybean-in-north-western-europe/) and [Welsh Government crop requirements, part 2](https://www.gov.wales/sites/default/files/publications/2021-04/crop-requirements-report-part-2.pdf)
+- **How good is the evidence?** Fair for warmth: based on the authors' experience. Weaker for soil and water: general figures, not soya trials.
 - **Review:** Not yet reviewed

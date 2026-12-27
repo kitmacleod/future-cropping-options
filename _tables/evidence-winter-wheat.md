@@ -1,4 +1,4 @@
-- **Our rule:** Suits if the soil ends an average summer no more than 20 mm short of what the crop needs. Possible down to 50 mm short.
+- **Our rule:** Suits if the soil and any irrigation end an average summer no more than 20 mm short of what the crop needs. Possible down to 50 mm short.
 - **Where it comes from:** [Land classification guidelines, 1988](https://www.gov.wales/sites/default/files/publications/2026-09/atisn27336doc3_0.pdf)
 - **How good is the evidence?** Official, but written to grade land, not to choose crops. May be too harsh on light land.
 - **Review:** Not yet reviewed

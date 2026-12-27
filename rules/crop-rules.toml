@@ -8,87 +8,104 @@
 # To change a rule: edit it here, give the source, set `status` back to "Not yet reviewed",
 # then run `python -m cropping_options`.
 #
-# There are two kinds of rule:
-#   kind = "warmth"  Is the growing season warm enough, in enough years?
-#   kind = "water"   Does the soil hold enough water for the crop's summer need?
+# Each crop is put through several checks, and its rating is the worst of them:
+#   [rule.warmth]      Is the growing season warm enough, in enough years?
+#   [rule.cold_spring] Is January to June warm enough on average?
+#   [rule.dry_summer]  Does soil water, plus any irrigation, meet the summer need?
+#   less_suited_soils  Soils outside the range advised for the crop. "Possible" at best.
+#   Wet ground         Every crop gets this check. See rules/wet-ground.toml.
 #
-# `share_of_years` is the share of the 20 years that must reach the cut-off
-# (0.8 means 8 years out of 10).
+# In [rule.warmth], `share_of_years` is the share of the 20 years that must reach
+# the cut-off (0.8 means 8 years out of 10).
+#
+# In [rule.dry_summer], `sum` picks the guidelines' sum for wheat or for potatoes
+# (the figures are at the end of this file).
 #
 # status: "Not yet reviewed", "First review done" or "Specialist approved".
 
 [[rule]]
 crop = "Winter wheat"
-kind = "water"
 status = "Not yet reviewed"
-in_words = "Suits if the soil ends an average summer no more than 20 mm short of what the crop needs. Possible down to 50 mm short"
+in_words = "Suits if the soil and any irrigation end an average summer no more than 20 mm short of what the crop needs. Possible down to 50 mm short"
 evidence = "Official, but written to grade land, not to choose crops. May be too harsh on light land"
 sources = [
   { name = "Land classification guidelines, 1988", url = "https://www.gov.wales/sites/default/files/publications/2026-09/atisn27336doc3_0.pdf" },
 ]
+[rule.dry_summer]
+sum = "wheat"
 suits_if_shortfall_up_to_mm = 20
 possible_if_shortfall_up_to_mm = 50
-# Water the crop needs from the soil, in mm (1988 guidelines):
-#   constant - rain_factor * log10(April to September rain, mm)
-#            + warmth_factor * (April to September day degrees above 0 °C)
-need = { constant = 325.4, rain_factor = 162.3, warmth_factor = 0.08022 }
 
 [[rule]]
 crop = "Potatoes"
-kind = "water"
 status = "Not yet reviewed"
-in_words = "Suits without irrigation if no more than 30 mm short. Possible with irrigation if drier. Unsuitable if January to June is too cold (under 1,125 day degrees above 0 °C)"
-evidence = "Good: two UK sources"
+in_words = "Suits if the soil and any irrigation end an average summer no more than 30 mm short of what the crop needs. Possible down to 55 mm short. Possible at best on clay. Unsuitable if January to June is too cold (under 1,125 day degrees above 0 °C)"
+evidence = "Good for water and spring warmth: two UK sources. The clay limit rests on one"
 sources = [
   { name = "Land classification guidelines, 1988", url = "https://www.gov.wales/sites/default/files/publications/2026-09/atisn27336doc3_0.pdf" },
   { name = "Cranfield study", url = "https://core.ac.uk/download/19542617.pdf" },
+  { name = "Welsh Government crop requirements, part 1", url = "https://www.gov.wales/sites/default/files/publications/2021-04/crop-requirements-report-part-1.pdf" },
 ]
+less_suited_soils = ["heavy"] # advised range: sand to medium clay loam
+[rule.dry_summer]
+sum = "potatoes"
 suits_if_shortfall_up_to_mm = 30
-# No lower limit: any larger shortfall is "possible", because it can be irrigated.
-possible_if_shortfall_up_to_mm = inf
-need = { constant = 326.4, rain_factor = 196.5, warmth_factor = 0.1127 }
-# Day degrees above 0 °C, January to June, averaged over the period.
-minimum_spring_warmth = 1125
+possible_if_shortfall_up_to_mm = 55
+[rule.cold_spring]
+minimum_day_degrees = 1125 # above 0 °C, January to June, averaged over the period
 
 [[rule]]
 crop = "Forage maize"
-kind = "warmth"
 status = "Not yet reviewed"
-in_words = "Suits if mid-April to mid-October gives 2,750 maize heat units in 8 years out of 10. Possible at 2,500"
-evidence = "Fair: trade guidance, not trials. Assumes no film"
+in_words = "Suits if mid-April to mid-October gives 2,750 maize heat units in 8 years out of 10. Possible at 2,500. Possible at best on clay, or if soil and irrigation leave the crop more than 20 mm short of water"
+evidence = "Fair for warmth: trade guidance, not trials. Weaker for soil and water: general figures, not maize trials. Assumes no film"
 sources = [
   { name = "Farmers Weekly", url = "https://www.fwi.co.uk/livestock/how-maize-ontario-heat-units-can-help-variety-selection" },
   { name = "LG Seeds", url = "https://lgseeds.co.uk/heat-unit-map-aids-maize-variety-selection/" },
+  { name = "Welsh Government crop requirements, part 1", url = "https://www.gov.wales/sites/default/files/publications/2021-04/crop-requirements-report-part-1.pdf" },
+  { name = "AHDB", url = "https://ahdb.org.uk/knowledge-library/where-to-grow-maize" },
 ]
+less_suited_soils = ["heavy"] # advised range: sand to sandy clay loam, medium soils best
+[rule.warmth]
 measure = "maize heat units"
 season = { first_day = "04-16", last_day = "10-15" }
 suits = { at_least = 2750, share_of_years = 0.8 }
 possible = { at_least = 2500, share_of_years = 0.8 }
+[rule.dry_summer]
+sum = "wheat" # our own choice: maize roots deeply too
+suits_if_shortfall_up_to_mm = 20
+possible_if_shortfall_up_to_mm = inf # too general a figure to rule the crop out
 
 [[rule]]
 crop = "Soya"
-kind = "warmth"
 status = "Not yet reviewed"
-in_words = "Suits if 16 May to 30 September gives 2,600 heat units in 8 years out of 10. Possible at 2,300"
-evidence = "Fair: based on the authors' experience"
+in_words = "Suits if 16 May to 30 September gives 2,600 heat units in 8 years out of 10. Possible at 2,300. Possible at best on loamy sand, or if soil and irrigation leave the crop more than 20 mm short of water"
+evidence = "Fair for warmth: based on the authors' experience. Weaker for soil and water: general figures, not soya trials"
 sources = [
   { name = "Legume Hub", url = "https://legumehub.eu/is_article/growing-soybean-in-north-western-europe/" },
+  { name = "Welsh Government crop requirements, part 2", url = "https://www.gov.wales/sites/default/files/publications/2021-04/crop-requirements-report-part-2.pdf" },
 ]
+less_suited_soils = ["light"] # advised range: sandy loam to clay
+[rule.warmth]
 measure = "maize heat units"
 season = { first_day = "05-16", last_day = "09-30" } # our own choice
 suits = { at_least = 2600, share_of_years = 0.8 }
 possible = { at_least = 2300, share_of_years = 0.8 }
+[rule.dry_summer]
+sum = "potatoes" # our own choice: a summer crop with fairly shallow roots
+suits_if_shortfall_up_to_mm = 20
+possible_if_shortfall_up_to_mm = inf # too general a figure to rule the crop out
 
 [[rule]]
 crop = "Sunflower"
-kind = "warmth"
 status = "Not yet reviewed"
 in_words = "Suits if mid-April to the end of September gives 1,400 day degrees above 6 °C in 8 years out of 10. Possible in 5 to 7"
-evidence = "Fair: trade guidance that growers use. Covers warmth only"
+evidence = "Fair: trade guidance that growers use. It calls the crop fairly drought tolerant, so dry summers are not tested"
 sources = [
   { name = "United Oilseeds, 2026", url = "https://www.unitedoilseeds.co.uk/images/uploads/documents/United_Oilseeds_Sunflower_Growing_Guide_2026.pdf" },
   { name = "South East Farmer, 2026", url = "https://www.southeastfarmer.net/arable/why-not-try-growing-sunflowers-this-spring" },
 ]
+[rule.warmth]
 measure = "day degrees above 6 °C"
 season = { first_day = "04-16", last_day = "09-30" }
 suits = { at_least = 1400, share_of_years = 0.8 }
@@ -96,14 +113,27 @@ possible = { at_least = 1400, share_of_years = 0.5 }
 
 [[rule]]
 crop = "Wine grapes"
-kind = "warmth"
 status = "Not yet reviewed"
 in_words = "Suits if April to October averages 14 °C in 8 years out of 10. Possible at 13 °C"
-evidence = "Good for warmth. Spring frost is not tested"
+evidence = "Good for warmth. The study says lack of rain has not limited UK vines so far, so dry summers are not tested. Nor is spring frost"
 sources = [
   { name = "UK viticulture study", url = "https://eprints.lse.ac.uk/115706/1/ppp_57.pdf" },
 ]
+[rule.warmth]
 measure = "average temperature"
 season = { first_day = "04-01", last_day = "10-31" }
 suits = { at_least = 14, share_of_years = 0.8 }
 possible = { at_least = 13, share_of_years = 0.8 }
+
+# Water a crop needs from the soil in an average summer, in mm (1988 guidelines):
+#   constant - rain_factor * log10(April to September rain, mm)
+#            + warmth_factor * (April to September day degrees above 0 °C)
+[water_need.wheat]
+constant = 325.4
+rain_factor = 162.3
+warmth_factor = 0.08022
+
+[water_need.potatoes]
+constant = 326.4
+rain_factor = 196.5
+warmth_factor = 0.1127
