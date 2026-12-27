@@ -34,7 +34,7 @@ website:
           - {href: limitations.qmd, text: Limits and risks}
       - {href: changelog.qmd, text: Changelog}
   page-footer:
-    right: "Visits are counted with [GoatCounter](https://www.goatcounter.com), without cookies"
+    right: "Visits are counted with [GoatCounter](https://www.goatcounter.com), without cookies · [Code on GitHub](https://github.com/kitmacleod/future-cropping-options)"
 format:
   html:
     theme:
