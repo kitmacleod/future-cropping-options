@@ -266,7 +266,7 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "What could suit your land?",
+    "title": "What crops could suit your land?",
     "section": "",
     "text": "Select county\n    Choose…\n  \n  \n    Select soil\n    \n      Choose…\n      Light (loamy sand)\n      Medium (clay loam)\n      Heavy (clay)\n    \n  \n  \n    Select irrigation\n    \n      None\n      Some (about 50 mm a year)\n      Plenty (all the crop needs)\nWe cover 12 counties so far, with one point in each. If yours is not listed, the nearest one is only a rough guide. “Some” is about two passes of 25 mm, or 500 m³ a hectare. Your choices stay on your device.",
     "crumbs": [
@@ -277,7 +277,7 @@
   {
     "objectID": "index.html#how-to-read-the-ratings",
     "href": "index.html#how-to-read-the-ratings",
-    "title": "What could suit your land?",
+    "title": "What crops could suit your land?",
     "section": "How to read the ratings",
     "text": "How to read the ratings\n\n\n\n\n\n\n\nRating\nWhat it means\n\n\n\n\nSuits\nThe weather, soil and water meet the rule for that crop\n\n\nPossible\nIt could work, but with lower yields or more risk of a poor year. Tap the crop to see what holds it back\n\n\nUnsuitable\nIt fails the rule too often to rely on\n\n\nToo close to call\nThe 8 climate futures we tested disagree\n\n\n\nSame rating on two soils? That does not mean soil makes no difference. The ratings test how much water the soil holds, how wet the ground stays and whether the texture suits the crop. They miss stones, slope, depth, drains and yield. More on what is missing\n“7 of 8 futures” means 7 of the 8 climate futures we tested gave that rating.",
     "crumbs": [
@@ -288,7 +288,7 @@
   {
     "objectID": "index.html#where-to-go-next",
     "href": "index.html#where-to-go-next",
-    "title": "What could suit your land?",
+    "title": "What crops could suit your land?",
     "section": "Where to go next",
     "text": "Where to go next\n\n\nSee every countyAll crops and counties side by side\nCheck your waterHow dry summers get, and what irrigation could need\nKnow the limitsWhat these ratings leave out\nCheck our workingEvery step, rule and source",
     "crumbs": [
