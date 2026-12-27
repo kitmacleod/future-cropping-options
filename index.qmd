@@ -1,6 +1,6 @@
 ---
-title: "What could suit your land?"
-subtitle: "Six crops, now and up to about 2046"
+title: "What crops could suit your land?"
+subtitle: "Crop options, now and up to about 2046"
 toc: false
 include-after-body:
   - text: '<script src="your-land.js"></script>'
