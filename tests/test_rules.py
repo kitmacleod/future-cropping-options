@@ -70,7 +70,7 @@ def test_every_rule_shows_its_evidence_and_status(rule):
     assert rule.about.evidence
     assert all(source["url"].startswith("https://") for source in rule.about.sources)
     assert rule.about.sources
-    assert rule.about.status in ("Draft", "First review done", "Specialist approved")
+    assert rule.about.status in ("Not yet reviewed", "First review done", "Specialist approved")
 
 
 @pytest.mark.parametrize("rule", RULES.values(), ids=RULES.keys())

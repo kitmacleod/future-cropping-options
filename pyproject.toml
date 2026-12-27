@@ -1,7 +1,7 @@
 [project]
 name = "cropping-options"
 version = "0.1.0"
-description = "Which crops could suit a place in the UK, now and up to about 2046 (draft)"
+description = "Which crops could suit a place in the UK, now and up to about 2046"
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]

@@ -1,4 +1,4 @@
-**This is a draft.** No specialist has checked it. It should not be used to decide what to plant, what to buy or whether to build a reservoir.
+**This is an early version (v0.1).** No land manager or specialist has checked it yet. It should not be used to decide what to plant, what to buy or whether to build a reservoir.
 
 ## What is missing
 
@@ -27,12 +27,20 @@
 
 | Risk | What we do about it |
 | --- | --- |
-| Someone treats a rating as advice | Every page says draft. The app will show the reasons and the doubts beside each rating |
+| Someone treats a rating as advice | Every page says it is unchecked, early work. The reasons and the doubts are shown with each rating |
 | A wrong rule spreads | Every rule shows its source, its evidence and who has reviewed it. Rules can be corrected, and changes are recorded |
 | Someone invests in irrigation on these figures | We show ranges and say where the published figures run out. A real scheme needs its own survey and licence advice |
-| A rating affects land value or lending | Ratings are not meant for valuation, and we will say so in the app |
-| Farm details leak | These pages use map points only, with no farm data. In the app, field locations and water licences are private to the farmer |
+| A rating affects land value or lending | Ratings are not meant for valuation |
+| Farm details leak | These pages use map points only, with no farm data. What you choose on the first page stays on your device. In a future version, field locations and water licences would be private to the farmer |
 
 ## How to help
 
-Tell us where a rating does not match your own land, and why. Failed crops are as useful as good ones.
+[Tell us](https://github.com/kitmacleod/future-cropping-options/issues) where a rating does not match your own land, and why. Failed crops are as useful as good ones.
+
+## Where to go next
+
+::: {.next-steps}
+- [**See the evidence**<br>Sources and farm reports for each crop](evidence.qmd)
+- [**Check our working**<br>Every step, rule and source](methodology.qmd)
+- [**Back to your land**<br>Choose a county, soil and crop](index.qmd)
+:::

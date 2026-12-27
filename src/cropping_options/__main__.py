@@ -9,6 +9,7 @@ import argparse
 from cropping_options.pages import write_tables
 from cropping_options.results import dryness_and_irrigation, rate_everything
 from cropping_options.settings import DATA_FOLDER
+from cropping_options.your_land import write_chooser_data
 
 
 def main() -> None:
@@ -27,6 +28,7 @@ def main() -> None:
     ratings.to_csv(DATA_FOLDER / "ratings.csv", index=False)
     water.to_csv(DATA_FOLDER / "irrigation-need.csv", index=False)
     write_tables(ratings, water)
+    write_chooser_data()
     print(f"Wrote {len(ratings)} ratings to data/ and the page tables to _tables/")
 
 

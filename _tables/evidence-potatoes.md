@@ -1,0 +1,4 @@
+- **Our rule:** Suits without irrigation if no more than 30 mm short. Possible with irrigation if drier. Unsuitable if January to June is too cold (under 1,125 day degrees above 0 °C).
+- **Where it comes from:** [Land classification guidelines, 1988](https://www.gov.wales/sites/default/files/publications/2026-09/atisn27336doc3_0.pdf) and [Cranfield study](https://core.ac.uk/download/19542617.pdf)
+- **How good is the evidence?** Good: two UK sources.
+- **Review:** Not yet reviewed

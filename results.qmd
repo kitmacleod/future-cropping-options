@@ -1,9 +1,5 @@
 ---
-title: "What we found at 12 sample locations"
+title: "Results"
 ---
-
-::: {.draft-banner}
-**This page is a draft.** It is early work, open for comment. Please do not use it to make a cropping decision.
-:::
 
 {{< include _content/results.md >}}

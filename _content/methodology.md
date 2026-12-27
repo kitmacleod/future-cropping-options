@@ -2,6 +2,12 @@ Each crop has a written rule. We compare the rule with the weather and soil at a
 
 This page sets out every step, the sums behind it, and the choices we made ourselves. Each step links to the part of the code that does it.
 
+Produced by Kit Macleod, assisted by Claude Opus.
+
+::: {.callout-tip appearance="simple"}
+**Short of time?** Read "The method in brief" and "Choices we made ourselves". **Checking a rule?** Go to the [Evidence](evidence.qmd) page, which has the sources and farm reports for each crop.
+:::
+
 ## The method in brief
 
 1. Take 20 years of recorded weather at a place.
@@ -9,18 +15,19 @@ This page sets out every step, the sums behind it, and the choices we made ourse
 3. Work out how warm the season is, and how short of water the crop would be.
 4. Compare those figures with the crop's rule to get "suits", "possible" or "unsuitable".
 5. Count how many of the 8 futures agree. If fewer than 6 do, say "too close to call".
+6. Test the rules against [what farms report](evidence.qmd).
 
-Summer dryness and irrigation need are worked out separately, for the [Water](https://kitmacleod.github.io/future-cropping-options/water.html) page. They do not change the ratings.
+Summer dryness and irrigation need are worked out separately, for the [Water](water.qmd) page. They do not change the ratings.
 
 ## Step 1: The rules
 
-Every rule is a **draft**. Each will be reviewed first by the project lead, then by a specialist, and those two stages are always shown separately.
+No rule has been reviewed yet. Each will be reviewed first by the project lead, then by a specialist, and those two stages are always shown separately.
 
 ::: {.wide-table}
 {{< include _tables/method-rules.md >}}
 :::
 
-This table is written straight from [the rules file](https://github.com/kitmacleod/future-cropping-options/blob/main/rules/crop-rules.toml) that the code reads, so the page and the results use the same cut-offs. Past versions of each rule are kept on GitHub.
+This table is written straight from [the rules file](https://github.com/kitmacleod/future-cropping-options/blob/main/rules/crop-rules.toml) that the code reads, so the page and the results use the same cut-offs. The [Evidence](evidence.qmd) page sets out the case for each rule, crop by crop. The [changelog](changelog.qmd) lists changes to the rules.
 
 ## Step 2: The weather now
 
@@ -140,9 +147,15 @@ The scaling is April to September evaporation by Penman-Monteith, divided by the
 
 {{< include _tables/method-example-dryness.md >}}
 
-The driest point is the largest figure in the last column. 2025 was much drier than the 20-year average shown on the [Water](https://kitmacleod.github.io/future-cropping-options/water.html) page.
+The driest point is the largest figure in the last column. 2025 was much drier than the 20-year average shown on the [Water](water.qmd) page.
 
 Code: [water.py](https://github.com/kitmacleod/future-cropping-options/blob/main/src/cropping_options/water.py)
+
+## Step 8: Test the rules against real farms
+
+We compare each rule with what farms report, using farming magazines, trade bodies and growers' own pages that anyone can read without paying. Farm reports never set a rule. They show where one may be wrong, as happened with sunflower.
+
+The [Evidence](evidence.qmd) page has the reports for each crop and what we did about them.
 
 ## Choices we made ourselves
 
@@ -158,7 +171,7 @@ These are our own judgement. Different choices would change some ratings.
 | Soil at the start of each year | Fully wet. A dry autumn does not carry over |
 | Evaporation scaling | Worked out for 2006 to 2025 and kept the same in future |
 
-The [limitations page](https://kitmacleod.github.io/future-cropping-options/limitations.html) says what these choices could hide.
+The [limitations page](limitations.qmd) says what these choices could hide.
 
 ## Checks we made
 
@@ -182,3 +195,11 @@ You can change a cut-off in the rules file, run it again and see which ratings m
 You can also download [every rating](https://github.com/kitmacleod/future-cropping-options/blob/main/data/ratings.csv) and [the water figures](https://github.com/kitmacleod/future-cropping-options/blob/main/data/irrigation-need.csv) as spreadsheets.
 
 Weather data: HadUK-Grid (Met Office) and CHESS-SCAPE (UK Centre for Ecology & Hydrology), both under the Open Government Licence. The code is under the [MIT licence](https://github.com/kitmacleod/future-cropping-options/blob/main/LICENSE), which does not cover the weather data.
+
+## Where to go next
+
+::: {.next-steps}
+- [**See the evidence**<br>Sources and farm reports for each crop](evidence.qmd)
+- [**Know the limits**<br>Where the method is weak](limitations.qmd)
+- [**What has changed**<br>Versions and changes to the rules](changelog.qmd)
+:::

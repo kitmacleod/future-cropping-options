@@ -1,0 +1,4 @@
+- **Our rule:** Suits if mid-April to the end of September gives 1,400 day degrees above 6 °C in 8 years out of 10. Possible in 5 to 7.
+- **Where it comes from:** [United Oilseeds, 2026](https://www.unitedoilseeds.co.uk/images/uploads/documents/United_Oilseeds_Sunflower_Growing_Guide_2026.pdf) and [South East Farmer, 2026](https://www.southeastfarmer.net/arable/why-not-try-growing-sunflowers-this-spring)
+- **How good is the evidence?** Fair: trade guidance that growers use. Covers warmth only.
+- **Review:** Not yet reviewed

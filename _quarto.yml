@@ -1,31 +1,38 @@
 project:
   type: website
   output-dir: docs
-  render: ["*.qmd", "!one-page.qmd"]
-  resources: [".nojekyll"]
+  render: ["*.qmd"]
+  resources: [".nojekyll", "your-land.js"]
 website:
   title: "Future cropping options"
+  site-url: https://kitmacleod.github.io/future-cropping-options/
   search: false
   page-navigation: true
+  bread-crumbs: false
   repo-url: https://github.com/kitmacleod/future-cropping-options
   repo-actions: [issue]
   announcement:
     icon: exclamation-triangle
     dismissable: false
     type: warning
-    content: "**DRAFT, work in progress.** Not advice, and not yet checked by specialists."
+    content: "**[v0.1](changelog.qmd), work in progress.** Not advice, and not yet checked by land managers."
   sidebar:
     style: docked
     collapse-level: 2
     tools:
       - {icon: github, href: "https://github.com/kitmacleod/future-cropping-options", text: Code and data}
     contents:
-      - {href: index.qmd, text: Overview}
-      - {href: results.qmd, text: What we found}
-      - {href: water.qmd, text: Water}
-      - {href: farming-press.qmd, text: Farming press}
-      - {href: methodology.qmd, text: Methodology}
-      - {href: limitations.qmd, text: Limitations and risks}
+      - section: "The answers"
+        contents:
+          - {href: index.qmd, text: Your land}
+          - {href: results.qmd, text: Results}
+          - {href: water.qmd, text: Water}
+      - section: "How we know"
+        contents:
+          - {href: methodology.qmd, text: Methodology}
+          - {href: evidence.qmd, text: Evidence}
+          - {href: limitations.qmd, text: Limits and risks}
+      - {href: changelog.qmd, text: Changelog}
   page-footer:
     right: "Visits are counted with [GoatCounter](https://www.goatcounter.com), without cookies"
 format:

@@ -1,0 +1,4 @@
+- **Our rule:** Suits if mid-April to mid-October gives 2,750 maize heat units in 8 years out of 10. Possible at 2,500.
+- **Where it comes from:** [Farmers Weekly](https://www.fwi.co.uk/livestock/how-maize-ontario-heat-units-can-help-variety-selection) and [LG Seeds](https://lgseeds.co.uk/heat-unit-map-aids-maize-variety-selection/)
+- **How good is the evidence?** Fair: trade guidance, not trials. Assumes no film.
+- **Review:** Not yet reviewed

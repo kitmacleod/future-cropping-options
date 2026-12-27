@@ -1,0 +1,4 @@
+- **Our rule:** Suits if 16 May to 30 September gives 2,600 heat units in 8 years out of 10. Possible at 2,300.
+- **Where it comes from:** [Legume Hub](https://legumehub.eu/is_article/growing-soybean-in-north-western-europe/)
+- **How good is the evidence?** Fair: based on the authors' experience.
+- **Review:** Not yet reviewed

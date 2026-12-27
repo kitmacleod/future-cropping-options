@@ -1,9 +1,10 @@
 ---
-title: "Future cropping options for UK farms"
+title: "What could suit your land?"
+subtitle: "Six crops, now and up to about 2046"
+toc: false
+include-after-body:
+  - text: '<script src="your-land.js"></script>'
+  - goatcounter.html
 ---
-
-::: {.draft-banner}
-**This page is a draft.** It is early work, open for comment. Please do not use it to make a cropping decision.
-:::
 
 {{< include _content/index.md >}}

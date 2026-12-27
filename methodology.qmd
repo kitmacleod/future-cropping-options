@@ -2,8 +2,4 @@
 title: "Methodology"
 ---
 
-::: {.draft-banner}
-**This page is a draft.** It is early work, open for comment. Please do not use it to make a cropping decision.
-:::
-
 {{< include _content/methodology.md >}}

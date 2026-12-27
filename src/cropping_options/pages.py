@@ -28,6 +28,8 @@ from cropping_options.warmth import day_degrees_above_zero, monthly_average_corr
 from cropping_options.water import evaporation_scaling, hargreaves_evaporation
 from cropping_options.weather import future_weather, recorded
 
+Rule = WarmthRule | WaterRule
+
 MONTHS = "January February March April May June July August September October November December"
 
 RATING_TABLES = {NOW: "now", "next 10 years": "next10", "around 2046": "2046"}
@@ -115,6 +117,17 @@ def rules_table() -> str:
     return markdown_table(headings, rows)
 
 
+def rule_summary(rule: Rule) -> str:
+    """One crop's rule and sources, for that crop's section of the Evidence page."""
+    sources = " and ".join(f"[{s['name']}]({s['url']})" for s in rule.about.sources)
+    return (
+        f"- **Our rule:** {rule.about.in_words}.\n"
+        f"- **Where it comes from:** {sources}\n"
+        f"- **How good is the evidence?** {rule.about.evidence}.\n"
+        f"- **Review:** {rule.about.status}\n"
+    )
+
+
 def soils_table() -> str:
     crops = [rule.crop for rule in load_rules() if rule.uses_soil]
     rows = [
@@ -131,7 +144,7 @@ def heat_correction_table() -> str:
     return markdown_table(["Month", "Added (heat units a day)"], rows)
 
 
-def _find_rule(crop: str) -> WarmthRule | WaterRule:
+def _find_rule(crop: str) -> Rule:
     return next(rule for rule in load_rules() if rule.crop == crop)
 
 
@@ -223,6 +236,10 @@ def write_tables(ratings: pd.DataFrame, water: pd.DataFrame, folder: Path = TABL
         "method-example-warmth": warmth_example(),
         "method-example-water": water_example(),
         "method-example-dryness": dryness_example(),
+    }
+    tables |= {
+        f"evidence-{rule.crop.lower().replace(' ', '-')}": rule_summary(rule)
+        for rule in load_rules()
     }
     folder.mkdir(parents=True, exist_ok=True)
     for name, text in tables.items():

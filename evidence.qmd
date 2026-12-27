@@ -1,0 +1,7 @@
+---
+title: "Evidence"
+aliases:
+  - farming-press.html
+---
+
+{{< include _content/evidence.md >}}

@@ -1,11 +1,12 @@
-# Future cropping options (DRAFT)
+# Future cropping options (v0.1)
 
 Which crops could suit a place in the UK now, over the next 10 years, and around 2046?
 
-This is early work. It is not advice, and no specialist has checked it yet.
+This is early work. It is not advice, and it has not been checked by land managers yet.
 
-- **Read the results:** https://kitmacleod.github.io/future-cropping-options/
+- **Choose a county, soil and crop:** https://kitmacleod.github.io/future-cropping-options/
 - **How it works, step by step:** [Methodology](https://kitmacleod.github.io/future-cropping-options/methodology.html)
+- **What has changed:** [Changelog](CHANGELOG.md)
 - **Comments and corrections:** please open a GitHub issue
 
 ## Where things are
@@ -37,9 +38,10 @@ data/weather/*.csv.gz        rules/*.toml
                  +--> results.py <+     every place, period and future
                           |
                       pages.py          tables for the website
+                      your_land.py      answers for the first page
 ```
 
-`settings.py` holds the locations and time periods. `download.py` fetches the weather from its source.
+`your-land.js` shows the answers on the first page. It does no sums. `settings.py` holds the locations and time periods. `download.py` fetches the weather from its source.
 
 ## Run it
 
@@ -83,13 +85,21 @@ The files come from the [CEDA archive](https://catalogue.ceda.ac.uk/), which may
 ## Change or add a rule
 
 1. Edit `rules/crop-rules.toml`. The notes at the top explain each field.
-2. Give the source, and set the status to `Draft`.
+2. Give the source, and set the status to `Not yet reviewed`.
 3. Run `python -m cropping_options`, then look at what changed with `git diff _tables`.
 4. Run `pytest` and `quarto render`, then commit the lot together.
 
 ## Build the website
 
-Install [Quarto](https://quarto.org), then run `quarto render`. For a single-page copy, run `quarto render one-page.qmd`.
+Install [Quarto](https://quarto.org), then run `quarto render`.
+
+## Release a new version
+
+Versions follow [Semantic Versioning](https://semver.org/). The [changelog](CHANGELOG.md) says what each number means here.
+
+1. Add the changes to the top of `CHANGELOG.md`.
+2. Set the same number in `pyproject.toml`, and its first two parts in the banner in `_quarto.yml`, the title of this file and `_content/limitations.md`. A test checks that they agree.
+3. Build the website, commit, and tag the commit, such as `git tag v0.1.0`.
 
 ## Licence
 
